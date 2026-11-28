@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# raw file is small (220 KB) and committed with its licence note; ignore anything large
+data/raw/*.zip
+data/raw/*.parquet

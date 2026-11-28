@@ -1,0 +1,25 @@
+rfm_segment,campaign_no,campaign,contacted,acceptances,cost,revenue,roi_pct
+At-Risk Big Spenders,1,Cmp1,550,65.0,1650.0,715.0,-56.7
+At-Risk Big Spenders,2,Cmp2,550,14.0,1650.0,154.0,-90.7
+At-Risk Big Spenders,3,Cmp3,550,36.0,1650.0,396.0,-76.0
+At-Risk Big Spenders,4,Cmp4,550,75.0,1650.0,825.0,-50.0
+At-Risk Big Spenders,5,Cmp5,550,78.0,1650.0,858.0,-48.0
+At-Risk Big Spenders,6,Last (Response),550,80.0,1650.0,880.0,-46.7
+Champions,1,Cmp1,531,71.0,1593.0,781.0,-51.0
+Champions,2,Cmp2,531,13.0,1593.0,143.0,-91.0
+Champions,3,Cmp3,531,49.0,1593.0,539.0,-66.2
+Champions,4,Cmp4,531,67.0,1593.0,737.0,-53.7
+Champions,5,Cmp5,531,77.0,1593.0,847.0,-46.8
+Champions,6,Last (Response),531,145.0,1593.0,1595.0,0.1
+Dormant Low-Value,1,Cmp1,568,3.0,1704.0,33.0,-98.1
+Dormant Low-Value,2,Cmp2,568,1.0,1704.0,11.0,-99.4
+Dormant Low-Value,3,Cmp3,568,33.0,1704.0,363.0,-78.7
+Dormant Low-Value,4,Cmp4,568,16.0,1704.0,176.0,-89.7
+Dormant Low-Value,5,Cmp5,568,5.0,1704.0,55.0,-96.8
+Dormant Low-Value,6,Last (Response),568,25.0,1704.0,275.0,-83.9
+Recent Light Buyers,1,Cmp1,587,5.0,1761.0,55.0,-96.9
+Recent Light Buyers,2,Cmp2,587,2.0,1761.0,22.0,-98.8
+Recent Light Buyers,3,Cmp3,587,45.0,1761.0,495.0,-71.9
+Recent Light Buyers,4,Cmp4,587,9.0,1761.0,99.0,-94.4
+Recent Light Buyers,5,Cmp5,587,2.0,1761.0,22.0,-98.8
+Recent Light Buyers,6,Last (Response),587,84.0,1761.0,924.0,-47.5

@@ -1,0 +1,12 @@
+{
+  "auc_holdout": 0.8879859894921189,
+  "auc_oof": 0.8844180723726048,
+  "auc_recency_only": 0.6607101254903442,
+  "auc_no_spend_features": 0.8708581436077059,
+  "auc_no_prior_accepts": 0.8276532399299475,
+  "holdout_n": 671,
+  "holdout_responders": 100,
+  "breakeven_rate": 0.2727272727272727,
+  "k": 4,
+  "silhouette_k": 0.3276563571011363
+}

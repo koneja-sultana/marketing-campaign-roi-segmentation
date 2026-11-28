@@ -1,0 +1,2237 @@
+ID,rfm_segment,r_score,f_score,m_score,rfm_code,cluster_name,propensity_score,score_decile
+0,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0221,8
+1,Champions,4,3,3,433,Steady Mid-Spenders,0.4398,2
+9,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1755,3
+13,Dormant Low-Value,2,1,1,211,Budget Families,0.0561,5
+17,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.016,8
+20,Dormant Low-Value,1,2,2,122,Budget Families,0.0066,10
+22,Dormant Low-Value,1,2,2,122,Budget Families,0.0783,5
+24,Dormant Low-Value,1,2,1,121,Budget Families,0.0015,10
+25,Champions,4,4,4,444,Steady Mid-Spenders,0.2404,2
+35,Recent Light Buyers,3,2,2,322,Budget Families,0.1989,3
+48,Dormant Low-Value,1,2,2,122,Budget Families,0.0182,8
+49,Recent Light Buyers,3,1,1,311,Budget Families,0.0365,6
+55,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0185,8
+67,Recent Light Buyers,4,1,2,412,Budget Families,0.1438,3
+73,Dormant Low-Value,1,1,1,111,Budget Families,0.0107,9
+75,Champions,3,3,3,333,Steady Mid-Spenders,0.0848,5
+78,Dormant Low-Value,2,1,1,211,Budget Families,0.0247,7
+87,Recent Light Buyers,4,1,1,411,Budget Families,0.0602,5
+89,Dormant Low-Value,2,1,1,211,Budget Families,0.0124,9
+92,Recent Light Buyers,4,2,2,422,Budget Families,0.0939,4
+113,Recent Light Buyers,3,1,1,311,Budget Families,0.0208,8
+115,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.2631,2
+123,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0797,5
+125,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0991,4
+143,Dormant Low-Value,2,2,3,223,Affluent Big Spenders,0.0936,4
+146,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0618,5
+153,Recent Light Buyers,3,1,1,311,Budget Families,0.118,4
+158,Champions,4,3,4,434,Affluent Big Spenders,0.4223,2
+164,Dormant Low-Value,2,2,2,222,Budget Families,0.1208,4
+175,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.2482,2
+176,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0209,8
+178,Champions,3,4,3,343,Steady Mid-Spenders,0.0304,7
+182,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0365,6
+193,Dormant Low-Value,1,1,1,111,Budget Families,0.0085,9
+194,Dormant Low-Value,2,1,1,211,Budget Families,0.0035,10
+195,Recent Light Buyers,4,2,2,422,Deal Seekers,0.8671,1
+199,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.6208,1
+202,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0506,6
+203,Champions,3,4,4,344,Affluent Big Spenders,0.1803,3
+213,Dormant Low-Value,1,1,1,111,Budget Families,0.0048,10
+217,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1067,4
+221,Dormant Low-Value,1,2,2,122,Budget Families,0.0149,8
+231,Dormant Low-Value,1,1,1,111,Budget Families,0.0017,10
+232,Champions,4,3,3,433,Steady Mid-Spenders,0.0859,5
+234,Dormant Low-Value,2,1,1,211,Budget Families,0.4937,1
+236,Dormant Low-Value,2,2,2,222,Budget Families,0.0265,7
+238,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.0391,6
+241,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0701,5
+246,Dormant Low-Value,2,2,2,222,Deal Seekers,0.002,10
+247,Recent Light Buyers,4,3,2,432,Deal Seekers,0.368,2
+252,Champions,4,3,3,433,Steady Mid-Spenders,0.3273,2
+254,Champions,4,3,3,433,Steady Mid-Spenders,0.1453,3
+255,Recent Light Buyers,3,1,1,311,Budget Families,0.0322,7
+257,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0146,8
+263,Recent Light Buyers,4,2,2,422,Budget Families,0.1645,3
+269,At-Risk Big Spenders,2,3,4,234,Deal Seekers,0.2484,2
+271,Recent Light Buyers,3,2,2,322,Deal Seekers,0.4292,2
+273,Recent Light Buyers,3,2,2,322,Deal Seekers,0.1197,4
+274,Dormant Low-Value,1,1,1,111,Budget Families,0.013,9
+286,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0365,6
+291,Recent Light Buyers,4,2,3,423,Affluent Big Spenders,0.1388,3
+295,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0261,7
+304,Dormant Low-Value,2,1,2,212,Budget Families,0.0381,6
+309,Champions,3,3,4,334,Steady Mid-Spenders,0.478,1
+310,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0045,10
+313,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0617,5
+322,Dormant Low-Value,1,1,1,111,Budget Families,0.0077,9
+326,Recent Light Buyers,3,2,2,322,Deal Seekers,0.047,6
+332,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.1309,4
+339,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.1618,3
+340,Champions,4,3,3,433,Steady Mid-Spenders,0.7388,1
+347,Recent Light Buyers,3,3,2,332,Deal Seekers,0.5494,1
+359,Champions,3,3,3,333,Steady Mid-Spenders,0.1303,4
+361,Dormant Low-Value,1,1,1,111,Budget Families,0.0026,10
+367,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0541,6
+368,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0458,6
+375,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0319,7
+378,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0316,7
+380,Champions,4,4,4,444,Steady Mid-Spenders,0.8245,1
+387,Dormant Low-Value,2,1,1,211,Budget Families,0.0294,7
+405,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.5986,1
+425,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0082,9
+433,Champions,3,3,3,333,Deal Seekers,0.1778,3
+437,Champions,3,4,3,343,Affluent Big Spenders,0.041,6
+448,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0469,6
+450,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0101,9
+451,Dormant Low-Value,1,1,1,111,Budget Families,0.0151,8
+453,Recent Light Buyers,4,1,1,411,Budget Families,0.0549,6
+454,Champions,3,4,4,344,Steady Mid-Spenders,0.0447,6
+455,Dormant Low-Value,1,2,2,122,Budget Families,0.0241,7
+456,Dormant Low-Value,1,1,1,111,Budget Families,0.0114,9
+460,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0795,5
+466,Champions,4,4,3,443,Affluent Big Spenders,0.0369,6
+477,Champions,3,4,4,344,Affluent Big Spenders,0.876,1
+486,Champions,3,3,4,334,Affluent Big Spenders,0.0245,7
+492,Champions,4,3,3,433,Deal Seekers,0.6388,1
+498,Recent Light Buyers,3,1,1,311,Budget Families,0.0544,6
+500,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.5965,1
+503,Dormant Low-Value,1,1,1,111,Budget Families,0.0154,8
+520,Dormant Low-Value,1,1,1,111,Budget Families,0.0108,9
+521,Champions,3,3,3,333,Steady Mid-Spenders,0.1213,4
+523,Dormant Low-Value,2,1,2,212,Budget Families,0.0421,6
+524,Recent Light Buyers,3,1,2,312,Budget Families,0.0236,8
+528,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0155,8
+531,At-Risk Big Spenders,2,4,4,244,Deal Seekers,0.3985,2
+535,Champions,4,4,3,443,Affluent Big Spenders,0.0546,6
+538,Dormant Low-Value,1,1,2,112,Budget Families,0.0168,8
+544,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0462,6
+550,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0068,10
+564,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.1611,3
+569,Champions,3,3,4,334,Affluent Big Spenders,0.9416,1
+574,Dormant Low-Value,1,1,2,112,Budget Families,0.0024,10
+577,Recent Light Buyers,4,1,1,411,Budget Families,0.0311,7
+590,Champions,3,3,4,334,Affluent Big Spenders,0.6092,1
+591,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0849,5
+606,Dormant Low-Value,1,1,1,111,Budget Families,0.0127,9
+607,Champions,3,3,3,333,Deal Seekers,0.2905,2
+610,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0565,5
+615,Recent Light Buyers,3,2,2,322,Budget Families,0.1505,3
+618,Champions,4,4,3,443,Steady Mid-Spenders,0.0697,5
+624,Recent Light Buyers,4,1,1,411,Budget Families,0.8616,1
+626,Recent Light Buyers,3,1,1,311,Budget Families,0.029,7
+635,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0318,7
+640,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.021,8
+641,Dormant Low-Value,1,1,2,112,Budget Families,0.0964,4
+642,Dormant Low-Value,2,1,2,212,Budget Families,0.0303,7
+663,Recent Light Buyers,3,1,2,312,Budget Families,0.1112,4
+675,Dormant Low-Value,2,2,2,222,Deal Seekers,0.074,5
+679,Recent Light Buyers,3,1,1,311,Budget Families,0.0556,5
+692,Dormant Low-Value,1,1,1,111,Budget Families,0.0099,9
+697,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.249,2
+701,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.0516,6
+702,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.053,6
+709,Champions,3,3,4,334,Steady Mid-Spenders,0.199,3
+713,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0065,10
+716,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0023,10
+736,Dormant Low-Value,2,1,1,211,Budget Families,0.0289,7
+737,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.9299,1
+738,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0455,6
+749,Recent Light Buyers,3,2,2,322,Budget Families,0.1495,3
+760,Champions,4,4,3,443,Steady Mid-Spenders,0.1812,3
+762,Champions,3,4,3,343,Steady Mid-Spenders,0.0157,8
+771,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0047,10
+773,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1175,4
+793,Recent Light Buyers,3,1,1,311,Budget Families,0.1846,3
+796,Champions,4,4,4,444,Steady Mid-Spenders,0.5223,1
+798,Dormant Low-Value,2,1,1,211,Budget Families,0.0758,5
+800,Dormant Low-Value,2,1,1,211,Budget Families,0.0077,9
+803,Dormant Low-Value,1,1,1,111,Budget Families,0.0094,9
+807,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0237,7
+810,Champions,3,3,3,333,Steady Mid-Spenders,0.0031,10
+819,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0107,9
+821,Champions,3,4,4,344,Affluent Big Spenders,0.1756,3
+830,Champions,4,3,4,434,Affluent Big Spenders,0.9201,1
+832,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0022,10
+833,Dormant Low-Value,2,1,2,212,Budget Families,0.0057,10
+837,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0518,6
+839,Dormant Low-Value,2,2,2,222,Budget Families,0.0162,8
+843,Champions,3,4,3,343,Steady Mid-Spenders,0.0049,10
+849,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0105,9
+850,Champions,4,4,3,443,Steady Mid-Spenders,0.1623,3
+851,Champions,3,3,3,333,Deal Seekers,0.0201,8
+868,Dormant Low-Value,1,1,1,111,Budget Families,0.0017,10
+873,Champions,4,3,4,434,Deal Seekers,0.6645,1
+879,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0083,9
+880,Recent Light Buyers,3,1,2,312,Budget Families,0.0236,8
+891,Dormant Low-Value,2,1,1,211,Budget Families,0.0058,10
+895,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0102,9
+898,Recent Light Buyers,3,2,2,322,Budget Families,0.03,7
+902,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0082,9
+905,Recent Light Buyers,3,2,2,322,Budget Families,0.1099,4
+907,Recent Light Buyers,3,3,2,332,Deal Seekers,0.0194,8
+916,Dormant Low-Value,2,1,1,211,Budget Families,0.0071,10
+922,Dormant Low-Value,1,1,1,111,Budget Families,0.064,5
+933,Recent Light Buyers,3,1,1,311,Budget Families,0.1489,3
+938,Recent Light Buyers,3,1,2,312,Budget Families,0.1927,3
+940,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0496,6
+942,Recent Light Buyers,3,2,2,322,Budget Families,0.5833,1
+944,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.1344,3
+945,Dormant Low-Value,2,2,2,222,Budget Families,0.0314,7
+946,Dormant Low-Value,1,2,2,122,Budget Families,0.0305,7
+948,Recent Light Buyers,3,1,1,311,Budget Families,0.1661,3
+954,Dormant Low-Value,1,1,2,112,Budget Families,0.0032,10
+955,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1183,4
+961,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0109,9
+965,Champions,3,3,3,333,Steady Mid-Spenders,0.3289,2
+966,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.012,9
+967,Champions,4,3,3,433,Deal Seekers,0.0392,6
+968,Recent Light Buyers,3,2,2,322,Budget Families,0.1336,3
+975,Recent Light Buyers,3,2,2,322,Deal Seekers,0.1366,3
+977,Champions,4,3,3,433,Deal Seekers,0.0792,5
+979,Recent Light Buyers,4,1,2,412,Budget Families,0.3837,2
+983,Dormant Low-Value,1,2,3,123,Budget Families,0.0646,5
+988,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0236,8
+999,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.5182,1
+1000,Champions,3,4,3,343,Steady Mid-Spenders,0.0119,9
+1008,Champions,3,4,3,343,Steady Mid-Spenders,0.1761,3
+1010,Dormant Low-Value,1,1,2,112,Budget Families,0.0009,10
+1012,Champions,3,4,3,343,Steady Mid-Spenders,0.2078,3
+1016,Recent Light Buyers,3,1,1,311,Budget Families,0.0386,6
+1020,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.038,6
+1029,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.047,6
+1030,Dormant Low-Value,2,1,1,211,Budget Families,0.0278,7
+1031,Champions,4,4,4,444,Affluent Big Spenders,0.4736,1
+1041,Champions,4,3,3,433,Deal Seekers,0.6554,1
+1044,Champions,3,3,3,333,Steady Mid-Spenders,0.0464,6
+1045,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.1465,3
+1048,Recent Light Buyers,4,2,2,422,Budget Families,0.1094,4
+1050,Dormant Low-Value,2,2,1,221,Budget Families,0.0061,10
+1052,Champions,3,4,3,343,Steady Mid-Spenders,0.1581,3
+1055,Recent Light Buyers,3,1,1,311,Budget Families,0.0062,10
+1064,Recent Light Buyers,4,1,1,411,Budget Families,0.0428,6
+1065,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0641,5
+1071,Champions,4,4,3,443,Steady Mid-Spenders,0.0913,4
+1072,Dormant Low-Value,2,1,2,212,Budget Families,0.0623,5
+1077,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1588,3
+1079,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.2118,3
+1081,Champions,3,3,3,333,Deal Seekers,0.1005,4
+1087,Recent Light Buyers,3,2,2,322,Budget Families,0.1189,4
+1092,Champions,4,3,4,434,Steady Mid-Spenders,0.4552,2
+1100,Recent Light Buyers,3,2,1,321,Budget Families,0.0071,10
+1103,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.5154,1
+1109,Recent Light Buyers,3,1,1,311,Budget Families,0.038,6
+1118,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.1448,3
+1127,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0564,5
+1131,Dormant Low-Value,2,1,2,212,Budget Families,0.0223,8
+1135,Dormant Low-Value,1,2,1,121,Budget Families,0.0018,10
+1137,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.3314,2
+1139,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.7627,1
+1142,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0023,10
+1143,Recent Light Buyers,3,1,1,311,Budget Families,0.0269,7
+1146,Champions,4,4,3,443,Steady Mid-Spenders,0.7439,1
+1158,Recent Light Buyers,3,2,2,322,Budget Families,0.0993,4
+1160,Recent Light Buyers,3,1,1,311,Budget Families,0.0195,8
+1162,Champions,4,3,3,433,Steady Mid-Spenders,0.1923,3
+1165,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0727,5
+1168,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0467,6
+1170,Recent Light Buyers,3,2,2,322,Budget Families,0.0731,5
+1172,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.579,1
+1173,Dormant Low-Value,2,2,4,224,Affluent Big Spenders,0.4387,2
+1175,Recent Light Buyers,3,2,3,323,Steady Mid-Spenders,0.425,2
+1176,Dormant Low-Value,2,1,1,211,Budget Families,0.0198,8
+1177,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0257,7
+1183,Recent Light Buyers,4,1,1,411,Budget Families,0.0351,7
+1184,Champions,3,4,3,343,Steady Mid-Spenders,0.0533,6
+1204,Champions,3,4,4,344,Steady Mid-Spenders,0.1327,3
+1212,Champions,4,4,3,443,Steady Mid-Spenders,0.5076,1
+1215,Champions,3,4,4,344,Affluent Big Spenders,0.245,2
+1225,Champions,3,3,4,334,Affluent Big Spenders,0.0611,5
+1232,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0215,8
+1241,Recent Light Buyers,4,1,1,411,Budget Families,0.2592,2
+1245,Champions,3,4,4,344,Steady Mid-Spenders,0.4675,1
+1250,Dormant Low-Value,1,1,2,112,Budget Families,0.0159,8
+1272,Champions,3,4,3,343,Steady Mid-Spenders,0.1474,3
+1277,Champions,3,4,3,343,Affluent Big Spenders,0.085,5
+1291,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0641,5
+1295,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0068,10
+1307,Recent Light Buyers,4,2,1,421,Budget Families,0.0749,5
+1321,Recent Light Buyers,3,1,1,311,Budget Families,0.0214,8
+1324,Dormant Low-Value,1,1,2,112,Budget Families,0.0144,8
+1328,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0056,10
+1331,Dormant Low-Value,2,1,2,212,Budget Families,0.169,3
+1340,Champions,3,4,4,344,Affluent Big Spenders,0.3113,2
+1343,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0589,5
+1349,Recent Light Buyers,4,2,2,422,Budget Families,0.0258,7
+1351,Champions,3,4,4,344,Steady Mid-Spenders,0.3458,2
+1357,Dormant Low-Value,1,2,4,124,Deal Seekers,0.0186,8
+1361,Champions,3,3,4,334,Affluent Big Spenders,0.6189,1
+1362,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0868,4
+1371,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0101,9
+1377,Recent Light Buyers,3,2,2,322,Budget Families,0.1506,3
+1378,Champions,3,3,3,333,Deal Seekers,0.1062,4
+1379,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.1588,3
+1381,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1512,3
+1384,Recent Light Buyers,4,1,1,411,Budget Families,0.1067,4
+1386,Recent Light Buyers,4,1,1,411,Budget Families,0.0189,8
+1388,Recent Light Buyers,4,1,2,412,Budget Families,0.3839,2
+1399,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0485,6
+1402,Champions,4,3,4,434,Affluent Big Spenders,0.5955,1
+1403,Recent Light Buyers,3,1,1,311,Budget Families,0.0839,5
+1404,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0151,8
+1406,Champions,3,3,3,333,Deal Seekers,0.1575,3
+1407,Recent Light Buyers,4,1,1,411,Budget Families,0.0888,4
+1409,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0342,7
+1411,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.1288,4
+1419,Recent Light Buyers,4,1,2,412,Budget Families,0.0451,6
+1440,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0595,5
+1446,Champions,4,4,4,444,Affluent Big Spenders,0.0704,5
+1448,Recent Light Buyers,3,1,1,311,Budget Families,0.003,10
+1453,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0334,7
+1456,Champions,3,4,4,344,Deal Seekers,0.1726,3
+1458,Recent Light Buyers,3,1,1,311,Budget Families,0.0152,8
+1459,Champions,4,3,3,433,Steady Mid-Spenders,0.2026,3
+1461,Dormant Low-Value,1,1,1,111,Budget Families,0.0235,8
+1463,Recent Light Buyers,4,1,1,411,Budget Families,0.0603,5
+1473,Recent Light Buyers,4,1,2,412,Budget Families,0.3726,2
+1490,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.0346,7
+1491,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0212,8
+1497,Champions,4,3,3,433,Steady Mid-Spenders,0.4718,1
+1501,Champions,4,4,4,444,Affluent Big Spenders,0.9885,1
+1502,Dormant Low-Value,2,1,1,211,Budget Families,0.0274,7
+1503,Recent Light Buyers,3,1,2,312,Budget Families,0.0483,6
+1506,Recent Light Buyers,3,2,2,322,Budget Families,0.1352,3
+1509,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.9767,1
+1513,At-Risk Big Spenders,2,3,4,234,Deal Seekers,0.0302,7
+1515,Recent Light Buyers,4,1,1,411,Budget Families,0.0256,7
+1517,Dormant Low-Value,1,1,1,111,Budget Families,0.0244,7
+1518,Champions,3,4,3,343,Deal Seekers,0.0552,5
+1519,Recent Light Buyers,4,1,2,412,Budget Families,0.2945,2
+1523,Recent Light Buyers,3,1,2,312,Budget Families,0.0123,9
+1524,Champions,4,3,4,434,Steady Mid-Spenders,0.9103,1
+1542,Recent Light Buyers,3,3,2,332,Deal Seekers,0.0288,7
+1544,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1304,4
+1545,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0146,8
+1553,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.2162,3
+1570,Champions,4,4,3,443,Affluent Big Spenders,0.1109,4
+1577,Champions,4,3,4,434,Affluent Big Spenders,0.3498,2
+1581,Recent Light Buyers,4,1,1,411,Budget Families,0.0419,6
+1584,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0084,9
+1592,Champions,3,3,4,334,Affluent Big Spenders,0.6129,1
+1600,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0138,9
+1604,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0046,10
+1606,Dormant Low-Value,2,1,1,211,Budget Families,0.0269,7
+1612,Dormant Low-Value,1,1,1,111,Budget Families,0.0458,6
+1618,Champions,4,4,3,443,Steady Mid-Spenders,0.5395,1
+1619,Champions,4,3,4,434,Affluent Big Spenders,0.0723,5
+1626,Recent Light Buyers,3,1,1,311,Budget Families,0.1231,4
+1627,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.3132,2
+1628,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0498,6
+1630,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0404,6
+1631,Champions,4,4,4,444,Steady Mid-Spenders,0.5134,1
+1640,Recent Light Buyers,3,1,2,312,Budget Families,0.0136,9
+1646,Recent Light Buyers,3,1,1,311,Budget Families,0.0031,10
+1650,Champions,4,4,4,444,Affluent Big Spenders,0.0768,5
+1655,Dormant Low-Value,1,1,1,111,Budget Families,0.0069,10
+1663,Dormant Low-Value,1,1,1,111,Budget Families,0.0085,9
+1665,At-Risk Big Spenders,2,3,4,234,Deal Seekers,0.8088,1
+1672,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0031,10
+1676,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0374,6
+1685,Champions,4,4,4,444,Affluent Big Spenders,0.2023,3
+1710,Dormant Low-Value,2,2,2,222,Deal Seekers,0.2668,2
+1715,Recent Light Buyers,3,1,1,311,Budget Families,0.0521,6
+1717,Recent Light Buyers,3,2,2,322,Budget Families,0.0601,5
+1726,Recent Light Buyers,4,1,2,412,Budget Families,0.8143,1
+1729,Champions,4,3,4,434,Steady Mid-Spenders,0.0441,6
+1734,Recent Light Buyers,3,2,2,322,Budget Families,0.0352,7
+1740,Champions,4,3,3,433,Steady Mid-Spenders,0.2424,2
+1743,Dormant Low-Value,1,2,3,123,Affluent Big Spenders,0.0124,9
+1744,Dormant Low-Value,2,1,1,211,Budget Families,0.0427,6
+1745,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0487,6
+1755,Dormant Low-Value,1,1,2,112,Budget Families,0.0017,10
+1763,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.7299,1
+1764,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0318,7
+1772,Champions,4,3,4,434,Affluent Big Spenders,0.9084,1
+1773,Recent Light Buyers,3,1,1,311,Budget Families,0.1547,3
+1777,Recent Light Buyers,3,1,2,312,Budget Families,0.0844,5
+1802,Champions,4,3,3,433,Steady Mid-Spenders,0.0309,7
+1818,Recent Light Buyers,4,1,1,411,Budget Families,0.0245,7
+1826,Champions,4,3,4,434,Affluent Big Spenders,0.1619,3
+1829,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.7211,1
+1833,Dormant Low-Value,1,2,2,122,Budget Families,0.0103,9
+1834,Dormant Low-Value,1,1,1,111,Budget Families,0.0155,8
+1839,Recent Light Buyers,3,2,2,322,Budget Families,0.0958,4
+1857,Recent Light Buyers,4,1,2,412,Budget Families,0.1306,4
+1859,Champions,3,3,4,334,Affluent Big Spenders,0.4237,2
+1867,Champions,3,3,4,334,Steady Mid-Spenders,0.4716,1
+1876,Recent Light Buyers,4,1,2,412,Budget Families,0.1401,3
+1878,Dormant Low-Value,1,1,1,111,Budget Families,0.0061,10
+1880,Recent Light Buyers,4,1,2,412,Budget Families,0.0258,7
+1890,Dormant Low-Value,1,1,1,111,Budget Families,0.0134,9
+1891,Champions,4,3,4,434,Affluent Big Spenders,0.768,1
+1907,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.2104,3
+1911,Champions,4,4,4,444,Affluent Big Spenders,0.2316,2
+1915,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0283,7
+1916,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0098,9
+1920,Dormant Low-Value,2,1,2,212,Budget Families,0.0177,8
+1921,Dormant Low-Value,1,1,2,112,Budget Families,0.0041,10
+1927,Champions,3,3,3,333,Steady Mid-Spenders,0.0263,7
+1928,Dormant Low-Value,2,1,2,212,Budget Families,0.153,3
+1940,Recent Light Buyers,3,1,1,311,Budget Families,0.0638,5
+1945,Champions,4,3,4,434,Steady Mid-Spenders,0.6847,1
+1951,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.0114,9
+1958,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.0036,10
+1964,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0378,6
+1966,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0295,7
+1968,Recent Light Buyers,3,1,1,311,Budget Families,0.0843,5
+1970,Recent Light Buyers,4,1,2,412,Budget Families,0.2973,2
+1987,Recent Light Buyers,3,1,1,311,Budget Families,0.0347,7
+1990,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.4593,2
+1991,Recent Light Buyers,4,1,2,412,Budget Families,0.0604,5
+1992,Recent Light Buyers,4,2,3,423,Steady Mid-Spenders,0.2138,3
+1993,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1477,3
+1994,Recent Light Buyers,4,1,1,411,Budget Families,0.0592,5
+1998,Dormant Low-Value,1,1,2,112,Budget Families,0.0195,8
+2002,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.1374,3
+2004,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0669,5
+2005,Dormant Low-Value,1,1,2,112,Budget Families,0.0055,10
+2008,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0157,8
+2021,Champions,3,4,4,344,Affluent Big Spenders,0.0196,8
+2036,Champions,3,3,3,333,Steady Mid-Spenders,0.0346,7
+2055,Recent Light Buyers,3,1,1,311,Budget Families,0.1116,4
+2061,Dormant Low-Value,2,1,2,212,Budget Families,0.0929,4
+2066,Dormant Low-Value,2,1,2,212,Budget Families,0.0742,5
+2072,Champions,3,3,4,334,Deal Seekers,0.4671,1
+2075,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0222,8
+2079,Champions,4,4,4,444,Affluent Big Spenders,0.0636,5
+2088,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.2498,2
+2098,Recent Light Buyers,3,1,1,311,Budget Families,0.0565,5
+2106,Dormant Low-Value,1,1,1,111,Budget Families,0.0046,10
+2109,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.4648,2
+2114,Champions,4,4,4,444,Affluent Big Spenders,0.8716,1
+2115,Dormant Low-Value,2,1,1,211,Budget Families,0.0088,9
+2118,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0093,9
+2125,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0209,8
+2130,Recent Light Buyers,4,2,2,422,Budget Families,0.0442,6
+2131,Champions,3,4,4,344,Steady Mid-Spenders,0.4089,2
+2134,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0903,4
+2139,Recent Light Buyers,4,1,1,411,Budget Families,0.0287,7
+2147,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1363,3
+2150,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1325,4
+2154,Recent Light Buyers,3,1,1,311,Budget Families,0.2063,3
+2156,Recent Light Buyers,3,1,1,311,Budget Families,0.0395,6
+2157,Recent Light Buyers,3,1,2,312,Budget Families,0.027,7
+2162,Champions,4,3,3,433,Steady Mid-Spenders,0.0241,7
+2166,Dormant Low-Value,2,1,1,211,Budget Families,0.0414,6
+2173,Recent Light Buyers,4,1,1,411,Budget Families,0.1074,4
+2174,Recent Light Buyers,3,1,1,311,Budget Families,0.0306,7
+2176,Champions,3,3,4,334,Steady Mid-Spenders,0.8821,1
+2181,Champions,3,3,4,334,Affluent Big Spenders,0.0548,6
+2186,Champions,3,4,4,344,Affluent Big Spenders,0.8837,1
+2202,Dormant Low-Value,1,1,1,111,Budget Families,0.0068,10
+2217,Recent Light Buyers,3,1,1,311,Budget Families,0.0218,8
+2223,At-Risk Big Spenders,2,4,4,244,Deal Seekers,0.5711,1
+2225,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.548,1
+2227,Dormant Low-Value,1,2,2,122,Budget Families,0.0305,7
+2230,Dormant Low-Value,1,2,1,121,Budget Families,0.0032,10
+2245,Dormant Low-Value,2,2,2,222,Budget Families,0.0285,7
+2246,Dormant Low-Value,1,2,2,122,Budget Families,0.0066,10
+2253,Recent Light Buyers,4,1,2,412,Budget Families,0.1385,3
+2254,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0292,7
+2256,Recent Light Buyers,3,1,1,311,Budget Families,0.0079,9
+2258,Dormant Low-Value,1,1,1,111,Budget Families,0.0353,7
+2261,Recent Light Buyers,4,1,1,411,Budget Families,0.0842,5
+2262,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0173,8
+2276,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.031,7
+2278,Dormant Low-Value,1,1,2,112,Budget Families,0.109,4
+2281,Recent Light Buyers,3,1,1,311,Budget Families,0.3475,2
+2285,Recent Light Buyers,4,2,2,422,Budget Families,0.1603,3
+2286,Recent Light Buyers,3,2,2,322,Budget Families,0.1126,4
+2292,Dormant Low-Value,1,1,1,111,Budget Families,0.0143,9
+2295,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0017,10
+2296,Recent Light Buyers,4,1,1,411,Budget Families,0.1822,3
+2304,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0022,10
+2308,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0988,4
+2315,Dormant Low-Value,2,1,2,212,Budget Families,0.036,7
+2320,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0128,9
+2324,Champions,4,4,4,444,Affluent Big Spenders,0.2007,3
+2326,Recent Light Buyers,4,1,2,412,Budget Families,0.1311,4
+2337,Dormant Low-Value,1,2,1,121,Budget Families,0.0276,7
+2345,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0183,8
+2350,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0581,5
+2371,Recent Light Buyers,4,2,2,422,Budget Families,0.0485,6
+2375,Dormant Low-Value,1,1,1,111,Budget Families,0.0156,8
+2379,Recent Light Buyers,3,2,4,324,Steady Mid-Spenders,0.6947,1
+2387,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1806,3
+2392,Dormant Low-Value,2,2,2,222,Budget Families,0.0177,8
+2404,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1226,4
+2406,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0115,9
+2407,Champions,4,4,4,444,Affluent Big Spenders,0.704,1
+2408,Champions,4,4,3,443,Deal Seekers,0.1512,3
+2410,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0344,7
+2415,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0209,8
+2416,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0197,8
+2426,Champions,3,4,3,343,Affluent Big Spenders,0.2773,2
+2428,Recent Light Buyers,4,2,2,422,Budget Families,0.0699,5
+2429,Champions,4,3,4,434,Steady Mid-Spenders,0.3527,2
+2431,Dormant Low-Value,2,1,1,211,Budget Families,0.0615,5
+2437,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.2216,3
+2445,Dormant Low-Value,1,1,1,111,Budget Families,0.0112,9
+2447,Dormant Low-Value,2,1,2,212,Budget Families,0.0534,6
+2452,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1773,3
+2453,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0133,9
+2456,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0082,9
+2457,Recent Light Buyers,4,1,1,411,Budget Families,0.052,6
+2461,Dormant Low-Value,1,1,1,111,Budget Families,0.0111,9
+2471,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0124,9
+2478,Recent Light Buyers,3,1,1,311,Budget Families,0.0132,9
+2488,Dormant Low-Value,1,2,1,121,Budget Families,0.0454,6
+2493,Champions,3,3,3,333,Steady Mid-Spenders,0.0283,7
+2495,Champions,4,4,3,443,Affluent Big Spenders,0.0097,9
+2499,Champions,3,3,3,333,Steady Mid-Spenders,0.0649,5
+2516,Dormant Low-Value,1,1,2,112,Budget Families,0.0094,9
+2518,Recent Light Buyers,4,1,1,411,Budget Families,0.1719,3
+2521,Recent Light Buyers,4,1,1,411,Budget Families,0.5343,1
+2525,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0515,6
+2532,Dormant Low-Value,1,2,4,124,Affluent Big Spenders,0.1037,4
+2534,Recent Light Buyers,4,2,2,422,Budget Families,0.0473,6
+2535,Champions,4,4,3,443,Steady Mid-Spenders,0.9699,1
+2541,Recent Light Buyers,4,1,1,411,Budget Families,0.0963,4
+2544,Dormant Low-Value,2,2,2,222,Budget Families,0.02,8
+2546,Recent Light Buyers,4,1,2,412,Budget Families,0.0366,6
+2549,Dormant Low-Value,1,1,1,111,Budget Families,0.0083,9
+2552,Champions,4,3,3,433,Deal Seekers,0.4015,2
+2557,Dormant Low-Value,2,1,1,211,Budget Families,0.2284,2
+2561,Champions,3,4,4,344,Steady Mid-Spenders,0.4675,1
+2563,Dormant Low-Value,1,1,1,111,Budget Families,0.0014,10
+2564,Dormant Low-Value,1,2,2,122,Budget Families,0.0061,10
+2565,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.2175,3
+2569,Recent Light Buyers,3,1,1,311,Budget Families,0.1384,3
+2570,Champions,3,4,3,343,Steady Mid-Spenders,0.5803,1
+2574,Champions,3,3,4,334,Steady Mid-Spenders,0.9123,1
+2579,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0048,10
+2587,Recent Light Buyers,4,1,1,411,Budget Families,0.0122,9
+2589,Dormant Low-Value,2,2,1,221,Budget Families,0.0277,7
+2591,Champions,3,3,3,333,Steady Mid-Spenders,0.0567,5
+2607,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0896,4
+2611,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1376,3
+2612,Champions,3,4,4,344,Affluent Big Spenders,0.0716,5
+2613,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.015,8
+2620,Recent Light Buyers,3,1,1,311,Budget Families,0.0382,6
+2625,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0619,5
+2631,Champions,3,3,4,334,Affluent Big Spenders,0.1222,4
+2632,Champions,4,3,3,433,Deal Seekers,0.4661,2
+2634,Recent Light Buyers,4,2,2,422,Budget Families,0.0987,4
+2639,Recent Light Buyers,3,2,1,321,Budget Families,0.0512,6
+2656,Dormant Low-Value,2,1,1,211,Budget Families,0.0847,5
+2661,Dormant Low-Value,1,2,1,121,Budget Families,0.0128,9
+2666,Champions,4,4,3,443,Steady Mid-Spenders,0.0442,6
+2669,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0333,7
+2674,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.1387,3
+2677,Recent Light Buyers,4,2,2,422,Deal Seekers,0.129,4
+2678,Dormant Low-Value,2,2,2,222,Budget Families,0.1903,3
+2681,Champions,4,3,3,433,Affluent Big Spenders,0.0258,7
+2683,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0116,9
+2686,Recent Light Buyers,3,1,1,311,Budget Families,0.0111,9
+2694,Recent Light Buyers,3,1,1,311,Budget Families,0.0089,9
+2698,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0884,4
+2711,Recent Light Buyers,4,1,1,411,Budget Families,0.0923,4
+2712,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.002,10
+2715,Recent Light Buyers,4,2,2,422,Deal Seekers,0.6298,1
+2724,Recent Light Buyers,3,1,1,311,Budget Families,0.035,7
+2727,Recent Light Buyers,4,2,3,423,Steady Mid-Spenders,0.0471,6
+2730,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0354,7
+2736,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.008,9
+2740,Dormant Low-Value,1,2,2,122,Budget Families,0.0142,9
+2747,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1115,4
+2781,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.5381,1
+2782,Champions,4,3,3,433,Steady Mid-Spenders,0.0547,6
+2793,Champions,4,4,3,443,Steady Mid-Spenders,0.107,4
+2795,Recent Light Buyers,4,1,1,411,Budget Families,0.1347,3
+2797,Champions,3,4,4,344,Affluent Big Spenders,0.0352,7
+2798,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.8874,1
+2802,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0744,5
+2804,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1379,3
+2807,Champions,4,4,3,443,Steady Mid-Spenders,0.1581,3
+2811,Recent Light Buyers,4,1,1,411,Budget Families,0.033,7
+2814,Recent Light Buyers,4,1,1,411,Budget Families,0.0765,5
+2815,Recent Light Buyers,3,2,2,322,Budget Families,0.0145,8
+2826,Recent Light Buyers,3,1,1,311,Budget Families,0.0105,9
+2829,Champions,3,4,3,343,Steady Mid-Spenders,0.3117,2
+2831,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0014,10
+2836,Dormant Low-Value,2,1,1,211,Budget Families,0.0134,9
+2849,Champions,3,4,4,344,Deal Seekers,0.1726,3
+2853,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0293,7
+2861,Dormant Low-Value,1,1,1,111,Budget Families,0.0618,5
+2863,At-Risk Big Spenders,2,3,4,234,Deal Seekers,0.222,3
+2868,Recent Light Buyers,3,1,1,311,Budget Families,0.1322,4
+2870,Champions,4,3,3,433,Deal Seekers,0.2801,2
+2874,Recent Light Buyers,4,1,1,411,Budget Families,0.2102,3
+2875,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0021,10
+2877,Champions,4,3,3,433,Deal Seekers,0.0996,4
+2878,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0037,10
+2882,Champions,3,3,3,333,Steady Mid-Spenders,0.337,2
+2886,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.5726,1
+2891,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.2086,3
+2894,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.8199,1
+2895,Dormant Low-Value,1,2,2,122,Budget Families,0.0277,7
+2902,Dormant Low-Value,1,1,1,111,Budget Families,0.0194,8
+2909,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.114,4
+2918,Dormant Low-Value,2,2,2,222,Budget Families,0.033,7
+2920,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1285,4
+2926,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.5669,1
+2928,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1611,3
+2929,Recent Light Buyers,3,2,2,322,Budget Families,0.3175,2
+2930,Champions,4,3,4,434,Affluent Big Spenders,0.2347,2
+2931,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.3121,2
+2936,Recent Light Buyers,3,1,1,311,Budget Families,0.0124,9
+2937,Champions,3,4,3,343,Steady Mid-Spenders,0.0825,5
+2939,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0078,9
+2942,Champions,4,3,3,433,Steady Mid-Spenders,0.7028,1
+2945,Recent Light Buyers,3,1,1,311,Budget Families,0.1855,3
+2948,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0129,9
+2952,Dormant Low-Value,1,2,2,122,Budget Families,0.0141,9
+2958,Dormant Low-Value,2,2,1,221,Budget Families,0.0059,10
+2961,Dormant Low-Value,1,3,2,132,Steady Mid-Spenders,0.1162,4
+2963,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0201,8
+2964,Recent Light Buyers,4,1,2,412,Budget Families,0.1421,3
+2968,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.7857,1
+2975,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0963,4
+2980,Dormant Low-Value,2,2,1,221,Budget Families,0.0658,5
+2986,Dormant Low-Value,1,1,1,111,Budget Families,0.0018,10
+2995,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0148,8
+3005,Champions,4,4,4,444,Affluent Big Spenders,0.8613,1
+3006,Dormant Low-Value,1,1,1,111,Budget Families,0.0461,6
+3007,Recent Light Buyers,3,1,1,311,Budget Families,0.0646,5
+3009,Champions,4,3,4,434,Steady Mid-Spenders,0.9868,1
+3010,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.3484,2
+3011,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0238,7
+3025,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.3316,2
+3032,Dormant Low-Value,1,2,2,122,Budget Families,0.0183,8
+3033,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0688,5
+3037,Champions,3,3,3,333,Steady Mid-Spenders,0.0644,5
+3050,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0256,7
+3056,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.054,6
+3066,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0692,5
+3068,Recent Light Buyers,4,1,1,411,Budget Families,0.105,4
+3074,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.2117,3
+3075,Recent Light Buyers,3,3,2,332,Affluent Big Spenders,0.0213,8
+3076,Champions,4,3,3,433,Steady Mid-Spenders,0.0502,6
+3081,Dormant Low-Value,2,1,1,211,Budget Families,0.0256,7
+3083,Dormant Low-Value,1,3,2,132,Deal Seekers,0.0098,9
+3091,Champions,3,4,3,343,Steady Mid-Spenders,0.0168,8
+3099,Recent Light Buyers,3,2,2,322,Deal Seekers,0.2233,3
+3102,Recent Light Buyers,3,1,1,311,Budget Families,0.0295,7
+3104,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1832,3
+3107,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0106,9
+3112,Recent Light Buyers,4,1,1,411,Budget Families,0.0586,5
+3117,Dormant Low-Value,1,2,3,123,Steady Mid-Spenders,0.0227,8
+3120,Recent Light Buyers,3,1,1,311,Budget Families,0.0313,7
+3129,Recent Light Buyers,3,1,1,311,Budget Families,0.0121,9
+3130,Dormant Low-Value,1,2,1,121,Budget Families,0.0129,9
+3136,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0184,8
+3138,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.9944,1
+3139,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1782,3
+3152,Dormant Low-Value,1,2,2,122,Budget Families,0.0027,10
+3153,Recent Light Buyers,4,1,1,411,Budget Families,0.0405,6
+3158,Recent Light Buyers,4,1,1,411,Budget Families,0.2246,2
+3170,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.016,8
+3174,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.9827,1
+3179,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0853,5
+3182,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0912,4
+3194,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0092,9
+3197,Champions,3,3,3,333,Steady Mid-Spenders,0.0179,8
+3202,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.672,1
+3220,Recent Light Buyers,3,2,2,322,Budget Families,0.1136,4
+3225,Dormant Low-Value,2,2,2,222,Deal Seekers,0.1163,4
+3231,Dormant Low-Value,1,1,1,111,Budget Families,0.0047,10
+3233,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.011,9
+3254,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0252,7
+3262,Champions,3,4,4,344,Affluent Big Spenders,0.3468,2
+3265,Recent Light Buyers,3,1,1,311,Budget Families,0.0848,5
+3266,Dormant Low-Value,1,2,2,122,Budget Families,0.0032,10
+3267,Champions,3,3,3,333,Steady Mid-Spenders,0.0447,6
+3270,Dormant Low-Value,1,2,2,122,Budget Families,0.0235,8
+3276,Dormant Low-Value,2,2,2,222,Budget Families,0.0166,8
+3277,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.6168,1
+3281,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0056,10
+3283,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0039,10
+3286,Dormant Low-Value,2,1,1,211,Budget Families,0.019,8
+3298,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.0327,7
+3308,Dormant Low-Value,2,2,2,222,Budget Families,0.0064,10
+3310,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0142,9
+3312,Recent Light Buyers,4,2,2,422,Budget Families,0.0862,5
+3321,Champions,3,3,3,333,Steady Mid-Spenders,0.0279,7
+3332,Dormant Low-Value,1,2,2,122,Budget Families,0.1275,4
+3334,Champions,3,4,4,344,Affluent Big Spenders,0.3778,2
+3336,Dormant Low-Value,1,2,3,123,Steady Mid-Spenders,0.0436,6
+3340,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1227,4
+3363,Dormant Low-Value,1,1,1,111,Budget Families,0.0034,10
+3376,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.1225,4
+3381,Dormant Low-Value,2,2,2,222,Budget Families,0.004,10
+3386,Dormant Low-Value,2,2,2,222,Budget Families,0.024,7
+3388,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1694,3
+3389,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0247,7
+3403,Champions,4,4,4,444,Steady Mid-Spenders,0.1607,3
+3406,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.044,6
+3409,Dormant Low-Value,2,2,2,222,Budget Families,0.2238,2
+3412,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1055,4
+3421,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.054,6
+3422,Dormant Low-Value,2,2,4,224,Steady Mid-Spenders,0.6933,1
+3426,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0214,8
+3427,Champions,4,4,3,443,Deal Seekers,0.1954,3
+3428,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0269,7
+3433,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.2778,2
+3434,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.014,9
+3436,Recent Light Buyers,4,1,1,411,Budget Families,0.0164,8
+3439,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0493,6
+3445,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.1336,3
+3463,Champions,3,4,3,343,Steady Mid-Spenders,0.0044,10
+3469,Dormant Low-Value,1,2,2,122,Budget Families,0.0656,5
+3478,Champions,4,4,3,443,Deal Seekers,0.0385,6
+3479,Recent Light Buyers,3,1,1,311,Budget Families,0.37,2
+3483,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.6816,1
+3491,Champions,3,4,4,344,Steady Mid-Spenders,0.0941,4
+3498,Champions,4,4,3,443,Steady Mid-Spenders,0.4857,1
+3503,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0489,6
+3507,Recent Light Buyers,3,2,4,324,Steady Mid-Spenders,0.5498,1
+3515,Dormant Low-Value,1,2,2,122,Budget Families,0.0111,9
+3517,Recent Light Buyers,3,2,2,322,Budget Families,0.2023,3
+3518,Recent Light Buyers,3,1,1,311,Budget Families,0.1058,4
+3520,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.9639,1
+3523,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0164,8
+3524,Recent Light Buyers,4,2,2,422,Budget Families,0.4076,2
+3525,Recent Light Buyers,4,1,1,411,Budget Families,0.0849,5
+3526,Dormant Low-Value,2,1,1,211,Budget Families,0.0063,10
+3535,Dormant Low-Value,2,2,3,223,Affluent Big Spenders,0.0391,6
+3536,Dormant Low-Value,2,1,1,211,Budget Families,0.02,8
+3537,Dormant Low-Value,2,2,2,222,Budget Families,0.0762,5
+3547,Recent Light Buyers,4,1,1,411,Budget Families,0.163,3
+3551,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0135,9
+3559,Dormant Low-Value,1,2,1,121,Budget Families,0.0034,10
+3560,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0903,4
+3565,Dormant Low-Value,2,2,2,222,Budget Families,0.0048,10
+3570,Dormant Low-Value,2,2,2,222,Budget Families,0.014,9
+3571,Champions,3,3,4,334,Steady Mid-Spenders,0.4174,2
+3578,Recent Light Buyers,3,2,2,322,Budget Families,0.0821,5
+3584,Champions,3,4,4,344,Steady Mid-Spenders,0.9173,1
+3594,At-Risk Big Spenders,2,4,3,243,Deal Seekers,0.0382,6
+3595,Champions,3,4,4,344,Affluent Big Spenders,0.012,9
+3598,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0113,9
+3599,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0598,5
+3602,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0209,8
+3619,Champions,4,3,4,434,Affluent Big Spenders,0.7811,1
+3623,Dormant Low-Value,2,2,1,221,Budget Families,0.0065,10
+3628,Dormant Low-Value,1,1,2,112,Budget Families,0.0135,9
+3629,Recent Light Buyers,4,2,2,422,Budget Families,0.461,2
+3635,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0114,9
+3641,Dormant Low-Value,1,1,1,111,Budget Families,0.0111,9
+3643,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0524,6
+3645,Recent Light Buyers,4,2,2,422,Budget Families,0.4272,2
+3657,Recent Light Buyers,4,2,2,422,Budget Families,0.5141,1
+3661,Champions,3,3,4,334,Affluent Big Spenders,0.3683,2
+3665,Recent Light Buyers,3,2,1,321,Budget Families,0.0224,8
+3667,Champions,4,4,4,444,Steady Mid-Spenders,0.9222,1
+3673,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0326,7
+3678,Champions,4,3,3,433,Deal Seekers,0.8725,1
+3690,Champions,4,4,4,444,Affluent Big Spenders,0.4169,2
+3696,Dormant Low-Value,2,1,1,211,Budget Families,0.0156,8
+3697,Recent Light Buyers,4,2,2,422,Budget Families,0.1098,4
+3698,Champions,4,3,4,434,Affluent Big Spenders,0.7147,1
+3706,Dormant Low-Value,2,2,2,222,Budget Families,0.3795,2
+3710,Recent Light Buyers,3,1,2,312,Budget Families,0.1945,3
+3711,Champions,4,4,4,444,Affluent Big Spenders,0.364,2
+3712,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.2251,2
+3717,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0285,7
+3722,Dormant Low-Value,1,1,1,111,Budget Families,0.0068,10
+3725,Champions,4,3,4,434,Affluent Big Spenders,0.9958,1
+3726,Dormant Low-Value,2,1,1,211,Budget Families,0.0079,9
+3732,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0245,7
+3745,Dormant Low-Value,1,2,2,122,Budget Families,0.0416,6
+3749,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0274,7
+3759,Champions,3,4,4,344,Steady Mid-Spenders,0.0739,5
+3762,Champions,3,3,3,333,Affluent Big Spenders,0.5523,1
+3766,Champions,4,3,3,433,Steady Mid-Spenders,0.583,1
+3767,Champions,4,4,3,443,Steady Mid-Spenders,0.0487,6
+3769,Recent Light Buyers,4,1,1,411,Budget Families,0.031,7
+3783,Recent Light Buyers,3,2,2,322,Budget Families,0.0078,9
+3790,Recent Light Buyers,3,1,1,311,Budget Families,0.0059,10
+3798,Dormant Low-Value,1,2,2,122,Budget Families,0.0054,10
+3799,Champions,4,4,3,443,Steady Mid-Spenders,0.0309,7
+3807,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0189,8
+3828,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0117,9
+3829,Dormant Low-Value,1,1,1,111,Budget Families,0.0003,10
+3830,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0038,10
+3834,Champions,3,4,3,343,Steady Mid-Spenders,0.0859,5
+3839,Dormant Low-Value,1,2,2,122,Budget Families,0.0055,10
+3846,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0456,6
+3850,Dormant Low-Value,2,1,1,211,Budget Families,0.0142,9
+3852,Champions,3,4,3,343,Steady Mid-Spenders,0.0137,9
+3855,Dormant Low-Value,2,2,2,222,Budget Families,0.0522,6
+3856,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0097,9
+3859,Champions,3,4,4,344,Steady Mid-Spenders,0.0087,9
+3865,Recent Light Buyers,4,2,2,422,Budget Families,0.1921,3
+3867,Champions,3,4,4,344,Steady Mid-Spenders,0.0111,9
+3870,Champions,3,4,3,343,Affluent Big Spenders,0.0367,6
+3878,Recent Light Buyers,4,1,1,411,Budget Families,0.1337,3
+3885,Recent Light Buyers,4,1,1,411,Budget Families,0.2663,2
+3887,Recent Light Buyers,4,1,2,412,Budget Families,0.5904,1
+3896,Recent Light Buyers,4,1,1,411,Budget Families,0.0728,5
+3900,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0046,10
+3910,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.872,1
+3916,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0129,9
+3919,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.471,1
+3921,Dormant Low-Value,1,2,2,122,Budget Families,0.1299,4
+3924,Champions,3,4,3,343,Steady Mid-Spenders,0.1206,4
+3933,Champions,3,3,3,333,Deal Seekers,0.1719,3
+3934,Champions,3,3,3,333,Steady Mid-Spenders,0.0245,7
+3945,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.4871,1
+3955,Recent Light Buyers,4,1,1,411,Budget Families,0.0898,4
+3967,Champions,4,4,3,443,Affluent Big Spenders,0.0177,8
+3968,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.7402,1
+3969,Recent Light Buyers,3,2,2,322,Budget Families,0.0281,7
+3972,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0237,7
+3979,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.1336,3
+4001,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0247,7
+4002,Champions,4,4,4,444,Affluent Big Spenders,0.0276,7
+4012,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.1829,3
+4023,Recent Light Buyers,3,2,2,322,Budget Families,0.26,2
+4037,Dormant Low-Value,1,1,1,111,Budget Families,0.0363,6
+4042,Dormant Low-Value,1,2,2,122,Budget Families,0.1284,4
+4047,Champions,4,3,3,433,Steady Mid-Spenders,0.0312,7
+4050,Dormant Low-Value,2,2,2,222,Budget Families,0.0069,10
+4055,Recent Light Buyers,3,2,1,321,Budget Families,0.0039,10
+4058,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.1519,3
+4065,Champions,4,3,3,433,Steady Mid-Spenders,0.1284,4
+4066,Dormant Low-Value,1,1,1,111,Budget Families,0.0131,9
+4070,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.4847,1
+4073,Champions,4,4,4,444,Affluent Big Spenders,0.4048,2
+4084,Champions,3,4,3,343,Steady Mid-Spenders,0.0067,10
+4086,Dormant Low-Value,1,1,1,111,Budget Families,0.0542,6
+4088,Recent Light Buyers,4,2,2,422,Budget Families,0.1794,3
+4093,Dormant Low-Value,2,2,3,223,Deal Seekers,0.0461,6
+4094,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0239,7
+4095,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0629,5
+4096,Recent Light Buyers,4,2,2,422,Budget Families,0.1403,3
+4098,Recent Light Buyers,4,2,1,421,Budget Families,0.0262,7
+4099,Recent Light Buyers,4,1,1,411,Budget Families,0.1929,3
+4102,Recent Light Buyers,3,1,1,311,Budget Families,0.0196,8
+4107,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0201,8
+4114,Champions,4,4,4,444,Affluent Big Spenders,0.2636,2
+4119,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0827,5
+4120,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0508,6
+4122,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.4423,2
+4127,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0628,5
+4128,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0294,7
+4136,Dormant Low-Value,2,2,2,222,Budget Families,0.1011,4
+4137,Champions,3,3,4,334,Affluent Big Spenders,0.0964,4
+4138,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0634,5
+4141,Champions,3,4,3,343,Steady Mid-Spenders,0.0324,7
+4148,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0125,9
+4149,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0232,8
+4168,Champions,3,3,3,333,Deal Seekers,0.1583,3
+4174,Dormant Low-Value,1,2,2,122,Budget Families,0.0035,10
+4179,Dormant Low-Value,1,1,1,111,Budget Families,0.0091,9
+4184,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0093,9
+4186,Recent Light Buyers,4,2,2,422,Budget Families,0.0534,6
+4188,Dormant Low-Value,2,2,2,222,Budget Families,0.4099,2
+4198,Recent Light Buyers,4,1,1,411,Budget Families,0.0547,6
+4200,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0021,10
+4201,Champions,3,3,3,333,Deal Seekers,0.1572,3
+4207,Champions,3,4,4,344,Affluent Big Spenders,0.6053,1
+4211,Recent Light Buyers,4,1,1,411,Budget Families,0.0888,4
+4216,Champions,3,4,4,344,Affluent Big Spenders,0.8989,1
+4220,Recent Light Buyers,3,2,2,322,Budget Families,0.0323,7
+4227,Dormant Low-Value,1,2,1,121,Budget Families,0.0062,10
+4240,Dormant Low-Value,1,1,1,111,Budget Families,0.0408,6
+4246,Recent Light Buyers,4,1,2,412,Budget Families,0.6417,1
+4248,Champions,4,4,4,444,Affluent Big Spenders,0.3227,2
+4252,Dormant Low-Value,2,2,2,222,Budget Families,0.0038,10
+4259,Dormant Low-Value,1,1,1,111,Budget Families,0.0144,8
+4261,Champions,4,4,4,444,Affluent Big Spenders,0.8639,1
+4268,Dormant Low-Value,2,2,2,222,Budget Families,0.006,10
+4271,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0481,6
+4278,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1082,4
+4279,Dormant Low-Value,1,1,1,111,Budget Families,0.0055,10
+4286,Champions,4,4,3,443,Steady Mid-Spenders,0.3962,2
+4290,Recent Light Buyers,4,1,1,411,Budget Families,0.0307,7
+4297,Dormant Low-Value,2,1,1,211,Budget Families,0.0069,10
+4298,Dormant Low-Value,2,1,1,211,Budget Families,0.0057,10
+4299,Champions,3,4,4,344,Deal Seekers,0.4735,1
+4301,Recent Light Buyers,4,1,1,411,Budget Families,0.5359,1
+4303,Dormant Low-Value,1,1,2,112,Budget Families,0.1129,4
+4310,Champions,3,4,4,344,Affluent Big Spenders,0.3161,2
+4320,Champions,4,4,3,443,Steady Mid-Spenders,0.1635,3
+4322,Champions,4,4,4,444,Affluent Big Spenders,0.038,6
+4324,Champions,3,3,3,333,Deal Seekers,0.1165,4
+4328,Dormant Low-Value,1,2,1,121,Budget Families,0.0087,9
+4329,Recent Light Buyers,3,1,1,311,Budget Families,0.007,10
+4331,Champions,3,4,4,344,Affluent Big Spenders,0.2412,2
+4333,Dormant Low-Value,1,2,1,121,Budget Families,0.0192,8
+4338,Recent Light Buyers,3,1,1,311,Budget Families,0.1598,3
+4339,Champions,3,4,3,343,Steady Mid-Spenders,0.0085,9
+4345,Recent Light Buyers,3,1,1,311,Budget Families,0.0308,7
+4351,Dormant Low-Value,1,1,1,111,Budget Families,0.1155,4
+4356,Dormant Low-Value,2,2,4,224,Steady Mid-Spenders,0.3981,2
+4368,Dormant Low-Value,2,2,2,222,Budget Families,0.0102,9
+4369,Champions,3,3,4,334,Affluent Big Spenders,0.0948,4
+4370,Dormant Low-Value,1,2,2,122,Budget Families,0.0026,10
+4376,Recent Light Buyers,3,2,2,322,Budget Families,0.3893,2
+4377,Champions,3,3,3,333,Steady Mid-Spenders,0.579,1
+4381,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0113,9
+4385,Dormant Low-Value,1,2,1,121,Budget Families,0.0405,6
+4390,Champions,4,4,3,443,Steady Mid-Spenders,0.0074,9
+4391,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.07,5
+4394,Champions,3,4,4,344,Affluent Big Spenders,0.1021,4
+4399,Champions,4,3,4,434,Affluent Big Spenders,0.0463,6
+4405,Champions,4,4,3,443,Steady Mid-Spenders,0.0261,7
+4406,Champions,3,4,4,344,Steady Mid-Spenders,0.1286,4
+4415,Recent Light Buyers,4,1,1,411,Budget Families,0.1025,4
+4418,Champions,3,4,4,344,Affluent Big Spenders,0.1452,3
+4426,Champions,3,3,3,333,Deal Seekers,0.36,2
+4427,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.6627,1
+4432,Dormant Low-Value,1,1,1,111,Budget Families,0.0582,5
+4436,Recent Light Buyers,3,2,2,322,Budget Families,0.3676,2
+4437,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0146,8
+4440,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0455,6
+4442,Dormant Low-Value,2,2,2,222,Budget Families,0.0571,5
+4444,Recent Light Buyers,3,1,1,311,Budget Families,0.0191,8
+4452,Recent Light Buyers,4,3,2,432,Deal Seekers,0.7322,1
+4459,Recent Light Buyers,4,1,1,411,Budget Families,0.3108,2
+4470,Recent Light Buyers,4,2,2,422,Budget Families,0.1019,4
+4472,Recent Light Buyers,3,1,1,311,Budget Families,0.0198,8
+4475,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0385,6
+4477,Champions,4,3,3,433,Steady Mid-Spenders,0.0324,7
+4478,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0226,8
+4480,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0137,9
+4483,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1668,3
+4487,Dormant Low-Value,2,2,2,222,Budget Families,0.0796,5
+4491,Champions,4,3,4,434,Deal Seekers,0.6896,1
+4500,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0183,8
+4501,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0165,8
+4507,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1188,4
+4508,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0239,7
+4518,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0196,8
+4530,Champions,3,4,4,344,Affluent Big Spenders,0.6856,1
+4541,Dormant Low-Value,1,2,2,122,Budget Families,0.0057,10
+4543,Champions,3,3,4,334,Affluent Big Spenders,0.4554,2
+4547,Dormant Low-Value,1,1,1,111,Budget Families,0.0067,10
+4548,Dormant Low-Value,2,1,1,211,Budget Families,0.018,8
+4550,Dormant Low-Value,2,1,2,212,Budget Families,0.0079,9
+4552,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.1247,4
+4554,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0037,10
+4557,Recent Light Buyers,4,2,1,421,Budget Families,0.0722,5
+4580,Champions,3,4,4,344,Affluent Big Spenders,0.8354,1
+4587,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0205,8
+4597,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0063,10
+4599,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0078,9
+4603,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0056,10
+4607,Champions,4,3,3,433,Affluent Big Spenders,0.0673,5
+4608,Champions,4,4,3,443,Affluent Big Spenders,0.0576,5
+4609,Champions,4,3,3,433,Steady Mid-Spenders,0.046,6
+4611,Champions,3,4,4,344,Affluent Big Spenders,0.5012,1
+4619,Recent Light Buyers,4,4,2,442,Affluent Big Spenders,0.4248,2
+4637,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.2687,2
+4640,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0578,5
+4643,Recent Light Buyers,3,2,2,322,Budget Families,0.1355,3
+4646,Champions,3,4,3,343,Affluent Big Spenders,0.0586,5
+4653,Recent Light Buyers,3,2,2,322,Budget Families,0.0814,5
+4654,Champions,3,3,4,334,Affluent Big Spenders,0.0723,5
+4656,Champions,3,4,3,343,Deal Seekers,0.8402,1
+4669,Recent Light Buyers,3,2,2,322,Budget Families,0.0091,9
+4673,Champions,4,3,4,434,Steady Mid-Spenders,0.6397,1
+4676,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0128,9
+4679,Champions,3,4,4,344,Steady Mid-Spenders,0.0043,10
+4682,Dormant Low-Value,1,2,2,122,Affluent Big Spenders,0.0043,10
+4686,Champions,3,4,4,344,Affluent Big Spenders,0.1274,4
+4687,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0164,8
+4690,Champions,3,3,3,333,Deal Seekers,0.0568,5
+4692,Recent Light Buyers,4,2,2,422,Budget Families,0.7329,1
+4697,Dormant Low-Value,2,3,2,232,Steady Mid-Spenders,0.1415,3
+4698,Champions,3,3,3,333,Steady Mid-Spenders,0.0602,5
+4702,Champions,4,3,4,434,Steady Mid-Spenders,0.866,1
+4706,Dormant Low-Value,2,1,1,211,Budget Families,0.0636,5
+4712,Recent Light Buyers,4,2,2,422,Budget Families,0.149,3
+4713,Recent Light Buyers,4,2,2,422,Budget Families,0.1703,3
+4725,Dormant Low-Value,2,2,1,221,Budget Families,0.0033,10
+4741,Champions,4,3,3,433,Steady Mid-Spenders,0.084,5
+4743,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0146,8
+4749,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.08,5
+4754,Dormant Low-Value,1,2,2,122,Budget Families,0.0052,10
+4756,Champions,3,4,4,344,Affluent Big Spenders,0.0418,6
+4764,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0879,4
+4767,Champions,3,4,4,344,Affluent Big Spenders,0.1074,4
+4769,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0321,7
+4785,Champions,4,4,3,443,Steady Mid-Spenders,0.0079,9
+4786,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0073,9
+4789,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.645,1
+4790,Dormant Low-Value,2,2,3,223,Affluent Big Spenders,0.026,7
+4791,Recent Light Buyers,3,1,1,311,Budget Families,0.0735,5
+4796,Dormant Low-Value,2,1,1,211,Budget Families,0.0098,9
+4808,Recent Light Buyers,4,1,1,411,Budget Families,0.0728,5
+4817,Dormant Low-Value,1,1,1,111,Budget Families,0.1198,4
+4827,Champions,4,3,3,433,Steady Mid-Spenders,0.2652,2
+4828,Champions,4,4,3,443,Affluent Big Spenders,0.1045,4
+4832,Dormant Low-Value,1,2,2,122,Budget Families,0.0063,10
+4837,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0141,9
+4838,Recent Light Buyers,3,1,1,311,Budget Families,0.0317,7
+4843,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.027,7
+4855,Recent Light Buyers,4,1,1,411,Budget Families,0.0926,4
+4856,Champions,3,4,4,344,Affluent Big Spenders,0.7438,1
+4860,Dormant Low-Value,2,1,1,211,Budget Families,0.0592,5
+4864,Dormant Low-Value,2,2,2,222,Budget Families,0.0397,6
+4865,Champions,4,3,3,433,Deal Seekers,0.1705,3
+4867,Recent Light Buyers,4,2,2,422,Budget Families,0.1665,3
+4877,Recent Light Buyers,4,1,1,411,Budget Families,0.0377,6
+4887,Dormant Low-Value,2,1,1,211,Budget Families,0.0227,8
+4910,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0775,5
+4915,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0145,8
+4927,Dormant Low-Value,1,2,1,121,Budget Families,0.0059,10
+4931,Champions,4,4,4,444,Affluent Big Spenders,0.9047,1
+4937,Dormant Low-Value,2,1,1,211,Budget Families,0.0033,10
+4939,Recent Light Buyers,4,2,2,422,Budget Families,0.2511,2
+4943,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.5433,1
+4944,Champions,4,3,3,433,Affluent Big Spenders,0.0719,5
+4945,Champions,3,4,4,344,Steady Mid-Spenders,0.2478,2
+4947,Champions,3,4,4,344,Affluent Big Spenders,0.9418,1
+4954,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0115,9
+4961,Dormant Low-Value,2,2,1,221,Budget Families,0.0084,9
+4964,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0184,8
+4967,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1328,3
+4971,Recent Light Buyers,4,2,2,422,Budget Families,0.1794,3
+4973,Recent Light Buyers,3,1,1,311,Budget Families,0.0486,6
+4974,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.0646,5
+4988,Dormant Low-Value,2,2,1,221,Budget Families,0.0042,10
+4990,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0174,8
+4992,Recent Light Buyers,4,2,2,422,Budget Families,0.0955,4
+4994,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.1416,3
+4998,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0443,6
+5010,Dormant Low-Value,2,1,1,211,Budget Families,0.022,8
+5011,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.2086,3
+5012,Dormant Low-Value,2,1,1,211,Budget Families,0.0223,8
+5015,Dormant Low-Value,1,2,2,122,Budget Families,0.0377,6
+5025,Recent Light Buyers,3,2,2,322,Budget Families,0.0663,5
+5029,Recent Light Buyers,4,1,1,411,Budget Families,0.0529,6
+5031,Champions,4,4,4,444,Affluent Big Spenders,0.5237,1
+5036,Recent Light Buyers,3,2,3,323,Steady Mid-Spenders,0.4339,2
+5043,Dormant Low-Value,1,2,3,123,Budget Families,0.0142,9
+5046,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0221,8
+5048,Dormant Low-Value,2,2,2,222,Budget Families,0.0946,4
+5049,Recent Light Buyers,4,1,1,411,Budget Families,0.0926,4
+5057,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0055,10
+5062,Dormant Low-Value,2,1,1,211,Budget Families,0.0131,9
+5063,Dormant Low-Value,1,2,2,122,Budget Families,0.1338,3
+5067,Champions,4,4,4,444,Affluent Big Spenders,0.9408,1
+5068,Dormant Low-Value,1,1,1,111,Budget Families,0.0447,6
+5074,Recent Light Buyers,4,1,1,411,Budget Families,0.0949,4
+5077,Champions,3,4,3,343,Affluent Big Spenders,0.0131,9
+5079,Dormant Low-Value,1,2,2,122,Budget Families,0.0182,8
+5080,Champions,4,3,4,434,Affluent Big Spenders,0.4133,2
+5081,Dormant Low-Value,2,1,1,211,Budget Families,0.0115,9
+5084,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0036,10
+5092,Champions,3,3,3,333,Deal Seekers,0.5368,1
+5093,Recent Light Buyers,4,2,2,422,Budget Families,0.6154,1
+5107,Recent Light Buyers,3,1,1,311,Budget Families,0.1018,4
+5113,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.3224,2
+5114,Champions,4,3,3,433,Steady Mid-Spenders,0.3511,2
+5117,Champions,3,3,3,333,Steady Mid-Spenders,0.1597,3
+5120,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.093,4
+5121,Champions,3,3,3,333,Steady Mid-Spenders,0.4274,2
+5123,Dormant Low-Value,2,2,2,222,Budget Families,0.0657,5
+5125,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0261,7
+5136,At-Risk Big Spenders,2,4,3,243,Deal Seekers,0.5271,1
+5138,Dormant Low-Value,2,1,1,211,Budget Families,0.028,7
+5140,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0257,7
+5147,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0452,6
+5150,Dormant Low-Value,2,1,1,211,Budget Families,0.0399,6
+5153,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0521,6
+5154,Dormant Low-Value,2,1,1,211,Budget Families,0.07,5
+5156,Champions,4,4,3,443,Steady Mid-Spenders,0.0203,8
+5172,Champions,4,3,4,434,Steady Mid-Spenders,0.1258,4
+5176,Dormant Low-Value,1,1,1,111,Budget Families,0.0353,7
+5177,Dormant Low-Value,2,3,2,232,Steady Mid-Spenders,0.0159,8
+5180,Dormant Low-Value,2,2,2,222,Budget Families,0.032,7
+5181,Dormant Low-Value,2,1,1,211,Budget Families,0.0197,8
+5184,Dormant Low-Value,2,1,1,211,Budget Families,0.0271,7
+5185,Dormant Low-Value,1,2,3,123,Affluent Big Spenders,0.0392,6
+5186,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0252,7
+5204,Champions,4,4,4,444,Affluent Big Spenders,0.5244,1
+5207,Champions,3,4,3,343,Deal Seekers,0.1148,4
+5209,Champions,4,3,3,433,Steady Mid-Spenders,0.214,3
+5221,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.2061,3
+5223,Dormant Low-Value,1,2,1,121,Budget Families,0.0041,10
+5229,Dormant Low-Value,1,1,1,111,Budget Families,0.0049,10
+5231,Recent Light Buyers,4,1,1,411,Budget Families,0.0178,8
+5232,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0238,7
+5234,Dormant Low-Value,1,1,2,112,Budget Families,0.0062,10
+5236,Champions,3,4,4,344,Steady Mid-Spenders,0.9409,1
+5237,Dormant Low-Value,1,2,1,121,Budget Families,0.0078,9
+5247,Dormant Low-Value,2,1,1,211,Budget Families,0.0031,10
+5250,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0521,6
+5252,Dormant Low-Value,1,1,1,111,Budget Families,0.0846,5
+5253,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0143,9
+5255,Champions,4,4,3,443,Steady Mid-Spenders,0.6094,1
+5263,Dormant Low-Value,1,1,1,111,Budget Families,0.0146,8
+5267,Recent Light Buyers,3,1,1,311,Budget Families,0.1434,3
+5268,Dormant Low-Value,1,1,1,111,Budget Families,0.0034,10
+5272,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0672,5
+5278,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0616,5
+5283,Dormant Low-Value,2,2,2,222,Budget Families,0.014,9
+5286,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0552,6
+5287,Dormant Low-Value,1,2,2,122,Budget Families,0.0048,10
+5289,Recent Light Buyers,3,1,2,312,Budget Families,0.2554,2
+5290,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0235,8
+5294,Recent Light Buyers,3,2,1,321,Budget Families,0.0428,6
+5299,Champions,3,4,4,344,Steady Mid-Spenders,0.0138,9
+5300,Dormant Low-Value,2,1,2,212,Budget Families,0.0187,8
+5302,Champions,4,3,4,434,Affluent Big Spenders,0.3102,2
+5303,Champions,3,4,4,344,Affluent Big Spenders,0.0112,9
+5304,Recent Light Buyers,3,1,1,311,Budget Families,0.2636,2
+5313,Recent Light Buyers,4,2,1,421,Budget Families,0.0091,9
+5314,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0523,6
+5316,Dormant Low-Value,1,2,2,122,Budget Families,0.0138,9
+5320,Recent Light Buyers,4,2,2,422,Deal Seekers,0.2629,2
+5324,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0046,10
+5329,Recent Light Buyers,4,1,1,411,Budget Families,0.044,6
+5331,Champions,4,3,4,434,Affluent Big Spenders,0.401,2
+5332,Champions,4,3,4,434,Affluent Big Spenders,0.1424,3
+5336,Recent Light Buyers,3,1,1,311,Budget Families,0.0596,5
+5341,Champions,4,3,4,434,Steady Mid-Spenders,0.9221,1
+5342,Recent Light Buyers,3,1,1,311,Budget Families,0.1423,3
+5346,Dormant Low-Value,1,2,2,122,Budget Families,0.0104,9
+5350,Champions,3,3,4,334,Affluent Big Spenders,0.2487,2
+5370,Champions,3,3,3,333,Deal Seekers,0.314,2
+5371,Recent Light Buyers,4,2,2,422,Budget Families,0.505,1
+5376,Champions,3,4,4,344,Deal Seekers,0.9143,1
+5386,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.9273,1
+5389,Dormant Low-Value,1,3,2,132,Deal Seekers,0.022,8
+5393,Dormant Low-Value,2,1,1,211,Budget Families,0.1496,3
+5394,Recent Light Buyers,3,2,1,321,Budget Families,0.0173,8
+5396,Champions,3,4,4,344,Affluent Big Spenders,0.0337,7
+5407,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0998,4
+5423,Recent Light Buyers,3,1,1,311,Budget Families,0.0217,8
+5424,Recent Light Buyers,3,2,2,322,Budget Families,0.0886,4
+5429,Recent Light Buyers,4,2,2,422,Budget Families,0.0815,5
+5430,Champions,4,4,3,443,Deal Seekers,0.4033,2
+5441,Dormant Low-Value,1,3,2,132,Steady Mid-Spenders,0.0191,8
+5453,Champions,3,4,4,344,Affluent Big Spenders,0.4101,2
+5454,Dormant Low-Value,1,1,1,111,Budget Families,0.0054,10
+5455,Dormant Low-Value,1,2,2,122,Budget Families,0.009,9
+5462,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0441,6
+5474,Dormant Low-Value,1,2,2,122,Budget Families,0.0303,7
+5491,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0305,7
+5493,Recent Light Buyers,4,1,1,411,Budget Families,0.0729,5
+5510,Champions,4,3,3,433,Steady Mid-Spenders,0.2457,2
+5512,Champions,4,3,3,433,Steady Mid-Spenders,0.0098,9
+5513,Recent Light Buyers,3,1,1,311,Budget Families,0.0646,5
+5517,Dormant Low-Value,2,1,1,211,Budget Families,0.0229,8
+5519,Champions,4,4,3,443,Affluent Big Spenders,0.1915,3
+5524,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.6675,1
+5527,Recent Light Buyers,3,1,1,311,Budget Families,0.1027,4
+5529,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0247,7
+5534,Recent Light Buyers,3,2,2,322,Budget Families,0.2321,2
+5536,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.9827,1
+5538,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.8604,1
+5543,Champions,3,4,3,343,Steady Mid-Spenders,0.0666,5
+5544,Champions,3,4,4,344,Steady Mid-Spenders,0.8457,1
+5545,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0105,9
+5547,Champions,4,4,4,444,Affluent Big Spenders,0.8446,1
+5552,Dormant Low-Value,2,2,2,222,Deal Seekers,0.1086,4
+5555,Dormant Low-Value,1,1,1,111,Budget Families,0.0218,8
+5558,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.1614,3
+5562,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0043,10
+5564,Champions,3,3,4,334,Steady Mid-Spenders,0.2422,2
+5577,Dormant Low-Value,1,1,1,111,Budget Families,0.0034,10
+5585,Recent Light Buyers,4,1,1,411,Budget Families,0.3445,2
+5589,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0596,5
+5596,Champions,3,4,3,343,Steady Mid-Spenders,0.0167,8
+5602,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0061,10
+5610,Dormant Low-Value,2,1,1,211,Budget Families,0.004,10
+5621,Recent Light Buyers,4,2,2,422,Deal Seekers,0.2217,3
+5623,Dormant Low-Value,1,1,1,111,Budget Families,0.0294,7
+5626,Champions,4,3,3,433,Steady Mid-Spenders,0.1206,4
+5628,Champions,3,4,4,344,Steady Mid-Spenders,0.4134,2
+5631,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0489,6
+5633,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0049,10
+5636,Dormant Low-Value,2,2,2,222,Budget Families,0.3849,2
+5642,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0476,6
+5644,Dormant Low-Value,1,3,2,132,Steady Mid-Spenders,0.0168,8
+5654,Recent Light Buyers,3,1,1,311,Budget Families,0.0069,10
+5667,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.1039,4
+5675,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.3484,2
+5680,Dormant Low-Value,2,1,1,211,Budget Families,0.0042,10
+5682,Champions,4,4,4,444,Steady Mid-Spenders,0.2847,2
+5684,Recent Light Buyers,3,1,1,311,Budget Families,0.0883,4
+5687,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0513,6
+5692,Dormant Low-Value,1,1,1,111,Budget Families,0.0054,10
+5710,Recent Light Buyers,3,2,2,322,Budget Families,0.3535,2
+5718,Champions,4,4,4,444,Affluent Big Spenders,0.8531,1
+5721,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0845,5
+5723,Dormant Low-Value,2,2,2,222,Budget Families,0.0044,10
+5726,Recent Light Buyers,4,2,1,421,Budget Families,0.0973,4
+5731,Dormant Low-Value,2,1,1,211,Budget Families,0.0219,8
+5734,Dormant Low-Value,1,2,2,122,Budget Families,0.0037,10
+5735,Champions,3,3,4,334,Affluent Big Spenders,0.3063,2
+5740,Recent Light Buyers,4,1,1,411,Budget Families,0.3491,2
+5748,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0208,8
+5751,Dormant Low-Value,2,1,1,211,Budget Families,0.029,7
+5756,Dormant Low-Value,2,1,1,211,Budget Families,0.0069,10
+5758,Champions,4,4,4,444,Steady Mid-Spenders,0.8521,1
+5763,Dormant Low-Value,2,3,2,232,Deal Seekers,0.0212,8
+5782,Champions,4,4,3,443,Steady Mid-Spenders,0.1433,3
+5788,Recent Light Buyers,3,2,2,322,Budget Families,0.0676,5
+5790,Dormant Low-Value,2,1,2,212,Budget Families,0.0476,6
+5794,Champions,4,3,3,433,Steady Mid-Spenders,0.4753,1
+5796,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0192,8
+5798,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0058,10
+5802,Recent Light Buyers,3,2,2,322,Budget Families,0.0244,7
+5823,Dormant Low-Value,2,1,1,211,Budget Families,0.0166,8
+5824,Recent Light Buyers,4,1,1,411,Budget Families,0.0113,9
+5827,Dormant Low-Value,2,2,1,221,Budget Families,0.0176,8
+5830,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0827,5
+5831,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.7207,1
+5832,Champions,3,4,4,344,Affluent Big Spenders,0.0048,10
+5835,Recent Light Buyers,3,2,1,321,Budget Families,0.1181,4
+5837,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0465,6
+5841,At-Risk Big Spenders,2,4,3,243,Deal Seekers,0.0283,7
+5846,Dormant Low-Value,2,1,1,211,Budget Families,0.0832,5
+5847,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.018,8
+5848,Champions,3,3,4,334,Affluent Big Spenders,0.7578,1
+5863,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0068,10
+5866,Recent Light Buyers,3,2,2,322,Budget Families,0.0214,8
+5868,Recent Light Buyers,3,1,1,311,Budget Families,0.0249,7
+5871,At-Risk Big Spenders,1,3,3,133,Budget Families,0.0387,6
+5872,Champions,4,3,3,433,Steady Mid-Spenders,0.095,4
+5883,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0189,8
+5885,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0239,7
+5892,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1954,3
+5896,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0043,10
+5899,Dormant Low-Value,2,1,1,211,Budget Families,0.0896,4
+5907,Recent Light Buyers,4,1,1,411,Budget Families,0.0919,4
+5909,Champions,3,3,4,334,Deal Seekers,0.0621,5
+5922,Recent Light Buyers,3,2,2,322,Budget Families,0.0201,8
+5929,Recent Light Buyers,4,1,1,411,Budget Families,0.0315,7
+5935,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.1312,4
+5939,Dormant Low-Value,1,2,2,122,Budget Families,0.0049,10
+5948,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0071,10
+5954,Dormant Low-Value,1,2,2,122,Budget Families,0.0278,7
+5955,Champions,3,3,4,334,Affluent Big Spenders,0.1548,3
+5956,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0248,7
+5959,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1029,4
+5961,Recent Light Buyers,3,1,1,311,Budget Families,0.0111,9
+5966,Dormant Low-Value,2,2,2,222,Deal Seekers,0.1093,4
+5967,Dormant Low-Value,2,2,2,222,Budget Families,0.0167,8
+5975,Dormant Low-Value,1,1,1,111,Budget Families,0.0254,7
+5985,Recent Light Buyers,4,2,2,422,Budget Families,0.5786,1
+5987,Dormant Low-Value,2,1,1,211,Budget Families,0.0038,10
+5989,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0766,5
+5991,Recent Light Buyers,4,2,2,422,Budget Families,0.0963,4
+5995,Dormant Low-Value,2,3,2,232,Deal Seekers,0.1476,3
+6001,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0337,7
+6019,Recent Light Buyers,4,1,2,412,Budget Families,0.1769,3
+6024,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.9121,1
+6036,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0461,6
+6049,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1414,3
+6050,Champions,3,4,4,344,Steady Mid-Spenders,0.1864,3
+6055,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.1239,4
+6059,At-Risk Big Spenders,1,3,4,134,Deal Seekers,0.034,7
+6071,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0307,7
+6072,Champions,4,4,4,444,Affluent Big Spenders,0.883,1
+6086,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0244,7
+6097,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1776,3
+6103,Recent Light Buyers,3,2,2,322,Budget Families,0.0456,6
+6116,Recent Light Buyers,4,1,2,412,Budget Families,0.067,5
+6119,Dormant Low-Value,2,1,1,211,Budget Families,0.0626,5
+6131,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0021,10
+6141,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.1803,3
+6142,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.036,7
+6147,Dormant Low-Value,2,1,1,211,Budget Families,0.2084,3
+6168,Recent Light Buyers,3,1,1,311,Budget Families,0.1021,4
+6173,Champions,3,4,3,343,Affluent Big Spenders,0.0131,9
+6177,Recent Light Buyers,3,2,2,322,Budget Families,0.0676,5
+6181,Champions,3,4,3,343,Affluent Big Spenders,0.1256,4
+6182,Recent Light Buyers,3,2,1,321,Budget Families,0.016,8
+6183,Recent Light Buyers,4,2,2,422,Budget Families,0.1019,4
+6184,Champions,4,3,4,434,Affluent Big Spenders,0.1852,3
+6197,Recent Light Buyers,3,2,1,321,Budget Families,0.1171,4
+6200,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.029,7
+6201,Recent Light Buyers,3,1,1,311,Budget Families,0.0176,8
+6202,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0084,9
+6203,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0135,9
+6205,Recent Light Buyers,4,2,2,422,Budget Families,0.1256,4
+6211,Recent Light Buyers,3,1,1,311,Budget Families,0.0075,9
+6214,Dormant Low-Value,2,1,2,212,Budget Families,0.037,6
+6215,Recent Light Buyers,4,1,1,411,Budget Families,0.0248,7
+6218,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1295,4
+6222,Recent Light Buyers,3,1,1,311,Budget Families,0.0096,9
+6230,Dormant Low-Value,2,2,2,222,Deal Seekers,0.1587,3
+6233,Champions,4,4,3,443,Steady Mid-Spenders,0.1836,3
+6237,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0247,7
+6245,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0108,9
+6246,Champions,3,4,4,344,Affluent Big Spenders,0.1164,4
+6248,Champions,3,4,4,344,Affluent Big Spenders,0.2466,2
+6250,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.1434,3
+6255,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0064,10
+6257,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0656,5
+6260,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.1233,4
+6261,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.003,10
+6262,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0665,5
+6263,Recent Light Buyers,3,2,2,322,Budget Families,0.0632,5
+6271,Recent Light Buyers,4,1,1,411,Budget Families,0.018,8
+6274,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.3574,2
+6281,Champions,3,3,3,333,Steady Mid-Spenders,0.714,1
+6283,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0528,6
+6287,Recent Light Buyers,4,1,1,411,Budget Families,0.1059,4
+6289,Dormant Low-Value,1,2,2,122,Budget Families,0.0102,9
+6292,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.1097,4
+6295,Champions,3,4,3,343,Steady Mid-Spenders,0.1766,3
+6299,Champions,3,3,3,333,Deal Seekers,0.8935,1
+6303,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0047,10
+6310,Recent Light Buyers,4,2,2,422,Budget Families,0.0638,5
+6312,Champions,3,4,3,343,Steady Mid-Spenders,0.0322,7
+6318,Champions,3,4,4,344,Affluent Big Spenders,0.0347,7
+6320,Champions,3,4,4,344,Affluent Big Spenders,0.1877,3
+6327,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0103,9
+6336,Dormant Low-Value,2,2,1,221,Budget Families,0.0052,10
+6340,Dormant Low-Value,2,1,1,211,Budget Families,0.0466,6
+6343,Champions,4,4,4,444,Affluent Big Spenders,0.2355,2
+6347,Recent Light Buyers,3,1,1,311,Budget Families,0.0229,8
+6349,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.121,4
+6354,Dormant Low-Value,2,1,1,211,Budget Families,0.0971,4
+6355,Recent Light Buyers,4,2,1,421,Budget Families,0.0063,10
+6357,Champions,3,3,3,333,Steady Mid-Spenders,0.0876,4
+6365,Recent Light Buyers,4,1,2,412,Budget Families,0.1144,4
+6374,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0681,5
+6376,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0336,7
+6379,Recent Light Buyers,4,2,2,422,Budget Families,0.3406,2
+6382,Dormant Low-Value,1,1,1,111,Budget Families,0.001,10
+6383,Dormant Low-Value,1,2,1,121,Budget Families,0.0036,10
+6384,Champions,3,3,4,334,Steady Mid-Spenders,0.2023,3
+6387,Recent Light Buyers,3,2,2,322,Budget Families,0.0372,6
+6398,Recent Light Buyers,4,2,1,421,Budget Families,0.0062,10
+6404,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0526,6
+6406,Champions,4,4,4,444,Affluent Big Spenders,0.0669,5
+6409,Champions,4,4,4,444,Steady Mid-Spenders,0.3994,2
+6417,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0155,8
+6421,Champions,3,4,4,344,Affluent Big Spenders,0.2639,2
+6422,Champions,4,3,4,434,Affluent Big Spenders,0.3081,2
+6424,Recent Light Buyers,4,1,1,411,Budget Families,0.0328,7
+6428,Champions,3,3,4,334,Affluent Big Spenders,0.0535,6
+6431,Recent Light Buyers,4,1,1,411,Budget Families,0.0955,4
+6437,Dormant Low-Value,1,1,2,112,Budget Families,0.037,6
+6439,Champions,3,4,4,344,Deal Seekers,0.2439,2
+6445,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0236,8
+6457,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0038,10
+6460,Dormant Low-Value,1,1,1,111,Budget Families,0.0157,8
+6461,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.106,4
+6466,Recent Light Buyers,4,2,2,422,Budget Families,0.0142,9
+6471,Recent Light Buyers,4,2,1,421,Budget Families,0.1109,4
+6488,Dormant Low-Value,1,2,2,122,Budget Families,0.0054,10
+6497,Champions,3,3,3,333,Deal Seekers,0.168,3
+6504,Recent Light Buyers,4,2,2,422,Budget Families,0.1246,4
+6507,Recent Light Buyers,4,2,1,421,Budget Families,0.1056,4
+6515,Dormant Low-Value,1,1,1,111,Budget Families,0.0038,10
+6516,Recent Light Buyers,3,1,1,311,Budget Families,0.0128,9
+6518,Champions,4,3,3,433,Steady Mid-Spenders,0.2044,3
+6521,Champions,4,4,4,444,Affluent Big Spenders,0.0309,7
+6528,Dormant Low-Value,1,1,1,111,Budget Families,0.0029,10
+6534,Dormant Low-Value,1,1,1,111,Budget Families,0.0041,10
+6543,Champions,3,3,4,334,Affluent Big Spenders,0.1881,3
+6544,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.003,10
+6565,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0528,6
+6566,Champions,3,4,4,344,Deal Seekers,0.0325,7
+6568,Dormant Low-Value,1,1,2,112,Budget Families,0.0133,9
+6575,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0621,5
+6583,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.2309,2
+6605,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.1624,3
+6606,Champions,4,3,4,434,Steady Mid-Spenders,0.357,2
+6609,Dormant Low-Value,2,2,2,222,Budget Families,0.3432,2
+6613,Champions,3,4,3,343,Deal Seekers,0.1184,4
+6616,Champions,3,3,3,333,Steady Mid-Spenders,0.0097,9
+6619,Dormant Low-Value,1,1,1,111,Budget Families,0.0128,9
+6634,Dormant Low-Value,1,1,1,111,Budget Families,0.0414,6
+6637,Champions,3,3,4,334,Affluent Big Spenders,0.0999,4
+6642,Dormant Low-Value,2,2,2,222,Budget Families,0.0596,5
+6646,Recent Light Buyers,4,1,1,411,Budget Families,0.0147,8
+6652,Champions,3,3,4,334,Affluent Big Spenders,0.0159,8
+6653,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0569,5
+6658,Champions,3,4,4,344,Deal Seekers,0.0232,8
+6661,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0553,5
+6663,Dormant Low-Value,1,2,2,122,Budget Families,0.0448,6
+6673,Dormant Low-Value,2,2,2,222,Budget Families,0.2088,3
+6678,Recent Light Buyers,4,2,2,422,Budget Families,0.0455,6
+6679,Recent Light Buyers,3,1,1,311,Budget Families,0.0392,6
+6682,Recent Light Buyers,3,1,1,311,Budget Families,0.0229,8
+6690,Recent Light Buyers,3,2,2,322,Budget Families,0.0611,5
+6694,Champions,3,4,4,344,Steady Mid-Spenders,0.0092,9
+6710,Dormant Low-Value,1,2,2,122,Budget Families,0.0276,7
+6715,Champions,4,4,3,443,Deal Seekers,0.3286,2
+6720,Champions,4,3,3,433,Steady Mid-Spenders,0.3938,2
+6721,Champions,4,3,4,434,Steady Mid-Spenders,0.0994,4
+6722,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.002,10
+6728,Recent Light Buyers,3,1,1,311,Budget Families,0.1565,3
+6729,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0738,5
+6730,Dormant Low-Value,1,1,1,111,Budget Families,0.0248,7
+6742,Dormant Low-Value,1,1,1,111,Budget Families,0.0067,10
+6749,At-Risk Big Spenders,1,3,4,134,Deal Seekers,0.2267,2
+6768,Dormant Low-Value,1,1,1,111,Budget Families,0.0306,7
+6770,Recent Light Buyers,4,1,1,411,Budget Families,0.3599,2
+6798,Champions,3,3,3,333,Deal Seekers,0.1036,4
+6810,Dormant Low-Value,1,2,4,124,Affluent Big Spenders,0.274,2
+6815,Champions,4,4,3,443,Affluent Big Spenders,0.8096,1
+6818,Recent Light Buyers,3,2,2,322,Deal Seekers,0.1718,3
+6825,Dormant Low-Value,1,1,1,111,Budget Families,0.01,9
+6853,Champions,4,4,4,444,Affluent Big Spenders,0.8074,1
+6856,Dormant Low-Value,1,2,1,121,Budget Families,0.0537,6
+6859,Recent Light Buyers,3,2,2,322,Budget Families,0.1883,3
+6862,Dormant Low-Value,2,1,1,211,Deal Seekers,0.1596,3
+6864,Recent Light Buyers,3,2,1,321,Budget Families,0.0459,6
+6866,Dormant Low-Value,2,1,1,211,Budget Families,0.004,10
+6870,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0196,8
+6872,Champions,3,3,3,333,Steady Mid-Spenders,0.0187,8
+6875,Champions,3,3,3,333,Steady Mid-Spenders,0.2952,2
+6878,Recent Light Buyers,4,2,2,422,Budget Families,0.51,1
+6885,Recent Light Buyers,3,1,1,311,Budget Families,0.0802,5
+6887,Champions,3,3,3,333,Steady Mid-Spenders,0.033,7
+6892,Champions,4,4,3,443,Deal Seekers,0.7933,1
+6905,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0697,5
+6906,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.9494,1
+6912,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0034,10
+6918,Dormant Low-Value,2,1,1,211,Budget Families,0.0223,8
+6919,Recent Light Buyers,3,2,1,321,Budget Families,0.0507,6
+6927,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0346,7
+6931,Champions,4,3,4,434,Affluent Big Spenders,0.5912,1
+6932,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.2819,2
+6935,Champions,3,4,3,343,Affluent Big Spenders,0.0443,6
+6940,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0713,5
+6941,Dormant Low-Value,1,1,2,112,Budget Families,0.0657,5
+6945,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0709,5
+6950,Recent Light Buyers,3,1,1,311,Budget Families,0.0203,8
+6958,Recent Light Buyers,3,1,1,311,Budget Families,0.0371,6
+6961,Recent Light Buyers,3,1,1,311,Budget Families,0.008,9
+6963,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0458,6
+6969,Dormant Low-Value,1,2,2,122,Budget Families,0.0166,8
+6974,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0201,8
+6977,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0471,6
+6982,Champions,4,4,4,444,Affluent Big Spenders,0.1436,3
+6983,Recent Light Buyers,4,1,1,411,Budget Families,0.0347,7
+6988,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.2688,2
+6991,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0725,5
+6999,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0024,10
+7000,Champions,4,4,3,443,Affluent Big Spenders,0.1101,4
+7002,Champions,4,3,3,433,Steady Mid-Spenders,0.0984,4
+7004,Dormant Low-Value,1,2,2,122,Budget Families,0.3086,2
+7005,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0188,8
+7007,Recent Light Buyers,3,2,1,321,Budget Families,0.0095,9
+7010,Champions,3,4,4,344,Affluent Big Spenders,0.1074,4
+7011,Recent Light Buyers,3,2,2,322,Budget Families,0.0832,5
+7019,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0337,7
+7022,Champions,4,4,4,444,Steady Mid-Spenders,0.125,4
+7023,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0514,6
+7030,Champions,4,4,4,444,Steady Mid-Spenders,0.4067,2
+7034,Recent Light Buyers,3,1,1,311,Budget Families,0.0427,6
+7037,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.017,8
+7042,Recent Light Buyers,4,1,1,411,Budget Families,0.2221,3
+7053,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0759,5
+7055,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0331,7
+7059,Champions,3,3,4,334,Affluent Big Spenders,0.0607,5
+7072,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.063,5
+7079,Champions,3,4,4,344,Steady Mid-Spenders,0.2443,2
+7093,Dormant Low-Value,2,1,1,211,Budget Families,0.0076,9
+7094,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0039,10
+7101,Champions,4,4,4,444,Deal Seekers,0.3439,2
+7106,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0042,10
+7108,Dormant Low-Value,2,2,2,222,Deal Seekers,0.2179,3
+7118,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.4429,2
+7119,Recent Light Buyers,3,2,3,323,Affluent Big Spenders,0.2597,2
+7124,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0577,5
+7128,Dormant Low-Value,1,1,1,111,Budget Families,0.0074,9
+7129,At-Risk Big Spenders,2,4,3,243,Deal Seekers,0.0092,9
+7141,Recent Light Buyers,4,2,2,422,Budget Families,0.6274,1
+7143,Champions,4,4,3,443,Steady Mid-Spenders,0.0307,7
+7152,Dormant Low-Value,2,1,1,211,Budget Families,0.0204,8
+7165,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0089,9
+7181,Dormant Low-Value,1,1,1,111,Budget Families,0.0058,10
+7186,Recent Light Buyers,3,1,1,311,Budget Families,0.0301,7
+7187,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1036,4
+7192,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0136,9
+7196,Recent Light Buyers,4,1,1,411,Budget Families,0.0076,9
+7212,Dormant Low-Value,1,1,1,111,Budget Families,0.0022,10
+7214,Champions,3,3,4,334,Affluent Big Spenders,0.0885,4
+7215,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.7853,1
+7224,Recent Light Buyers,4,1,1,411,Budget Families,0.03,7
+7230,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.2902,2
+7232,Dormant Low-Value,1,1,1,111,Budget Families,0.0107,9
+7233,Champions,4,3,4,434,Steady Mid-Spenders,0.801,1
+7235,Recent Light Buyers,3,2,1,321,Budget Families,0.0137,9
+7244,Dormant Low-Value,1,2,2,122,Budget Families,0.0049,10
+7247,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.4099,2
+7250,Champions,3,3,3,333,Deal Seekers,0.0171,8
+7254,Dormant Low-Value,2,2,2,222,Budget Families,0.0121,9
+7261,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1872,3
+7264,Recent Light Buyers,4,1,1,411,Budget Families,0.0525,6
+7270,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0311,7
+7274,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1242,4
+7275,Recent Light Buyers,3,2,2,322,Budget Families,0.07,5
+7279,Champions,4,3,3,433,Affluent Big Spenders,0.2063,3
+7281,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0335,7
+7284,Recent Light Buyers,4,1,1,411,Budget Families,0.0249,7
+7286,Dormant Low-Value,1,1,1,111,Budget Families,0.0179,8
+7290,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0759,5
+7297,Dormant Low-Value,2,2,1,221,Budget Families,0.0537,6
+7300,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0951,4
+7301,Dormant Low-Value,1,2,2,122,Budget Families,0.1233,4
+7313,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.2181,3
+7321,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0443,6
+7325,Dormant Low-Value,1,1,1,111,Budget Families,0.0075,9
+7326,Dormant Low-Value,1,1,1,111,Budget Families,0.0034,10
+7327,Dormant Low-Value,2,2,1,221,Budget Families,0.0028,10
+7342,Champions,4,4,4,444,Steady Mid-Spenders,0.3488,2
+7348,Champions,4,3,4,434,Affluent Big Spenders,0.3452,2
+7349,Recent Light Buyers,4,2,2,422,Budget Families,0.0585,5
+7352,Champions,3,3,3,333,Steady Mid-Spenders,0.0363,6
+7366,Champions,4,4,4,444,Affluent Big Spenders,0.7937,1
+7369,Dormant Low-Value,2,1,1,211,Budget Families,0.0209,8
+7373,Recent Light Buyers,4,2,2,422,Deal Seekers,0.2981,2
+7375,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0632,5
+7378,Champions,3,3,3,333,Deal Seekers,0.5872,1
+7381,Champions,4,4,4,444,Affluent Big Spenders,0.9939,1
+7384,Champions,4,3,3,433,Steady Mid-Spenders,0.1046,4
+7386,Dormant Low-Value,1,1,1,111,Budget Families,0.0461,6
+7393,Recent Light Buyers,4,2,2,422,Budget Families,0.108,4
+7396,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0639,5
+7397,Champions,3,3,3,333,Steady Mid-Spenders,0.08,5
+7408,Recent Light Buyers,4,2,2,422,Budget Families,0.0613,5
+7409,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0103,9
+7411,Recent Light Buyers,3,1,1,311,Budget Families,0.0067,10
+7414,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1745,3
+7419,Dormant Low-Value,1,1,1,111,Budget Families,0.0079,9
+7422,Dormant Low-Value,1,3,2,132,Steady Mid-Spenders,0.095,4
+7426,Dormant Low-Value,1,2,2,122,Budget Families,0.0044,10
+7428,Champions,3,3,4,334,Affluent Big Spenders,0.0286,7
+7431,Champions,3,3,4,334,Steady Mid-Spenders,0.9096,1
+7433,Dormant Low-Value,1,2,2,122,Budget Families,0.1616,3
+7437,Recent Light Buyers,3,1,1,311,Budget Families,0.019,8
+7441,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.1266,4
+7444,Recent Light Buyers,4,1,1,411,Budget Families,0.0253,7
+7446,Champions,4,4,3,443,Steady Mid-Spenders,0.0345,7
+7451,Champions,4,4,4,444,Affluent Big Spenders,0.2965,2
+7453,Champions,3,3,3,333,Deal Seekers,0.6109,1
+7458,Recent Light Buyers,3,2,2,322,Budget Families,0.0662,5
+7462,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.3826,2
+7476,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.1823,3
+7485,Recent Light Buyers,3,2,2,322,Budget Families,0.0187,8
+7488,Champions,3,4,3,343,Steady Mid-Spenders,0.0725,5
+7494,Recent Light Buyers,4,2,2,422,Deal Seekers,0.4324,2
+7495,Dormant Low-Value,2,2,2,222,Budget Families,0.0057,10
+7500,Champions,3,3,3,333,Steady Mid-Spenders,0.0309,7
+7503,Champions,3,4,4,344,Affluent Big Spenders,0.736,1
+7505,Recent Light Buyers,4,1,1,411,Budget Families,0.018,8
+7514,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0134,9
+7516,Recent Light Buyers,3,1,1,311,Budget Families,0.0107,9
+7521,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.073,5
+7527,Dormant Low-Value,1,2,2,122,Budget Families,0.0659,5
+7530,Recent Light Buyers,3,2,2,322,Budget Families,0.0191,8
+7532,Recent Light Buyers,3,2,2,322,Budget Families,0.1839,3
+7533,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0523,6
+7540,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0033,10
+7573,Recent Light Buyers,4,1,2,412,Budget Families,0.6959,1
+7574,Dormant Low-Value,1,1,1,111,Budget Families,0.0029,10
+7592,Dormant Low-Value,1,2,2,122,Budget Families,0.0266,7
+7600,Recent Light Buyers,4,1,1,411,Budget Families,0.0198,8
+7610,Champions,3,3,3,333,Deal Seekers,0.1192,4
+7613,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0018,10
+7617,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0201,8
+7620,Dormant Low-Value,2,2,2,222,Budget Families,0.0123,9
+7627,Champions,3,4,4,344,Affluent Big Spenders,0.9343,1
+7628,Recent Light Buyers,4,2,2,422,Budget Families,0.0285,7
+7629,Recent Light Buyers,3,1,1,311,Budget Families,0.0053,10
+7631,Champions,3,4,3,343,Affluent Big Spenders,0.0163,8
+7646,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0073,9
+7660,Recent Light Buyers,3,1,1,311,Budget Families,0.1116,4
+7679,Recent Light Buyers,3,1,1,311,Budget Families,0.0299,7
+7683,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0017,10
+7685,Recent Light Buyers,4,2,2,422,Budget Families,0.0674,5
+7698,Dormant Low-Value,1,2,2,122,Budget Families,0.0037,10
+7699,Recent Light Buyers,3,2,2,322,Deal Seekers,0.4598,2
+7706,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.2999,2
+7712,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.012,9
+7718,Recent Light Buyers,3,2,3,323,Affluent Big Spenders,0.0261,7
+7723,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0175,8
+7725,Champions,3,3,3,333,Affluent Big Spenders,0.0251,7
+7732,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0023,10
+7734,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.8901,1
+7736,Recent Light Buyers,3,1,1,311,Budget Families,0.3603,2
+7755,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0128,9
+7761,Dormant Low-Value,2,2,2,222,Budget Families,0.0142,9
+7786,Recent Light Buyers,4,2,2,422,Budget Families,0.3483,2
+7787,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0133,9
+7788,Dormant Low-Value,2,1,1,211,Budget Families,0.0029,10
+7789,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0295,7
+7791,Dormant Low-Value,1,1,1,111,Budget Families,0.0038,10
+7793,Champions,4,4,3,443,Steady Mid-Spenders,0.3056,2
+7798,Champions,3,3,3,333,Deal Seekers,0.1822,3
+7801,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0023,10
+7807,Recent Light Buyers,3,2,2,322,Deal Seekers,0.2156,3
+7822,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.023,8
+7828,Recent Light Buyers,3,2,3,323,Affluent Big Spenders,0.0337,7
+7832,Champions,3,4,4,344,Affluent Big Spenders,0.8535,1
+7842,Dormant Low-Value,2,2,2,222,Budget Families,0.1085,4
+7848,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.3622,2
+7849,Champions,4,4,4,444,Affluent Big Spenders,0.0405,6
+7851,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0264,7
+7861,Champions,4,3,4,434,Steady Mid-Spenders,0.0459,6
+7872,Champions,4,4,3,443,Affluent Big Spenders,0.9909,1
+7873,Recent Light Buyers,3,2,2,322,Deal Seekers,0.026,7
+7875,Champions,3,4,4,344,Affluent Big Spenders,0.2972,2
+7881,Champions,4,4,3,443,Affluent Big Spenders,0.0183,8
+7892,Dormant Low-Value,1,2,2,122,Budget Families,0.0968,4
+7899,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.1809,3
+7901,Recent Light Buyers,3,1,1,311,Budget Families,0.013,9
+7912,Dormant Low-Value,2,2,2,222,Budget Families,0.1402,3
+7919,Champions,4,4,4,444,Steady Mid-Spenders,0.572,1
+7922,Champions,3,4,3,343,Steady Mid-Spenders,0.6719,1
+7930,Dormant Low-Value,2,2,2,222,Budget Families,0.0474,6
+7937,Dormant Low-Value,1,2,1,121,Budget Families,0.0068,10
+7938,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0022,10
+7943,Recent Light Buyers,3,1,1,311,Budget Families,0.0073,9
+7947,Dormant Low-Value,1,1,1,111,Budget Families,0.0012,10
+7959,Recent Light Buyers,4,2,4,424,Affluent Big Spenders,0.0377,6
+7960,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0217,8
+7962,Recent Light Buyers,4,2,4,424,Affluent Big Spenders,0.9565,1
+7966,Champions,3,4,4,344,Steady Mid-Spenders,0.1044,4
+7972,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.03,7
+7987,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0169,8
+7990,Recent Light Buyers,4,1,1,411,Budget Families,0.3395,2
+7998,Dormant Low-Value,1,2,2,122,Budget Families,0.0304,7
+7999,Champions,4,3,4,434,Affluent Big Spenders,0.8554,1
+8008,Dormant Low-Value,2,2,2,222,Budget Families,0.0105,9
+8015,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0445,6
+8017,Dormant Low-Value,1,1,1,111,Budget Families,0.0023,10
+8026,Champions,4,3,3,433,Steady Mid-Spenders,0.0942,4
+8029,Champions,3,3,4,334,Affluent Big Spenders,0.9206,1
+8036,Recent Light Buyers,4,2,1,421,Budget Families,0.0199,8
+8041,Champions,3,3,4,334,Deal Seekers,0.3524,2
+8070,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0023,10
+8079,Dormant Low-Value,1,2,1,121,Budget Families,0.003,10
+8080,Dormant Low-Value,2,1,1,211,Budget Families,0.2396,2
+8082,Dormant Low-Value,1,1,1,111,Budget Families,0.0167,8
+8086,Recent Light Buyers,3,1,1,311,Budget Families,0.0156,8
+8091,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.1168,4
+8093,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0298,7
+8104,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0787,5
+8132,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.0419,6
+8135,Recent Light Buyers,3,1,1,311,Budget Families,0.0201,8
+8140,Dormant Low-Value,2,2,2,222,Budget Families,0.0158,8
+8143,Recent Light Buyers,3,2,2,322,Budget Families,0.7825,1
+8146,Dormant Low-Value,1,1,1,111,Budget Families,0.0025,10
+8147,Recent Light Buyers,3,1,1,311,Budget Families,0.0244,7
+8148,At-Risk Big Spenders,1,4,3,143,Deal Seekers,0.0034,10
+8151,Recent Light Buyers,4,2,2,422,Budget Families,0.1983,3
+8159,Recent Light Buyers,4,2,2,422,Budget Families,0.0374,6
+8162,Dormant Low-Value,1,1,1,111,Budget Families,0.021,8
+8164,Champions,4,3,4,434,Affluent Big Spenders,0.1004,4
+8175,Dormant Low-Value,2,2,2,222,Budget Families,0.0279,7
+8180,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0468,6
+8181,Recent Light Buyers,3,2,2,322,Budget Families,0.1339,3
+8182,Dormant Low-Value,1,2,2,122,Budget Families,0.0052,10
+8204,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0205,8
+8207,Recent Light Buyers,4,1,1,411,Budget Families,0.0205,8
+8210,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0106,9
+8212,Dormant Low-Value,1,2,2,122,Budget Families,0.0172,8
+8213,Dormant Low-Value,2,2,2,222,Budget Families,0.0535,6
+8216,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0907,4
+8230,Recent Light Buyers,3,1,2,312,Budget Families,0.0235,8
+8233,Champions,4,3,3,433,Steady Mid-Spenders,0.4115,2
+8234,Recent Light Buyers,4,1,1,411,Budget Families,0.0459,6
+8235,Champions,4,4,3,443,Steady Mid-Spenders,0.021,8
+8254,Recent Light Buyers,3,1,1,311,Budget Families,0.0496,6
+8268,Champions,4,3,3,433,Steady Mid-Spenders,0.0539,6
+8275,Recent Light Buyers,4,1,1,411,Budget Families,0.0773,5
+8278,Champions,4,3,4,434,Steady Mid-Spenders,0.5938,1
+8286,Dormant Low-Value,2,2,2,222,Budget Families,0.0962,4
+8299,Recent Light Buyers,3,1,2,312,Budget Families,0.1112,4
+8310,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0359,7
+8312,Dormant Low-Value,1,1,1,111,Budget Families,0.0014,10
+8314,Champions,3,3,4,334,Affluent Big Spenders,0.434,2
+8315,Dormant Low-Value,2,1,1,211,Budget Families,0.0339,7
+8318,Champions,4,4,4,444,Affluent Big Spenders,0.2483,2
+8334,Recent Light Buyers,3,2,2,322,Budget Families,0.0728,5
+8341,Recent Light Buyers,4,1,1,411,Budget Families,0.1018,4
+8346,Recent Light Buyers,3,2,2,322,Budget Families,0.8961,1
+8360,Dormant Low-Value,1,2,2,122,Budget Families,0.0051,10
+8362,Champions,4,4,4,444,Affluent Big Spenders,0.8446,1
+8369,Recent Light Buyers,4,1,1,411,Budget Families,0.1316,4
+8370,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.1489,3
+8372,Dormant Low-Value,1,1,1,111,Budget Families,0.0122,9
+8373,Dormant Low-Value,1,1,1,111,Budget Families,0.0004,10
+8375,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0103,9
+8387,Dormant Low-Value,2,2,2,222,Budget Families,0.0347,7
+8395,Champions,3,4,4,344,Affluent Big Spenders,0.2091,3
+8397,Dormant Low-Value,1,1,1,111,Budget Families,0.0191,8
+8402,Champions,3,4,3,343,Steady Mid-Spenders,0.017,8
+8405,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0174,8
+8414,Dormant Low-Value,1,2,2,122,Budget Families,0.0371,6
+8416,Recent Light Buyers,4,1,1,411,Budget Families,0.0333,7
+8418,Dormant Low-Value,2,1,1,211,Budget Families,0.0179,8
+8420,Recent Light Buyers,3,2,1,321,Budget Families,0.0436,6
+8427,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.097,4
+8430,Recent Light Buyers,4,1,1,411,Budget Families,0.1355,3
+8432,Champions,4,4,3,443,Deal Seekers,0.3076,2
+8439,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0129,9
+8442,Dormant Low-Value,2,1,1,211,Budget Families,0.0073,9
+8443,Recent Light Buyers,4,2,2,422,Budget Families,0.4669,2
+8461,Recent Light Buyers,4,1,1,411,Budget Families,0.0605,5
+8462,Dormant Low-Value,2,1,2,212,Budget Families,0.1455,3
+8475,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.2467,2
+8477,Dormant Low-Value,2,1,1,211,Budget Families,0.0284,7
+8486,Recent Light Buyers,3,3,2,332,Deal Seekers,0.2442,2
+8492,Champions,3,4,4,344,Affluent Big Spenders,0.1753,3
+8504,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.043,6
+8514,Dormant Low-Value,2,1,1,211,Budget Families,0.0067,10
+8523,Recent Light Buyers,3,2,1,321,Budget Families,0.0251,7
+8524,Recent Light Buyers,4,2,2,422,Budget Families,0.5483,1
+8527,Recent Light Buyers,3,3,2,332,Deal Seekers,0.0224,8
+8534,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0233,8
+8537,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.5141,1
+8541,Dormant Low-Value,1,2,1,121,Budget Families,0.0018,10
+8545,Champions,4,3,4,434,Affluent Big Spenders,0.9795,1
+8553,Dormant Low-Value,2,1,1,211,Budget Families,0.011,9
+8557,Dormant Low-Value,2,1,1,211,Budget Families,0.0865,4
+8560,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.1465,3
+8562,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0141,9
+8566,Recent Light Buyers,4,1,1,411,Budget Families,0.0109,9
+8581,Champions,4,4,3,443,Deal Seekers,0.1716,3
+8584,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0406,6
+8588,Dormant Low-Value,1,2,2,122,Deal Seekers,0.0178,8
+8594,Recent Light Buyers,3,2,2,322,Budget Families,0.1174,4
+8595,Dormant Low-Value,1,1,1,111,Budget Families,0.0093,9
+8601,Champions,4,4,4,444,Steady Mid-Spenders,0.2675,2
+8602,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0128,9
+8605,Recent Light Buyers,3,1,1,311,Budget Families,0.0104,9
+8614,Champions,3,3,3,333,Steady Mid-Spenders,0.0201,8
+8619,Recent Light Buyers,4,1,1,411,Budget Families,0.1029,4
+8624,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0246,7
+8625,Dormant Low-Value,2,2,1,221,Budget Families,0.0106,9
+8629,Dormant Low-Value,2,1,1,211,Budget Families,0.0365,6
+8643,Champions,4,4,4,444,Affluent Big Spenders,0.0439,6
+8650,Recent Light Buyers,3,1,1,311,Budget Families,0.1311,4
+8652,Recent Light Buyers,4,2,2,422,Budget Families,0.2793,2
+8659,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0064,10
+8663,Dormant Low-Value,1,1,1,111,Budget Families,0.0047,10
+8685,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1227,4
+8686,Dormant Low-Value,2,1,2,212,Budget Families,0.0071,10
+8687,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0187,8
+8690,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0208,8
+8692,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0786,5
+8700,Dormant Low-Value,1,2,1,121,Budget Families,0.0432,6
+8702,Recent Light Buyers,4,1,1,411,Budget Families,0.041,6
+8707,Champions,4,3,4,434,Affluent Big Spenders,0.5775,1
+8717,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.1068,4
+8720,Dormant Low-Value,2,1,4,214,Affluent Big Spenders,0.6381,1
+8722,Champions,3,4,4,344,Affluent Big Spenders,0.7084,1
+8724,Dormant Low-Value,2,1,1,211,Budget Families,0.0784,5
+8726,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0238,7
+8727,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0603,5
+8732,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.5978,1
+8737,Recent Light Buyers,4,1,1,411,Budget Families,0.049,6
+8746,Champions,3,3,4,334,Steady Mid-Spenders,0.3202,2
+8749,Dormant Low-Value,2,1,1,211,Budget Families,0.0082,9
+8754,Recent Light Buyers,3,1,1,311,Budget Families,0.0591,5
+8755,Champions,4,3,4,434,Steady Mid-Spenders,0.2099,3
+8773,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.2713,2
+8775,Dormant Low-Value,2,2,2,222,Budget Families,0.0108,9
+8779,Recent Light Buyers,4,2,2,422,Budget Families,0.4906,1
+8780,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0111,9
+8783,Champions,3,3,3,333,Steady Mid-Spenders,0.054,6
+8786,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0269,7
+8789,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0041,10
+8799,Recent Light Buyers,4,2,2,422,Budget Families,0.099,4
+8800,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.7331,1
+8805,Recent Light Buyers,4,3,2,432,Deal Seekers,0.6484,1
+8812,Recent Light Buyers,3,1,1,311,Budget Families,0.156,3
+8825,Champions,3,3,3,333,Deal Seekers,0.0847,5
+8832,Recent Light Buyers,4,2,2,422,Budget Families,0.173,3
+8842,Recent Light Buyers,3,1,1,311,Budget Families,0.1768,3
+8852,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0234,8
+8858,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.1275,4
+8867,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1201,4
+8870,Dormant Low-Value,2,2,3,223,Deal Seekers,0.0855,5
+8876,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0931,4
+8890,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.0919,4
+8895,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0774,5
+8897,Champions,4,3,3,433,Deal Seekers,0.3315,2
+8908,Champions,3,4,4,344,Affluent Big Spenders,0.0558,5
+8910,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1771,3
+8911,Champions,4,3,3,433,Steady Mid-Spenders,0.0761,5
+8916,Dormant Low-Value,1,1,1,111,Budget Families,0.0137,9
+8920,Champions,4,4,4,444,Steady Mid-Spenders,0.2761,2
+8923,Champions,4,4,4,444,Affluent Big Spenders,0.4955,1
+8925,Champions,3,4,3,343,Steady Mid-Spenders,0.0324,7
+8931,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0103,9
+8932,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.1414,3
+8933,Recent Light Buyers,4,2,1,421,Budget Families,0.0166,8
+8939,Champions,3,4,3,343,Deal Seekers,0.0901,4
+8945,Recent Light Buyers,3,2,2,322,Budget Families,0.1175,4
+8952,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0119,9
+8953,Dormant Low-Value,1,1,1,111,Budget Families,0.0113,9
+8955,Dormant Low-Value,2,1,1,211,Budget Families,0.0336,7
+8957,At-Risk Big Spenders,2,3,4,234,Deal Seekers,0.1932,3
+8962,Recent Light Buyers,4,1,1,411,Budget Families,0.013,9
+8969,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0275,7
+8970,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0246,7
+8975,Recent Light Buyers,3,2,2,322,Budget Families,0.0631,5
+8977,Dormant Low-Value,2,1,1,211,Budget Families,0.0213,8
+8985,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0624,5
+8996,Champions,4,3,3,433,Deal Seekers,0.0997,4
+9010,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.7109,1
+9014,Dormant Low-Value,2,2,1,221,Budget Families,0.0039,10
+9029,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0153,8
+9058,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.9865,1
+9064,Champions,4,4,4,444,Affluent Big Spenders,0.7318,1
+9076,Recent Light Buyers,3,2,2,322,Budget Families,0.0965,4
+9080,Recent Light Buyers,4,2,2,422,Budget Families,0.2945,2
+9081,Dormant Low-Value,2,1,1,211,Budget Families,0.0181,8
+9094,Champions,3,3,3,333,Steady Mid-Spenders,0.2641,2
+9097,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0619,5
+9119,Recent Light Buyers,3,3,2,332,Steady Mid-Spenders,0.0202,8
+9120,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0752,5
+9121,Champions,3,3,4,334,Steady Mid-Spenders,0.8924,1
+9135,Dormant Low-Value,1,1,1,111,Budget Families,0.0229,8
+9140,Dormant Low-Value,1,2,2,122,Budget Families,0.0029,10
+9145,Champions,3,4,4,344,Affluent Big Spenders,0.2698,2
+9150,Recent Light Buyers,4,1,1,411,Budget Families,0.0282,7
+9153,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0085,9
+9166,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0081,9
+9167,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0089,9
+9185,Champions,3,3,3,333,Affluent Big Spenders,0.2105,3
+9197,Dormant Low-Value,1,1,1,111,Budget Families,0.0026,10
+9204,Champions,3,3,3,333,Steady Mid-Spenders,0.443,2
+9206,Champions,3,4,4,344,Affluent Big Spenders,0.0275,7
+9209,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0155,8
+9212,Champions,4,4,4,444,Deal Seekers,0.0622,5
+9213,Recent Light Buyers,4,1,1,411,Budget Families,0.4468,2
+9214,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0281,7
+9215,Champions,4,3,3,433,Deal Seekers,0.2298,2
+9216,Recent Light Buyers,3,1,1,311,Budget Families,0.0113,9
+9220,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.344,2
+9224,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.2331,2
+9235,Recent Light Buyers,3,1,1,311,Budget Families,0.0196,8
+9239,Dormant Low-Value,1,2,2,122,Budget Families,0.004,10
+9240,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0147,8
+9242,Champions,4,3,4,434,Affluent Big Spenders,0.524,1
+9246,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.054,6
+9256,Champions,4,4,3,443,Steady Mid-Spenders,0.2617,2
+9260,Champions,4,4,4,444,Affluent Big Spenders,0.2538,2
+9262,Recent Light Buyers,4,1,1,411,Budget Families,0.363,2
+9264,Champions,4,4,4,444,Affluent Big Spenders,0.0775,5
+9265,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.045,6
+9274,Champions,3,4,4,344,Affluent Big Spenders,0.2297,2
+9283,Recent Light Buyers,3,1,1,311,Budget Families,0.0171,8
+9284,Champions,4,4,3,443,Steady Mid-Spenders,0.0444,6
+9286,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0832,5
+9289,Recent Light Buyers,4,1,1,411,Budget Families,0.0367,6
+9291,Recent Light Buyers,3,1,1,311,Budget Families,0.0133,9
+9292,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0777,5
+9298,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0652,5
+9303,Recent Light Buyers,4,1,1,411,Budget Families,0.1326,3
+9305,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0544,6
+9308,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.056,5
+9316,Recent Light Buyers,3,1,1,311,Budget Families,0.0138,9
+9323,Champions,4,4,3,443,Steady Mid-Spenders,0.7532,1
+9336,Champions,3,3,3,333,Steady Mid-Spenders,0.0272,7
+9347,Recent Light Buyers,3,1,1,311,Budget Families,0.0247,7
+9349,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0825,5
+9353,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.2694,2
+9360,Recent Light Buyers,3,2,2,322,Budget Families,0.191,3
+9362,Champions,4,3,3,433,Steady Mid-Spenders,0.3141,2
+9365,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.3585,2
+9369,Champions,4,4,4,444,Affluent Big Spenders,0.6281,1
+9370,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0381,6
+9381,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0122,9
+9384,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0095,9
+9386,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.013,9
+9392,Recent Light Buyers,4,1,1,411,Budget Families,0.0793,5
+9396,Recent Light Buyers,3,1,1,311,Budget Families,0.1541,3
+9400,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0314,7
+9405,Recent Light Buyers,3,2,2,322,Budget Families,0.0732,5
+9422,Recent Light Buyers,3,2,2,322,Budget Families,0.0532,6
+9423,Recent Light Buyers,3,2,1,321,Budget Families,0.0071,10
+9426,Dormant Low-Value,1,2,3,123,Steady Mid-Spenders,0.3403,2
+9449,Champions,3,3,3,333,Steady Mid-Spenders,0.0347,7
+9451,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0218,8
+9460,Dormant Low-Value,2,2,2,222,Budget Families,0.0522,6
+9463,Champions,4,4,4,444,Steady Mid-Spenders,0.2762,2
+9467,Dormant Low-Value,2,1,1,211,Budget Families,0.0193,8
+9477,Champions,4,3,3,433,Steady Mid-Spenders,0.0385,6
+9478,Champions,3,3,3,333,Steady Mid-Spenders,0.3805,2
+9481,Dormant Low-Value,1,2,1,121,Budget Families,0.0074,9
+9483,Champions,4,3,3,433,Deal Seekers,0.1037,4
+9485,Recent Light Buyers,4,2,2,422,Budget Families,0.0257,7
+9491,Dormant Low-Value,2,2,1,221,Budget Families,0.0104,9
+9493,Champions,4,3,4,434,Affluent Big Spenders,0.9253,1
+9495,Champions,3,3,4,334,Affluent Big Spenders,0.1398,3
+9499,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0975,4
+9500,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0162,8
+9503,Dormant Low-Value,2,2,2,222,Budget Families,0.2624,2
+9504,Champions,4,4,3,443,Affluent Big Spenders,0.0263,7
+9507,Champions,4,3,3,433,Steady Mid-Spenders,0.1356,3
+9516,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.747,1
+9523,Dormant Low-Value,1,1,1,111,Budget Families,0.0036,10
+9529,Champions,4,4,4,444,Affluent Big Spenders,0.2951,2
+9530,Recent Light Buyers,4,1,1,411,Budget Families,0.1948,3
+9543,Dormant Low-Value,2,1,1,211,Budget Families,0.0056,10
+9553,Dormant Low-Value,1,1,1,111,Budget Families,0.0138,9
+9559,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0072,10
+9560,Champions,4,4,4,444,Affluent Big Spenders,0.4849,1
+9576,Dormant Low-Value,2,2,2,222,Budget Families,0.0547,6
+9579,Dormant Low-Value,2,2,2,222,Budget Families,0.0159,8
+9589,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0401,6
+9592,Dormant Low-Value,2,1,1,211,Budget Families,0.0291,7
+9595,Champions,4,3,4,434,Affluent Big Spenders,0.4862,1
+9596,Champions,4,4,3,443,Affluent Big Spenders,0.033,7
+9597,Champions,4,3,3,433,Steady Mid-Spenders,0.0347,7
+9606,Dormant Low-Value,2,2,4,224,Affluent Big Spenders,0.3681,2
+9612,Recent Light Buyers,4,1,1,411,Budget Families,0.1714,3
+9617,Recent Light Buyers,3,1,1,311,Budget Families,0.0315,7
+9624,Champions,3,3,3,333,Affluent Big Spenders,0.0155,8
+9635,Recent Light Buyers,4,2,2,422,Budget Families,0.0534,6
+9645,At-Risk Big Spenders,1,4,4,144,Steady Mid-Spenders,0.0196,8
+9648,Recent Light Buyers,4,2,2,422,Deal Seekers,0.3777,2
+9653,Recent Light Buyers,4,1,1,411,Budget Families,0.2246,2
+9665,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.1725,3
+9668,Recent Light Buyers,4,2,2,422,Budget Families,0.1408,3
+9671,Recent Light Buyers,3,2,2,322,Budget Families,0.0631,5
+9672,Dormant Low-Value,1,1,1,111,Budget Families,0.0038,10
+9687,Champions,4,3,3,433,Affluent Big Spenders,0.1837,3
+9697,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0021,10
+9699,Champions,4,4,3,443,Steady Mid-Spenders,0.0482,6
+9701,Recent Light Buyers,4,2,2,422,Budget Families,0.2351,2
+9703,Dormant Low-Value,2,2,2,222,Deal Seekers,0.196,3
+9706,Dormant Low-Value,1,2,2,122,Budget Families,0.0357,7
+9707,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.362,2
+9710,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0946,4
+9723,Champions,4,4,3,443,Steady Mid-Spenders,0.2376,2
+9725,Recent Light Buyers,4,1,1,411,Budget Families,0.0634,5
+9727,Recent Light Buyers,4,2,2,422,Budget Families,0.0383,6
+9729,Champions,3,3,3,333,Deal Seekers,0.0973,4
+9733,Dormant Low-Value,2,1,2,212,Budget Families,0.0743,5
+9736,Dormant Low-Value,2,2,2,222,Budget Families,0.047,6
+9738,Recent Light Buyers,3,2,2,322,Budget Families,0.0841,5
+9739,Dormant Low-Value,2,2,2,222,Budget Families,0.2253,2
+9743,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.1388,3
+9750,Champions,3,3,4,334,Deal Seekers,0.4121,2
+9757,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.233,2
+9760,Champions,4,4,4,444,Deal Seekers,0.3269,2
+9771,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1024,4
+9780,Champions,4,4,3,443,Steady Mid-Spenders,0.0236,8
+9790,Champions,4,3,4,434,Affluent Big Spenders,0.7484,1
+9797,Champions,3,3,3,333,Steady Mid-Spenders,0.006,10
+9799,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.0265,7
+9805,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0085,9
+9817,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.1414,3
+9826,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0882,4
+9829,Recent Light Buyers,3,2,2,322,Budget Families,0.0137,9
+9847,Champions,3,3,3,333,Steady Mid-Spenders,0.3068,2
+9850,Recent Light Buyers,3,1,1,311,Budget Families,0.0749,5
+9855,Champions,3,4,3,343,Steady Mid-Spenders,0.2032,3
+9860,Recent Light Buyers,4,2,2,422,Budget Families,0.1723,3
+9862,Recent Light Buyers,3,1,1,311,Budget Families,0.0207,8
+9888,Champions,4,3,4,434,Affluent Big Spenders,0.0515,6
+9904,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.017,8
+9905,Dormant Low-Value,2,2,2,222,Deal Seekers,0.1101,4
+9907,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0048,10
+9909,Recent Light Buyers,4,2,2,422,Budget Families,0.2702,2
+9916,Dormant Low-Value,1,1,1,111,Budget Families,0.0201,8
+9923,Recent Light Buyers,4,2,2,422,Budget Families,0.1532,3
+9925,Dormant Low-Value,1,2,2,122,Budget Families,0.0718,5
+9930,Champions,4,4,4,444,Affluent Big Spenders,0.1069,4
+9931,Recent Light Buyers,3,1,1,311,Deal Seekers,0.1292,4
+9937,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0066,10
+9938,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0937,4
+9940,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0348,7
+9949,Champions,3,3,3,333,Deal Seekers,0.1075,4
+9952,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0446,6
+9955,Recent Light Buyers,4,2,2,422,Budget Families,0.115,4
+9958,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0078,9
+9960,Dormant Low-Value,2,1,1,211,Budget Families,0.011,9
+9964,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.037,6
+9967,Champions,3,3,3,333,Deal Seekers,0.1288,4
+9970,Recent Light Buyers,4,2,2,422,Budget Families,0.0427,6
+9971,Champions,4,3,3,433,Steady Mid-Spenders,0.0112,9
+9972,Recent Light Buyers,3,1,1,311,Budget Families,0.2242,2
+9973,Champions,3,3,3,333,Deal Seekers,0.0696,5
+9974,Dormant Low-Value,1,2,2,122,Budget Families,0.0208,8
+9977,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0291,7
+9984,Champions,3,3,3,333,Deal Seekers,0.8272,1
+9986,Recent Light Buyers,4,2,1,421,Budget Families,0.05,6
+9988,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0169,8
+9999,Champions,4,4,3,443,Affluent Big Spenders,0.33,2
+10001,Dormant Low-Value,1,2,2,122,Budget Families,0.0454,6
+10010,Recent Light Buyers,3,2,2,322,Deal Seekers,0.378,2
+10022,Dormant Low-Value,1,1,1,111,Budget Families,0.0083,9
+10031,Dormant Low-Value,2,2,1,221,Budget Families,0.0271,7
+10032,Dormant Low-Value,1,2,1,121,Budget Families,0.0187,8
+10033,Dormant Low-Value,2,1,1,211,Budget Families,0.025,7
+10037,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0333,7
+10057,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0793,5
+10061,Champions,3,4,4,344,Steady Mid-Spenders,0.0465,6
+10065,Recent Light Buyers,3,2,1,321,Budget Families,0.0513,6
+10067,Dormant Low-Value,1,1,1,111,Budget Families,0.0058,10
+10069,Recent Light Buyers,3,1,1,311,Budget Families,0.2108,3
+10084,Recent Light Buyers,4,1,1,411,Budget Families,0.0277,7
+10089,Champions,4,4,4,444,Affluent Big Spenders,0.9937,1
+10091,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0806,5
+10092,Champions,3,4,4,344,Steady Mid-Spenders,0.3939,2
+10095,Champions,4,4,4,444,Affluent Big Spenders,0.2554,2
+10099,Champions,4,4,3,443,Steady Mid-Spenders,0.0157,8
+10102,Champions,4,4,4,444,Affluent Big Spenders,0.3121,2
+10104,Dormant Low-Value,2,1,1,211,Budget Families,0.0039,10
+10120,Dormant Low-Value,1,2,2,122,Budget Families,0.0051,10
+10127,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.0357,7
+10128,Champions,4,4,3,443,Steady Mid-Spenders,0.0322,7
+10129,Champions,3,4,4,344,Affluent Big Spenders,0.0482,6
+10133,Champions,4,4,4,444,Affluent Big Spenders,0.8611,1
+10140,Champions,3,3,4,334,Affluent Big Spenders,0.8169,1
+10141,Recent Light Buyers,4,1,1,411,Budget Families,0.3307,2
+10142,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0128,9
+10144,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0632,5
+10146,Recent Light Buyers,4,1,1,411,Budget Families,0.0247,7
+10150,Champions,4,3,4,434,Affluent Big Spenders,0.5524,1
+10151,Champions,3,4,3,343,Steady Mid-Spenders,0.087,4
+10156,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0903,4
+10157,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0134,9
+10159,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.0849,5
+10160,Recent Light Buyers,3,1,1,311,Budget Families,0.0281,7
+10163,Champions,3,4,4,344,Affluent Big Spenders,0.2039,3
+10164,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.4782,1
+10172,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0636,5
+10175,Recent Light Buyers,4,1,1,411,Budget Families,0.1926,3
+10176,Champions,3,3,3,333,Deal Seekers,0.8868,1
+10177,Champions,4,3,4,434,Steady Mid-Spenders,0.3733,2
+10196,Champions,3,3,3,333,Steady Mid-Spenders,0.0099,9
+10203,Dormant Low-Value,1,1,1,111,Budget Families,0.039,6
+10207,Recent Light Buyers,3,1,1,311,Budget Families,0.0417,6
+10212,Recent Light Buyers,3,2,2,322,Budget Families,0.0986,4
+10219,Recent Light Buyers,3,1,1,311,Budget Families,0.0422,6
+10232,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.1201,4
+10236,Dormant Low-Value,2,1,1,211,Budget Families,0.0673,5
+10240,Champions,4,4,4,444,Affluent Big Spenders,0.8758,1
+10241,Recent Light Buyers,4,1,1,411,Budget Families,0.1551,3
+10242,Recent Light Buyers,3,2,2,322,Budget Families,0.0157,8
+10245,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.1278,4
+10250,Recent Light Buyers,3,1,1,311,Budget Families,0.0365,6
+10258,Dormant Low-Value,1,1,1,111,Budget Families,0.0131,9
+10260,Dormant Low-Value,2,3,2,232,Steady Mid-Spenders,0.0157,8
+10262,Dormant Low-Value,1,2,1,121,Budget Families,0.0047,10
+10264,Dormant Low-Value,2,1,1,211,Budget Families,0.4988,1
+10270,Recent Light Buyers,4,2,1,421,Budget Families,0.0706,5
+10277,Recent Light Buyers,3,1,1,311,Budget Families,0.2465,2
+10281,Champions,4,3,3,433,Steady Mid-Spenders,0.1179,4
+10286,Champions,4,4,3,443,Affluent Big Spenders,0.0263,7
+10299,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0534,6
+10304,Dormant Low-Value,1,1,1,111,Budget Families,0.06,5
+10307,At-Risk Big Spenders,1,3,3,133,Steady Mid-Spenders,0.0034,10
+10311,Recent Light Buyers,4,4,2,442,Steady Mid-Spenders,0.1895,3
+10313,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0554,5
+10314,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.696,1
+10319,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.133,3
+10323,Dormant Low-Value,1,2,2,122,Steady Mid-Spenders,0.0074,9
+10339,Dormant Low-Value,1,2,2,122,Budget Families,0.0143,9
+10340,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0831,5
+10341,Recent Light Buyers,3,2,2,322,Steady Mid-Spenders,0.0129,9
+10343,Champions,3,3,4,334,Affluent Big Spenders,0.489,1
+10350,Recent Light Buyers,3,1,1,311,Budget Families,0.0132,9
+10352,Recent Light Buyers,4,2,2,422,Budget Families,0.6072,1
+10356,Recent Light Buyers,4,1,1,411,Budget Families,0.3336,2
+10364,Dormant Low-Value,2,1,1,211,Budget Families,0.075,5
+10377,Champions,3,3,3,333,Steady Mid-Spenders,0.0635,5
+10379,At-Risk Big Spenders,1,3,3,133,Deal Seekers,0.0101,9
+10380,Dormant Low-Value,2,2,2,222,Budget Families,0.0334,7
+10381,Recent Light Buyers,3,1,1,311,Budget Families,0.0965,4
+10383,Champions,3,4,4,344,Affluent Big Spenders,0.1776,3
+10390,Recent Light Buyers,3,1,1,311,Budget Families,0.0754,5
+10394,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.6015,1
+10395,Recent Light Buyers,3,2,2,322,Budget Families,0.1396,3
+10398,Dormant Low-Value,1,1,1,111,Budget Families,0.1102,4
+10401,Recent Light Buyers,4,1,1,411,Budget Families,0.0768,5
+10402,Dormant Low-Value,1,1,1,111,Budget Families,0.0099,9
+10403,Recent Light Buyers,3,2,1,321,Budget Families,0.0086,9
+10413,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0027,10
+10420,Dormant Low-Value,2,2,2,222,Budget Families,0.0468,6
+10424,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0387,6
+10430,Recent Light Buyers,4,2,4,424,Steady Mid-Spenders,0.9637,1
+10432,Recent Light Buyers,3,1,1,311,Budget Families,0.0659,5
+10446,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.8631,1
+10448,Dormant Low-Value,2,3,2,232,Deal Seekers,0.6411,1
+10451,Recent Light Buyers,4,1,1,411,Budget Families,0.0547,6
+10466,Dormant Low-Value,1,1,1,111,Budget Families,0.0036,10
+10469,Champions,3,3,4,334,Affluent Big Spenders,0.0209,8
+10470,Recent Light Buyers,4,2,2,422,Budget Families,0.1599,3
+10473,Champions,3,4,3,343,Steady Mid-Spenders,0.8565,1
+10475,Recent Light Buyers,3,3,2,332,Steady Mid-Spenders,0.0472,6
+10476,Recent Light Buyers,4,2,2,422,Steady Mid-Spenders,0.031,7
+10477,Recent Light Buyers,4,2,2,422,Budget Families,0.096,4
+10478,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.0684,5
+10479,Dormant Low-Value,2,2,4,224,Affluent Big Spenders,0.1017,4
+10486,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.0323,7
+10489,Champions,3,4,4,344,Affluent Big Spenders,0.5518,1
+10490,Champions,4,3,3,433,Steady Mid-Spenders,0.1943,3
+10492,Dormant Low-Value,1,1,1,111,Budget Families,0.0002,10
+10500,Dormant Low-Value,1,2,2,122,Budget Families,0.0017,10
+10505,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0065,10
+10507,Recent Light Buyers,4,2,3,423,Deal Seekers,0.5965,1
+10509,Recent Light Buyers,3,2,2,322,Budget Families,0.0226,8
+10513,Dormant Low-Value,2,2,4,224,Steady Mid-Spenders,0.3094,2
+10521,Recent Light Buyers,4,2,2,422,Deal Seekers,0.0509,6
+10524,Champions,3,3,3,333,Affluent Big Spenders,0.386,2
+10525,Recent Light Buyers,3,1,1,311,Budget Families,0.6798,1
+10530,Champions,4,3,4,434,Affluent Big Spenders,0.3217,2
+10536,Dormant Low-Value,1,2,1,121,Budget Families,0.0049,10
+10542,Dormant Low-Value,2,2,2,222,Budget Families,0.0578,5
+10548,Champions,3,4,3,343,Affluent Big Spenders,0.054,6
+10552,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.0654,5
+10556,Dormant Low-Value,2,3,2,232,Deal Seekers,0.0451,6
+10560,Recent Light Buyers,4,1,1,411,Budget Families,0.044,6
+10562,Champions,4,4,3,443,Affluent Big Spenders,0.0152,8
+10573,Champions,3,3,3,333,Affluent Big Spenders,0.5957,1
+10581,Champions,3,3,3,333,Deal Seekers,0.269,2
+10582,Champions,4,4,3,443,Steady Mid-Spenders,0.0327,7
+10584,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0073,9
+10590,At-Risk Big Spenders,1,4,4,144,Affluent Big Spenders,0.0116,9
+10591,Recent Light Buyers,3,2,2,322,Budget Families,0.4136,2
+10595,Recent Light Buyers,4,1,2,412,Budget Families,0.1055,4
+10598,Dormant Low-Value,1,1,1,111,Budget Families,0.0077,9
+10602,Recent Light Buyers,3,2,2,322,Budget Families,0.1035,4
+10609,Recent Light Buyers,4,2,2,422,Budget Families,0.0402,6
+10613,Recent Light Buyers,3,2,1,321,Budget Families,0.0067,10
+10617,Recent Light Buyers,3,2,1,321,Budget Families,0.0504,6
+10619,Champions,3,3,4,334,Affluent Big Spenders,0.8208,1
+10623,Recent Light Buyers,4,1,1,411,Budget Families,0.051,6
+10629,Recent Light Buyers,3,2,2,322,Budget Families,0.2093,3
+10634,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0055,10
+10637,Dormant Low-Value,1,2,2,122,Budget Families,0.0159,8
+10640,Dormant Low-Value,2,2,2,222,Deal Seekers,0.0127,9
+10641,Recent Light Buyers,4,2,1,421,Budget Families,0.3703,2
+10642,Recent Light Buyers,4,1,1,411,Budget Families,0.3375,2
+10643,Champions,4,3,3,433,Steady Mid-Spenders,0.2193,3
+10648,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.093,4
+10652,Champions,3,3,4,334,Affluent Big Spenders,0.0401,6
+10659,Recent Light Buyers,4,2,1,421,Budget Families,0.1548,3
+10660,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0572,5
+10664,Champions,4,3,3,433,Steady Mid-Spenders,0.2338,2
+10669,Champions,4,3,3,433,Steady Mid-Spenders,0.0397,6
+10673,Champions,4,4,4,444,Affluent Big Spenders,0.1273,4
+10675,At-Risk Big Spenders,1,3,4,134,Steady Mid-Spenders,0.0317,7
+10676,Champions,4,4,4,444,Affluent Big Spenders,0.3756,2
+10678,At-Risk Big Spenders,1,4,3,143,Steady Mid-Spenders,0.0042,10
+10680,Dormant Low-Value,2,2,2,222,Budget Families,0.0063,10
+10681,Champions,4,4,3,443,Steady Mid-Spenders,0.0159,8
+10686,Dormant Low-Value,2,1,1,211,Budget Families,0.0167,8
+10691,Dormant Low-Value,2,1,1,211,Budget Families,0.019,8
+10699,Recent Light Buyers,3,2,2,322,Budget Families,0.0195,8
+10701,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.167,3
+10702,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1342,3
+10703,Dormant Low-Value,1,2,2,122,Deal Seekers,0.1379,3
+10704,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1165,4
+10708,Dormant Low-Value,2,1,1,211,Budget Families,0.0434,6
+10710,Dormant Low-Value,2,1,1,211,Budget Families,0.0583,5
+10711,Champions,4,4,3,443,Affluent Big Spenders,0.0191,8
+10722,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1765,3
+10727,Champions,3,4,4,344,Steady Mid-Spenders,0.0138,9
+10735,Dormant Low-Value,1,1,1,111,Budget Families,0.037,6
+10736,Champions,3,4,4,344,Affluent Big Spenders,0.253,2
+10738,Dormant Low-Value,2,1,1,211,Budget Families,0.0409,6
+10741,Dormant Low-Value,2,3,2,232,Deal Seekers,0.0305,7
+10742,Dormant Low-Value,2,2,3,223,Affluent Big Spenders,0.1854,3
+10749,Dormant Low-Value,2,1,2,212,Deal Seekers,0.8816,1
+10755,Dormant Low-Value,1,2,2,122,Budget Families,0.0171,8
+10757,Recent Light Buyers,3,1,1,311,Budget Families,0.0588,5
+10766,Champions,4,3,3,433,Steady Mid-Spenders,0.015,8
+10767,Champions,3,4,4,344,Affluent Big Spenders,0.1456,3
+10770,At-Risk Big Spenders,2,4,3,243,Affluent Big Spenders,0.0031,10
+10779,Recent Light Buyers,4,1,1,411,Budget Families,0.149,3
+10785,Recent Light Buyers,4,1,1,411,Budget Families,0.0099,9
+10789,Recent Light Buyers,4,1,1,411,Budget Families,0.1107,4
+10790,Recent Light Buyers,3,1,1,311,Budget Families,0.068,5
+10795,Recent Light Buyers,4,1,1,411,Budget Families,0.0247,7
+10796,Recent Light Buyers,4,1,1,411,Budget Families,0.0311,7
+10812,Dormant Low-Value,1,2,2,122,Budget Families,0.0031,10
+10814,Champions,4,4,4,444,Affluent Big Spenders,0.0899,4
+10821,Recent Light Buyers,3,2,2,322,Deal Seekers,0.0676,5
+10826,Dormant Low-Value,1,1,1,111,Budget Families,0.06,5
+10827,Recent Light Buyers,3,2,2,322,Budget Families,0.1109,4
+10832,Champions,4,3,3,433,Steady Mid-Spenders,0.1543,3
+10833,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0105,9
+10837,Recent Light Buyers,3,1,1,311,Budget Families,0.0615,5
+10839,Recent Light Buyers,3,1,1,311,Budget Families,0.0049,10
+10841,Champions,3,3,3,333,Steady Mid-Spenders,0.046,6
+10846,Champions,4,3,3,433,Deal Seekers,0.0707,5
+10854,Dormant Low-Value,1,1,1,111,Budget Families,0.0015,10
+10855,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.0924,4
+10856,Recent Light Buyers,3,1,1,311,Budget Families,0.1134,4
+10858,Champions,3,4,3,343,Steady Mid-Spenders,0.032,7
+10862,Recent Light Buyers,4,3,2,432,Deal Seekers,0.1114,4
+10868,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0517,6
+10870,Champions,3,3,4,334,Steady Mid-Spenders,0.0806,5
+10872,At-Risk Big Spenders,2,3,4,234,Steady Mid-Spenders,0.3471,2
+10882,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.1046,4
+10888,Champions,3,4,3,343,Steady Mid-Spenders,0.1246,4
+10897,At-Risk Big Spenders,2,4,4,244,Steady Mid-Spenders,0.0419,6
+10905,Recent Light Buyers,4,2,2,422,Deal Seekers,0.1526,3
+10906,At-Risk Big Spenders,2,3,3,233,Steady Mid-Spenders,0.0195,8
+10909,Champions,4,4,4,444,Affluent Big Spenders,0.8079,1
+10913,Dormant Low-Value,2,1,1,211,Budget Families,0.4978,1
+10914,Recent Light Buyers,4,1,1,411,Budget Families,0.075,5
+10925,At-Risk Big Spenders,1,4,3,143,Affluent Big Spenders,0.0024,10
+10928,Champions,3,3,3,333,Steady Mid-Spenders,0.0374,6
+10936,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0864,4
+10949,Champions,4,4,4,444,Affluent Big Spenders,0.6105,1
+10951,Recent Light Buyers,4,3,2,432,Steady Mid-Spenders,0.0588,5
+10955,At-Risk Big Spenders,2,3,4,234,Affluent Big Spenders,0.0896,4
+10965,At-Risk Big Spenders,2,4,4,244,Affluent Big Spenders,0.0657,5
+10967,Recent Light Buyers,3,2,2,322,Budget Families,0.1548,3
+10968,Champions,4,4,3,443,Steady Mid-Spenders,0.709,1
+10971,Champions,3,3,3,333,Deal Seekers,0.8601,1
+10972,At-Risk Big Spenders,2,3,3,233,Affluent Big Spenders,0.5528,1
+10981,Champions,3,3,4,334,Affluent Big Spenders,0.0173,8
+10983,Champions,4,4,3,443,Affluent Big Spenders,0.0502,6
+10991,Champions,4,3,3,433,Affluent Big Spenders,0.3576,2
+10992,At-Risk Big Spenders,1,4,4,144,Deal Seekers,0.0244,7
+10995,Recent Light Buyers,4,2,2,422,Budget Families,0.2926,2
+11003,Recent Light Buyers,4,1,1,411,Budget Families,0.0705,5
+11007,Recent Light Buyers,3,1,1,311,Budget Families,0.039,6
+11010,Dormant Low-Value,1,2,1,121,Budget Families,0.0405,6
+11013,At-Risk Big Spenders,1,3,3,133,Affluent Big Spenders,0.0339,7
+11025,Recent Light Buyers,4,2,2,422,Budget Families,0.1847,3
+11030,Dormant Low-Value,1,1,1,111,Budget Families,0.0146,8
+11031,Dormant Low-Value,1,1,1,111,Budget Families,0.0047,10
+11039,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.032,7
+11051,At-Risk Big Spenders,2,4,3,243,Steady Mid-Spenders,0.0016,10
+11056,Champions,4,3,4,434,Affluent Big Spenders,0.1226,4
+11071,Champions,3,3,4,334,Affluent Big Spenders,0.3131,2
+11074,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0079,9
+11075,Recent Light Buyers,3,2,2,322,Deal Seekers,0.024,7
+11084,Champions,4,3,4,434,Steady Mid-Spenders,0.0885,4
+11086,Recent Light Buyers,4,1,1,411,Budget Families,0.0117,9
+11088,At-Risk Big Spenders,1,3,4,134,Affluent Big Spenders,0.0518,6
+11091,Dormant Low-Value,2,1,1,211,Budget Families,0.0019,10
+11092,Dormant Low-Value,1,1,1,111,Budget Families,0.0028,10
+11096,Dormant Low-Value,2,2,2,222,Steady Mid-Spenders,0.0105,9
+11100,Recent Light Buyers,3,1,1,311,Budget Families,0.1337,3
+11101,Champions,4,4,3,443,Affluent Big Spenders,0.5212,1
+11110,Dormant Low-Value,2,1,1,211,Budget Families,0.1698,3
+11112,Champions,4,4,4,444,Steady Mid-Spenders,0.1301,4
+11114,Dormant Low-Value,1,2,2,122,Budget Families,0.0183,8
+11121,Dormant Low-Value,1,2,2,122,Budget Families,0.0488,6
+11133,Champions,4,3,3,433,Deal Seekers,0.5785,1
+11148,Dormant Low-Value,1,1,1,111,Budget Families,0.0093,9
+11166,Dormant Low-Value,1,3,2,132,Steady Mid-Spenders,0.0371,6
+11171,At-Risk Big Spenders,2,3,3,233,Deal Seekers,0.015,8
+11176,Champions,4,3,3,433,Steady Mid-Spenders,0.0226,8
+11178,Dormant Low-Value,2,1,1,211,Budget Families,0.018,8
+11181,Dormant Low-Value,1,1,1,111,Budget Families,0.008,9
+11187,Recent Light Buyers,4,2,2,422,Budget Families,0.0664,5
+11188,Dormant Low-Value,1,2,2,122,Budget Families,0.0027,10
+11191,Recent Light Buyers,4,2,2,422,Budget Families,0.2283,2

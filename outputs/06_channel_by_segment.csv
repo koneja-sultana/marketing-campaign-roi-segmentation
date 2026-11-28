@@ -1,0 +1,6 @@
+rfm_segment,customers,web_share_pct,catalog_share_pct,store_share_pct,avg_web_visits_month,deals_per_100_purchases
+All customers,2236,32.6,21.2,46.2,5.3,18.5
+At-Risk Big Spenders,550,30.8,25.6,43.5,4.2,13.0
+Champions,531,31.5,24.5,43.9,4.3,13.4
+Dormant Low-Value,568,36.1,11.2,52.8,6.3,33.9
+Recent Light Buyers,587,36.8,10.0,53.3,6.3,32.9

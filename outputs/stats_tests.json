@@ -1,0 +1,53 @@
+{
+  "chi2_rfm_segment": {
+    "chi2": 113.8142204534322,
+    "dof": 3,
+    "p_value": 1.6571473633034837e-24,
+    "cramers_v": 0.22561208778847727,
+    "min_expected_count": 79.3175313059034,
+    "n": 2236
+  },
+  "ztest_rfm_segment": {
+    "segment": "Champions",
+    "n_top": 531,
+    "rate_top_pct": 27.30696798493409,
+    "n_rest": 1705,
+    "rate_rest_pct": 11.085043988269796,
+    "diff_pp": 16.221923996664295,
+    "diff_ci95_low_pp": 12.149857523934957,
+    "diff_ci95_high_pp": 20.293990469393634,
+    "relative_risk": 2.4634063711276517,
+    "cohens_h": 0.420859226066019,
+    "z": 9.1573375780973,
+    "p_value": 5.3193461750763875e-20
+  },
+  "chi2_cluster_name": {
+    "chi2": 126.98491037107279,
+    "dof": 3,
+    "p_value": 2.414202675280441e-27,
+    "cramers_v": 0.23830884334643695,
+    "min_expected_count": 39.88282647584973,
+    "n": 2236
+  },
+  "ztest_cluster_name": {
+    "segment": "Affluent Big Spenders",
+    "n_top": 483,
+    "rate_top_pct": 29.606625258799173,
+    "n_rest": 1753,
+    "rate_rest_pct": 10.89560752994866,
+    "diff_pp": 18.711017728850514,
+    "diff_ci95_low_pp": 14.386230714338225,
+    "diff_ci95_high_pp": 23.035804743362807,
+    "relative_risk": 2.7172991664227726,
+    "cohens_h": 0.4778919542806058,
+    "z": 10.214552468659443,
+    "p_value": 1.706648575521331e-24
+  },
+  "holdout_check": {
+    "top_segment_chosen_on_train": "Champions",
+    "rate_top_pct": 25.563909774436087,
+    "rate_rest_pct": 11.619718309859154,
+    "p_value": 2.5528056726533723e-08,
+    "n_top": 266
+  }
+}

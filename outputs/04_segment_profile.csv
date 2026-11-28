@@ -1,0 +1,5 @@
+rfm_segment,customers,pct_of_customers,avg_recency_days,avg_purchases,avg_spend,avg_income,avg_children,responders,response_rate_pct
+Champions,531,23.7,23.8,19.1,1094.0,67894.0,0.65,145.0,27.31
+At-Risk Big Spenders,550,24.6,73.6,19.0,1108.0,67591.0,0.67,80.0,14.55
+Recent Light Buyers,587,26.3,24.3,6.4,133.0,36883.0,1.21,84.0,14.31
+Dormant Low-Value,568,25.4,74.7,6.5,152.0,37480.0,1.24,25.0,4.4

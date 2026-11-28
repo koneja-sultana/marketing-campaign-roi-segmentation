@@ -1,0 +1,2237 @@
+ID,Recency,frequency,monetary,r_score,f_score,m_score,rfm_code,rfm_segment
+0,66,16,1198,2,3,4,234,At-Risk Big Spenders
+1,0,17,577,4,3,3,433,Champions
+9,86,7,120,1,2,2,122,Dormant Low-Value
+13,57,4,32,2,1,1,211,Dormant Low-Value
+17,81,24,1028,1,4,3,143,At-Risk Big Spenders
+20,91,7,183,1,2,2,122,Dormant Low-Value
+22,99,12,309,1,2,2,122,Dormant Low-Value
+24,96,7,47,1,2,1,121,Dormant Low-Value
+25,9,19,1115,4,4,4,444,Champions
+35,35,7,210,3,2,2,322,Recent Light Buyers
+48,97,8,184,1,2,2,122,Dormant Low-Value
+49,39,4,25,3,1,1,311,Recent Light Buyers
+55,83,18,597,1,3,3,133,At-Risk Big Spenders
+67,6,6,92,4,1,2,412,Recent Light Buyers
+73,81,3,18,1,1,1,111,Dormant Low-Value
+75,32,14,467,3,3,3,333,Champions
+78,51,4,37,2,1,1,211,Dormant Low-Value
+87,16,5,57,4,1,1,411,Recent Light Buyers
+89,49,6,69,2,1,1,211,Dormant Low-Value
+92,12,7,89,4,2,2,422,Recent Light Buyers
+113,33,4,28,3,1,1,311,Recent Light Buyers
+115,0,14,393,4,3,2,432,Recent Light Buyers
+123,92,13,993,1,3,3,133,At-Risk Big Spenders
+125,65,11,271,2,2,2,222,Dormant Low-Value
+143,73,12,957,2,2,3,223,Dormant Low-Value
+146,78,20,1323,1,4,4,144,At-Risk Big Spenders
+153,29,4,46,3,1,1,311,Recent Light Buyers
+158,3,16,1196,4,3,4,434,Champions
+164,59,11,269,2,2,2,222,Dormant Low-Value
+175,93,20,1443,1,4,4,144,At-Risk Big Spenders
+176,73,11,331,2,2,2,222,Dormant Low-Value
+178,40,22,973,3,4,3,343,Champions
+182,62,13,397,2,3,3,233,At-Risk Big Spenders
+193,81,3,16,1,1,1,111,Dormant Low-Value
+194,55,4,41,2,1,1,211,Dormant Low-Value
+195,21,10,246,4,2,2,422,Recent Light Buyers
+199,33,12,315,3,2,2,322,Recent Light Buyers
+202,54,17,1234,2,3,4,234,At-Risk Big Spenders
+203,47,21,2089,3,4,4,344,Champions
+213,98,6,48,1,1,1,111,Dormant Low-Value
+217,78,22,1540,1,4,4,144,At-Risk Big Spenders
+221,90,9,242,1,2,2,122,Dormant Low-Value
+231,86,5,32,1,1,1,111,Dormant Low-Value
+232,8,16,530,4,3,3,433,Champions
+234,60,4,31,2,1,1,211,Dormant Low-Value
+236,62,7,170,2,2,2,222,Dormant Low-Value
+238,76,24,1082,1,4,4,144,At-Risk Big Spenders
+241,57,19,1574,2,4,4,244,At-Risk Big Spenders
+246,71,12,312,2,2,2,222,Dormant Low-Value
+247,16,13,357,4,3,2,432,Recent Light Buyers
+252,11,16,601,4,3,3,433,Champions
+254,4,15,473,4,3,3,433,Champions
+255,31,4,21,3,1,1,311,Recent Light Buyers
+257,74,18,1215,1,3,4,134,At-Risk Big Spenders
+263,9,7,145,4,2,2,422,Recent Light Buyers
+269,71,15,1143,2,3,4,234,At-Risk Big Spenders
+271,30,10,258,3,2,2,322,Recent Light Buyers
+273,48,8,151,3,2,2,322,Recent Light Buyers
+274,75,5,34,1,1,1,111,Dormant Low-Value
+286,48,8,152,3,2,2,322,Recent Light Buyers
+291,13,12,981,4,2,3,423,Recent Light Buyers
+295,77,21,1157,1,4,4,144,At-Risk Big Spenders
+304,67,6,76,2,1,2,212,Dormant Low-Value
+309,48,16,1101,3,3,4,334,Champions
+310,81,17,573,1,3,3,133,At-Risk Big Spenders
+313,98,21,2088,1,4,4,144,At-Risk Big Spenders
+322,93,5,41,1,1,1,111,Dormant Low-Value
+326,38,12,315,3,2,2,322,Recent Light Buyers
+332,56,11,275,2,2,2,222,Dormant Low-Value
+339,82,16,496,1,3,3,133,At-Risk Big Spenders
+340,1,17,497,4,3,3,433,Champions
+347,30,13,377,3,3,2,332,Recent Light Buyers
+359,33,16,504,3,3,3,333,Champions
+361,84,3,20,1,1,1,111,Dormant Low-Value
+367,74,15,577,1,3,3,133,At-Risk Big Spenders
+368,61,11,290,2,2,2,222,Dormant Low-Value
+375,79,15,1156,1,3,4,134,At-Risk Big Spenders
+378,68,19,794,2,4,3,243,At-Risk Big Spenders
+380,17,24,1804,4,4,4,444,Champions
+387,59,5,61,2,1,1,211,Dormant Low-Value
+405,68,13,441,2,3,3,233,At-Risk Big Spenders
+425,66,19,727,2,4,3,243,At-Risk Big Spenders
+433,42,18,632,3,3,3,333,Champions
+437,41,22,1027,3,4,3,343,Champions
+448,57,19,795,2,4,3,243,At-Risk Big Spenders
+450,90,9,270,1,2,2,122,Dormant Low-Value
+451,91,4,22,1,1,1,111,Dormant Low-Value
+453,1,5,45,4,1,1,411,Recent Light Buyers
+454,48,26,1135,3,4,4,344,Champions
+455,86,9,209,1,2,2,122,Dormant Low-Value
+456,96,5,36,1,1,1,111,Dormant Low-Value
+460,72,16,1753,2,3,4,234,At-Risk Big Spenders
+466,9,20,746,4,4,3,443,Champions
+477,31,21,2157,3,4,4,344,Champions
+486,27,17,1198,3,3,4,334,Champions
+492,3,14,424,4,3,3,433,Champions
+498,28,5,57,3,1,1,311,Recent Light Buyers
+500,79,23,1941,1,4,4,144,At-Risk Big Spenders
+503,88,5,53,1,1,1,111,Dormant Low-Value
+520,81,3,30,1,1,1,111,Dormant Low-Value
+521,42,16,581,3,3,3,333,Champions
+523,51,6,74,2,1,2,212,Dormant Low-Value
+524,47,5,96,3,1,2,312,Recent Light Buyers
+528,99,19,1383,1,4,4,144,At-Risk Big Spenders
+531,55,22,1662,2,4,4,244,At-Risk Big Spenders
+535,18,26,778,4,4,3,443,Champions
+538,78,6,125,1,1,2,112,Dormant Low-Value
+544,51,13,976,2,3,3,233,At-Risk Big Spenders
+550,87,19,708,1,4,3,143,At-Risk Big Spenders
+564,81,23,906,1,4,3,143,At-Risk Big Spenders
+569,32,18,1991,3,3,4,334,Champions
+574,96,6,125,1,1,2,112,Dormant Low-Value
+577,10,4,22,4,1,1,411,Recent Light Buyers
+590,35,15,1812,3,3,4,334,Champions
+591,76,18,677,1,3,3,133,At-Risk Big Spenders
+606,87,3,15,1,1,1,111,Dormant Low-Value
+607,31,16,521,3,3,3,333,Champions
+610,60,15,480,2,3,3,233,At-Risk Big Spenders
+615,29,10,343,3,2,2,322,Recent Light Buyers
+618,17,21,797,4,4,3,443,Champions
+624,5,3,35,4,1,1,411,Recent Light Buyers
+626,28,4,43,3,1,1,311,Recent Light Buyers
+635,51,17,610,2,3,3,233,At-Risk Big Spenders
+640,61,23,1026,2,4,3,243,At-Risk Big Spenders
+641,77,6,119,1,1,2,112,Dormant Low-Value
+642,69,5,103,2,1,2,212,Dormant Low-Value
+663,46,5,71,3,1,2,312,Recent Light Buyers
+675,67,11,332,2,2,2,222,Dormant Low-Value
+679,49,4,38,3,1,1,311,Recent Light Buyers
+692,88,3,16,1,1,1,111,Dormant Low-Value
+697,78,20,2047,1,4,4,144,At-Risk Big Spenders
+701,58,16,1179,2,3,4,234,At-Risk Big Spenders
+702,80,15,521,1,3,3,133,At-Risk Big Spenders
+709,27,15,1103,3,3,4,334,Champions
+713,72,14,442,2,3,3,233,At-Risk Big Spenders
+716,63,24,976,2,4,3,243,At-Risk Big Spenders
+736,67,5,52,2,1,1,211,Dormant Low-Value
+737,56,13,2231,2,3,4,234,At-Risk Big Spenders
+738,35,8,182,3,2,2,322,Recent Light Buyers
+749,31,7,145,3,2,2,322,Recent Light Buyers
+760,8,21,811,4,4,3,443,Champions
+762,27,20,823,3,4,3,343,Champions
+771,79,9,194,1,2,2,122,Dormant Low-Value
+773,64,16,595,2,3,3,233,At-Risk Big Spenders
+793,24,5,45,3,1,1,311,Recent Light Buyers
+796,17,23,1071,4,4,4,444,Champions
+798,71,4,27,2,1,1,211,Dormant Low-Value
+800,57,4,32,2,1,1,211,Dormant Low-Value
+803,82,3,21,1,1,1,111,Dormant Low-Value
+807,35,11,292,3,2,2,322,Recent Light Buyers
+810,49,17,641,3,3,3,333,Champions
+819,84,24,1103,1,4,4,144,At-Risk Big Spenders
+821,46,21,2077,3,4,4,344,Champions
+830,5,14,1658,4,3,4,434,Champions
+832,90,20,747,1,4,3,143,At-Risk Big Spenders
+833,62,6,72,2,1,2,212,Dormant Low-Value
+837,0,8,174,4,2,2,422,Recent Light Buyers
+839,54,8,170,2,2,2,222,Dormant Low-Value
+843,47,21,805,3,4,3,343,Champions
+849,65,18,660,2,3,3,233,At-Risk Big Spenders
+850,4,20,757,4,4,3,443,Champions
+851,48,17,642,3,3,3,333,Champions
+868,99,5,65,1,1,1,111,Dormant Low-Value
+873,3,17,1178,4,3,4,434,Champions
+879,66,15,458,2,3,3,233,At-Risk Big Spenders
+880,47,5,96,3,1,2,312,Recent Light Buyers
+891,60,3,11,2,1,1,211,Dormant Low-Value
+895,69,17,594,2,3,3,233,At-Risk Big Spenders
+898,39,7,147,3,2,2,322,Recent Light Buyers
+902,74,12,312,1,2,2,122,Dormant Low-Value
+905,38,7,84,3,2,2,322,Recent Light Buyers
+907,36,13,362,3,3,2,332,Recent Light Buyers
+916,67,4,31,2,1,1,211,Dormant Low-Value
+922,79,4,48,1,1,1,111,Dormant Low-Value
+933,31,3,25,3,1,1,311,Recent Light Buyers
+938,30,5,87,3,1,2,312,Recent Light Buyers
+940,9,12,311,4,2,2,422,Recent Light Buyers
+942,36,11,299,3,2,2,322,Recent Light Buyers
+944,6,13,393,4,3,2,432,Recent Light Buyers
+945,53,7,133,2,2,2,222,Dormant Low-Value
+946,92,9,210,1,2,2,122,Dormant Low-Value
+948,32,5,41,3,1,1,311,Recent Light Buyers
+954,77,6,102,1,1,2,112,Dormant Low-Value
+955,81,10,240,1,2,2,122,Dormant Low-Value
+961,92,15,860,1,3,3,133,At-Risk Big Spenders
+965,34,17,590,3,3,3,333,Champions
+966,98,19,691,1,4,3,143,At-Risk Big Spenders
+967,11,16,515,4,3,3,433,Champions
+968,24,9,187,3,2,2,322,Recent Light Buyers
+975,25,10,264,3,2,2,322,Recent Light Buyers
+977,10,14,414,4,3,3,433,Champions
+979,11,6,112,4,1,2,412,Recent Light Buyers
+983,82,11,414,1,2,3,123,Dormant Low-Value
+988,84,17,1193,1,3,4,134,At-Risk Big Spenders
+999,95,24,730,1,4,3,143,At-Risk Big Spenders
+1000,48,23,964,3,4,3,343,Champions
+1008,31,23,1021,3,4,3,343,Champions
+1010,94,5,78,1,1,2,112,Dormant Low-Value
+1012,26,20,884,3,4,3,343,Champions
+1016,43,5,55,3,1,1,311,Recent Light Buyers
+1020,70,18,1366,2,3,4,234,At-Risk Big Spenders
+1029,27,11,279,3,2,2,322,Recent Light Buyers
+1030,72,4,38,2,1,1,211,Dormant Low-Value
+1031,5,25,1062,4,4,4,444,Champions
+1041,3,14,424,4,3,3,433,Champions
+1044,44,17,596,3,3,3,333,Champions
+1045,55,11,279,2,2,2,222,Dormant Low-Value
+1048,11,8,178,4,2,2,422,Recent Light Buyers
+1050,58,7,65,2,2,1,221,Dormant Low-Value
+1052,24,24,1001,3,4,3,343,Champions
+1055,40,4,45,3,1,1,311,Recent Light Buyers
+1064,18,4,42,4,1,1,411,Recent Light Buyers
+1065,85,18,1918,1,3,4,134,At-Risk Big Spenders
+1071,10,23,1034,4,4,3,443,Champions
+1072,64,6,93,2,1,2,212,Dormant Low-Value
+1077,52,14,1020,2,3,3,233,At-Risk Big Spenders
+1079,59,16,1086,2,3,4,234,At-Risk Big Spenders
+1081,26,14,1019,3,3,3,333,Champions
+1087,30,7,173,3,2,2,322,Recent Light Buyers
+1092,17,16,1147,4,3,4,434,Champions
+1100,33,7,61,3,2,1,321,Recent Light Buyers
+1103,60,18,2053,2,3,4,234,At-Risk Big Spenders
+1109,38,3,12,3,1,1,311,Recent Light Buyers
+1118,87,19,685,1,4,3,143,At-Risk Big Spenders
+1127,62,19,1958,2,4,4,244,At-Risk Big Spenders
+1131,54,6,95,2,1,2,212,Dormant Low-Value
+1135,96,7,47,1,2,1,121,Dormant Low-Value
+1137,87,16,1379,1,3,4,134,At-Risk Big Spenders
+1139,56,21,1512,2,4,4,244,At-Risk Big Spenders
+1142,91,14,428,1,3,3,133,At-Risk Big Spenders
+1143,43,5,55,3,1,1,311,Recent Light Buyers
+1146,5,22,874,4,4,3,443,Champions
+1158,27,7,144,3,2,2,322,Recent Light Buyers
+1160,48,6,49,3,1,1,311,Recent Light Buyers
+1162,23,18,653,4,3,3,433,Champions
+1165,62,15,496,2,3,3,233,At-Risk Big Spenders
+1168,62,20,1401,2,4,4,244,At-Risk Big Spenders
+1170,45,10,244,3,2,2,322,Recent Light Buyers
+1172,71,24,2034,2,4,4,244,At-Risk Big Spenders
+1173,73,12,2252,2,2,4,224,Dormant Low-Value
+1175,24,11,426,3,2,3,323,Recent Light Buyers
+1176,50,3,25,2,1,1,211,Dormant Low-Value
+1177,77,7,129,1,2,2,122,Dormant Low-Value
+1183,11,3,22,4,1,1,411,Recent Light Buyers
+1184,46,22,845,3,4,3,343,Champions
+1204,45,27,1829,3,4,4,344,Champions
+1212,7,22,936,4,4,3,443,Champions
+1215,49,22,1572,3,4,4,344,Champions
+1225,47,18,1495,3,3,4,334,Champions
+1232,54,16,1244,2,3,4,234,At-Risk Big Spenders
+1241,1,4,51,4,1,1,411,Recent Light Buyers
+1245,45,19,1371,3,4,4,344,Champions
+1250,82,6,84,1,1,2,112,Dormant Low-Value
+1272,49,22,903,3,4,3,343,Champions
+1277,29,27,1004,3,4,3,343,Champions
+1291,90,12,351,1,2,2,122,Dormant Low-Value
+1295,96,18,725,1,3,3,133,At-Risk Big Spenders
+1307,15,7,63,4,2,1,421,Recent Light Buyers
+1321,49,6,56,3,1,1,311,Recent Light Buyers
+1324,93,6,91,1,1,2,112,Dormant Low-Value
+1328,56,17,683,2,3,3,233,At-Risk Big Spenders
+1331,54,5,72,2,1,2,212,Dormant Low-Value
+1340,42,26,1795,3,4,4,344,Champions
+1343,55,16,586,2,3,3,233,At-Risk Big Spenders
+1349,4,7,148,4,2,2,422,Recent Light Buyers
+1351,25,28,1220,3,4,4,344,Champions
+1357,90,12,1562,1,2,4,124,Dormant Low-Value
+1361,26,15,1435,3,3,4,334,Champions
+1362,75,13,449,1,3,3,133,At-Risk Big Spenders
+1371,72,15,984,2,3,3,233,At-Risk Big Spenders
+1377,24,10,285,3,2,2,322,Recent Light Buyers
+1378,24,17,694,3,3,3,333,Champions
+1379,12,10,241,4,2,2,422,Recent Light Buyers
+1381,20,12,324,4,2,2,422,Recent Light Buyers
+1384,10,5,62,4,1,1,411,Recent Light Buyers
+1386,0,3,11,4,1,1,411,Recent Light Buyers
+1388,11,6,112,4,1,2,412,Recent Light Buyers
+1399,52,19,1515,2,4,4,244,At-Risk Big Spenders
+1402,1,18,1253,4,3,4,434,Champions
+1403,40,4,38,3,1,1,311,Recent Light Buyers
+1404,89,9,231,1,2,2,122,Dormant Low-Value
+1406,49,14,415,3,3,3,333,Champions
+1407,5,5,57,4,1,1,411,Recent Light Buyers
+1409,69,13,444,2,3,3,233,At-Risk Big Spenders
+1411,58,15,940,2,3,3,233,At-Risk Big Spenders
+1419,11,6,76,4,1,2,412,Recent Light Buyers
+1440,84,23,1149,1,4,4,144,At-Risk Big Spenders
+1446,12,27,1226,4,4,4,444,Champions
+1448,33,6,51,3,1,1,311,Recent Light Buyers
+1453,59,25,1060,2,4,4,244,At-Risk Big Spenders
+1456,25,24,1180,3,4,4,344,Champions
+1458,40,6,44,3,1,1,311,Recent Light Buyers
+1459,16,13,928,4,3,3,433,Champions
+1461,74,5,38,1,1,1,111,Dormant Low-Value
+1463,9,3,21,4,1,1,411,Recent Light Buyers
+1473,0,5,72,4,1,2,412,Recent Light Buyers
+1490,84,21,854,1,4,3,143,At-Risk Big Spenders
+1491,87,14,559,1,3,3,133,At-Risk Big Spenders
+1497,8,14,407,4,3,3,433,Champions
+1501,21,29,1717,4,4,4,444,Champions
+1502,67,5,52,2,1,1,211,Dormant Low-Value
+1503,31,1,107,3,1,2,312,Recent Light Buyers
+1506,26,7,140,3,2,2,322,Recent Light Buyers
+1509,80,22,523,1,4,3,143,At-Risk Big Spenders
+1513,72,16,1250,2,3,4,234,At-Risk Big Spenders
+1515,9,4,28,4,1,1,411,Recent Light Buyers
+1517,92,4,51,1,1,1,111,Dormant Low-Value
+1518,29,19,749,3,4,3,343,Champions
+1519,2,6,73,4,1,2,412,Recent Light Buyers
+1523,25,6,96,3,1,2,312,Recent Light Buyers
+1524,1,15,1104,4,3,4,434,Champions
+1542,26,14,396,3,3,2,332,Recent Light Buyers
+1544,51,16,1893,2,3,4,234,At-Risk Big Spenders
+1545,95,14,443,1,3,3,133,At-Risk Big Spenders
+1553,71,22,2283,2,4,4,244,At-Risk Big Spenders
+1570,8,24,1039,4,4,3,443,Champions
+1577,14,14,1736,4,3,4,434,Champions
+1581,18,3,17,4,1,1,411,Recent Light Buyers
+1584,79,14,482,1,3,3,133,At-Risk Big Spenders
+1592,25,15,1724,3,3,4,334,Champions
+1600,60,14,411,2,3,3,233,At-Risk Big Spenders
+1604,93,10,225,1,2,2,122,Dormant Low-Value
+1606,65,3,22,2,1,1,211,Dormant Low-Value
+1612,82,6,47,1,1,1,111,Dormant Low-Value
+1618,9,19,692,4,4,3,443,Champions
+1619,2,16,1588,4,3,4,434,Champions
+1626,37,4,49,3,1,1,311,Recent Light Buyers
+1627,84,21,789,1,4,3,143,At-Risk Big Spenders
+1628,54,16,960,2,3,3,233,At-Risk Big Spenders
+1630,56,14,424,2,3,3,233,At-Risk Big Spenders
+1631,3,19,1282,4,4,4,444,Champions
+1640,49,6,108,3,1,2,312,Recent Light Buyers
+1646,36,5,46,3,1,1,311,Recent Light Buyers
+1650,13,26,1643,4,4,4,444,Champions
+1655,81,4,48,1,1,1,111,Dormant Low-Value
+1663,97,4,49,1,1,1,111,Dormant Low-Value
+1665,71,13,1750,2,3,4,234,At-Risk Big Spenders
+1672,74,14,461,1,3,3,133,At-Risk Big Spenders
+1676,30,11,266,3,2,2,322,Recent Light Buyers
+1685,21,22,1482,4,4,4,444,Champions
+1710,51,11,279,2,2,2,222,Dormant Low-Value
+1715,45,5,48,3,1,1,311,Recent Light Buyers
+1717,43,10,273,3,2,2,322,Recent Light Buyers
+1726,23,4,81,4,1,2,412,Recent Light Buyers
+1729,14,18,1377,4,3,4,434,Champions
+1734,37,7,81,3,2,2,322,Recent Light Buyers
+1740,22,14,999,4,3,3,433,Champions
+1743,99,10,801,1,2,3,123,Dormant Low-Value
+1744,67,4,54,2,1,1,211,Dormant Low-Value
+1745,88,19,1313,1,4,4,144,At-Risk Big Spenders
+1755,93,6,114,1,1,2,112,Dormant Low-Value
+1763,62,28,2524,2,4,4,244,At-Risk Big Spenders
+1764,92,11,270,1,2,2,122,Dormant Low-Value
+1772,2,18,2043,4,3,4,434,Champions
+1773,38,5,57,3,1,1,311,Recent Light Buyers
+1777,29,5,74,3,1,2,312,Recent Light Buyers
+1802,23,18,680,4,3,3,433,Champions
+1818,23,4,38,4,1,1,411,Recent Light Buyers
+1826,0,14,1190,4,3,4,434,Champions
+1829,55,18,1232,2,3,4,234,At-Risk Big Spenders
+1833,91,7,133,1,2,2,122,Dormant Low-Value
+1834,77,5,67,1,1,1,111,Dormant Low-Value
+1839,25,7,141,3,2,2,322,Recent Light Buyers
+1857,2,5,83,4,1,2,412,Recent Light Buyers
+1859,34,18,1890,3,3,4,334,Champions
+1867,42,18,1336,3,3,4,334,Champions
+1876,15,5,85,4,1,2,412,Recent Light Buyers
+1878,83,5,37,1,1,1,111,Dormant Low-Value
+1880,17,6,93,4,1,2,412,Recent Light Buyers
+1890,95,3,25,1,1,1,111,Dormant Low-Value
+1891,12,15,1754,4,3,4,434,Champions
+1907,53,21,1477,2,4,4,244,At-Risk Big Spenders
+1911,6,28,1364,4,4,4,444,Champions
+1915,57,19,1507,2,4,4,244,At-Risk Big Spenders
+1916,92,14,437,1,3,3,133,At-Risk Big Spenders
+1920,59,6,102,2,1,2,212,Dormant Low-Value
+1921,74,5,71,1,1,2,112,Dormant Low-Value
+1927,41,13,690,3,3,3,333,Champions
+1928,73,5,83,2,1,2,212,Dormant Low-Value
+1940,26,3,18,3,1,1,311,Recent Light Buyers
+1945,4,18,1400,4,3,4,434,Champions
+1951,92,21,839,1,4,3,143,At-Risk Big Spenders
+1958,85,19,660,1,4,3,143,At-Risk Big Spenders
+1964,66,17,1603,2,3,4,234,At-Risk Big Spenders
+1966,96,25,1672,1,4,4,144,At-Risk Big Spenders
+1968,37,3,28,3,1,1,311,Recent Light Buyers
+1970,14,6,103,4,1,2,412,Recent Light Buyers
+1987,34,5,59,3,1,1,311,Recent Light Buyers
+1990,74,16,1797,1,3,4,134,At-Risk Big Spenders
+1991,0,6,96,4,1,2,412,Recent Light Buyers
+1992,2,12,893,4,2,3,423,Recent Light Buyers
+1993,63,14,972,2,3,3,233,At-Risk Big Spenders
+1994,11,3,19,4,1,1,411,Recent Light Buyers
+1998,82,6,84,1,1,2,112,Dormant Low-Value
+2002,81,16,1870,1,3,4,134,At-Risk Big Spenders
+2004,65,16,1168,2,3,4,234,At-Risk Big Spenders
+2005,86,6,75,1,1,2,112,Dormant Low-Value
+2008,93,18,1149,1,3,4,134,At-Risk Big Spenders
+2021,47,29,1388,3,4,4,344,Champions
+2036,29,14,401,3,3,3,333,Champions
+2055,37,4,49,3,1,1,311,Recent Light Buyers
+2061,61,6,99,2,1,2,212,Dormant Low-Value
+2066,56,6,114,2,1,2,212,Dormant Low-Value
+2072,34,15,1064,3,3,4,334,Champions
+2075,56,15,1047,2,3,4,234,At-Risk Big Spenders
+2079,0,21,1208,4,4,4,444,Champions
+2088,98,23,1631,1,4,4,144,At-Risk Big Spenders
+2098,38,3,17,3,1,1,311,Recent Light Buyers
+2106,99,4,34,1,1,1,111,Dormant Low-Value
+2109,60,27,1544,2,4,4,244,At-Risk Big Spenders
+2114,23,25,1315,4,4,4,444,Champions
+2115,68,5,66,2,1,1,211,Dormant Low-Value
+2118,68,17,622,2,3,3,233,At-Risk Big Spenders
+2125,82,15,1102,1,3,4,134,At-Risk Big Spenders
+2130,4,7,147,4,2,2,422,Recent Light Buyers
+2131,37,19,1307,3,4,4,344,Champions
+2134,94,18,694,1,3,3,133,At-Risk Big Spenders
+2139,19,5,31,4,1,1,411,Recent Light Buyers
+2147,91,22,2279,1,4,4,144,At-Risk Big Spenders
+2150,83,21,1482,1,4,4,144,At-Risk Big Spenders
+2154,33,5,44,3,1,1,311,Recent Light Buyers
+2156,38,6,41,3,1,1,311,Recent Light Buyers
+2157,49,6,77,3,1,2,312,Recent Light Buyers
+2162,19,16,561,4,3,3,433,Champions
+2166,55,3,23,2,1,1,211,Dormant Low-Value
+2173,23,4,32,4,1,1,411,Recent Light Buyers
+2174,38,4,27,3,1,1,311,Recent Light Buyers
+2176,40,14,1690,3,3,4,334,Champions
+2181,45,13,1280,3,3,4,334,Champions
+2186,30,21,2257,3,4,4,344,Champions
+2202,98,5,69,1,1,1,111,Dormant Low-Value
+2217,46,3,23,3,1,1,311,Recent Light Buyers
+2223,52,25,1826,2,4,4,244,At-Risk Big Spenders
+2225,54,20,1617,2,4,4,244,At-Risk Big Spenders
+2227,92,9,210,1,2,2,122,Dormant Low-Value
+2230,84,7,43,1,2,1,121,Dormant Low-Value
+2245,50,7,139,2,2,2,222,Dormant Low-Value
+2246,91,7,183,1,2,2,122,Dormant Low-Value
+2253,15,5,85,4,1,2,412,Recent Light Buyers
+2254,95,20,1455,1,4,4,144,At-Risk Big Spenders
+2256,33,4,21,3,1,1,311,Recent Light Buyers
+2258,76,4,42,1,1,1,111,Dormant Low-Value
+2261,5,3,16,4,1,1,411,Recent Light Buyers
+2262,74,12,311,1,2,2,122,Dormant Low-Value
+2276,71,22,868,2,4,3,243,At-Risk Big Spenders
+2278,86,6,133,1,1,2,112,Dormant Low-Value
+2281,34,3,28,3,1,1,311,Recent Light Buyers
+2285,0,12,335,4,2,2,422,Recent Light Buyers
+2286,27,6,114,3,2,2,322,Recent Light Buyers
+2292,94,4,24,1,1,1,111,Dormant Low-Value
+2295,57,21,825,2,4,3,243,At-Risk Big Spenders
+2296,4,3,30,4,1,1,411,Recent Light Buyers
+2304,86,21,770,1,4,3,143,At-Risk Big Spenders
+2308,40,12,330,3,2,2,322,Recent Light Buyers
+2315,55,5,96,2,1,2,212,Dormant Low-Value
+2320,98,18,635,1,3,3,133,At-Risk Big Spenders
+2324,12,29,1065,4,4,4,444,Champions
+2326,15,5,85,4,1,2,412,Recent Light Buyers
+2337,77,6,39,1,2,1,121,Dormant Low-Value
+2345,54,16,1244,2,3,4,234,At-Risk Big Spenders
+2350,87,13,1027,1,3,3,133,At-Risk Big Spenders
+2371,22,6,81,4,2,2,422,Recent Light Buyers
+2375,75,3,22,1,1,1,111,Dormant Low-Value
+2379,31,12,1635,3,2,4,324,Recent Light Buyers
+2387,9,11,275,4,2,2,422,Recent Light Buyers
+2392,59,6,102,2,2,2,222,Dormant Low-Value
+2404,4,10,257,4,2,2,422,Recent Light Buyers
+2406,63,16,519,2,3,3,233,At-Risk Big Spenders
+2407,10,19,1555,4,4,4,444,Champions
+2408,20,20,733,4,4,3,443,Champions
+2410,69,15,1097,2,3,4,234,At-Risk Big Spenders
+2415,99,13,953,1,3,3,133,At-Risk Big Spenders
+2416,83,19,1288,1,4,4,144,At-Risk Big Spenders
+2426,35,28,895,3,4,3,343,Champions
+2428,23,6,78,4,2,2,422,Recent Light Buyers
+2429,4,17,1338,4,3,4,434,Champions
+2431,70,5,67,2,1,1,211,Dormant Low-Value
+2437,69,23,1611,2,4,4,244,At-Risk Big Spenders
+2445,87,5,63,1,1,1,111,Dormant Low-Value
+2447,71,5,69,2,1,2,212,Dormant Low-Value
+2452,8,12,318,4,2,2,422,Recent Light Buyers
+2453,83,20,819,1,4,3,143,At-Risk Big Spenders
+2456,84,8,149,1,2,2,122,Dormant Low-Value
+2457,23,4,45,4,1,1,411,Recent Light Buyers
+2461,79,4,43,1,1,1,111,Dormant Low-Value
+2471,39,11,299,3,2,2,322,Recent Light Buyers
+2478,48,5,38,3,1,1,311,Recent Light Buyers
+2488,80,6,64,1,2,1,121,Dormant Low-Value
+2493,34,16,608,3,3,3,333,Champions
+2495,24,21,816,4,4,3,443,Champions
+2499,38,17,563,3,3,3,333,Champions
+2516,84,5,78,1,1,2,112,Dormant Low-Value
+2518,16,3,30,4,1,1,411,Recent Light Buyers
+2521,10,4,59,4,1,1,411,Recent Light Buyers
+2525,65,16,534,2,3,3,233,At-Risk Big Spenders
+2532,95,12,1651,1,2,4,124,Dormant Low-Value
+2534,4,8,188,4,2,2,422,Recent Light Buyers
+2535,24,19,844,4,4,3,443,Champions
+2541,7,5,48,4,1,1,411,Recent Light Buyers
+2544,68,6,92,2,2,2,222,Dormant Low-Value
+2546,7,5,70,4,1,2,412,Recent Light Buyers
+2549,80,4,27,1,1,1,111,Dormant Low-Value
+2552,11,15,446,4,3,3,433,Champions
+2557,52,4,29,2,1,1,211,Dormant Low-Value
+2561,45,19,1371,3,4,4,344,Champions
+2563,80,5,43,1,1,1,111,Dormant Low-Value
+2564,87,8,165,1,2,2,122,Dormant Low-Value
+2565,69,19,1334,2,4,4,244,At-Risk Big Spenders
+2569,38,4,46,3,1,1,311,Recent Light Buyers
+2570,35,21,815,3,4,3,343,Champions
+2574,27,18,1230,3,3,4,334,Champions
+2579,95,22,835,1,4,3,143,At-Risk Big Spenders
+2587,21,5,20,4,1,1,411,Recent Light Buyers
+2589,65,6,59,2,2,1,221,Dormant Low-Value
+2591,49,13,932,3,3,3,333,Champions
+2607,78,18,630,1,3,3,133,At-Risk Big Spenders
+2611,66,18,1910,2,3,4,234,At-Risk Big Spenders
+2612,33,24,1682,3,4,4,344,Champions
+2613,16,10,237,4,2,2,422,Recent Light Buyers
+2620,48,3,23,3,1,1,311,Recent Light Buyers
+2625,30,12,350,3,2,2,322,Recent Light Buyers
+2631,29,16,1149,3,3,4,334,Champions
+2632,10,13,500,4,3,3,433,Champions
+2634,10,6,69,4,2,2,422,Recent Light Buyers
+2639,45,6,68,3,2,1,321,Recent Light Buyers
+2656,63,4,59,2,1,1,211,Dormant Low-Value
+2661,95,6,44,1,2,1,121,Dormant Low-Value
+2666,21,22,907,4,4,3,443,Champions
+2669,66,15,1127,2,3,4,234,At-Risk Big Spenders
+2674,79,15,1143,1,3,4,134,At-Risk Big Spenders
+2677,11,10,241,4,2,2,422,Recent Light Buyers
+2678,62,8,209,2,2,2,222,Dormant Low-Value
+2681,1,18,461,4,3,3,433,Champions
+2683,56,22,910,2,4,3,243,At-Risk Big Spenders
+2686,49,3,26,3,1,1,311,Recent Light Buyers
+2694,44,4,24,3,1,1,311,Recent Light Buyers
+2698,52,14,415,2,3,3,233,At-Risk Big Spenders
+2711,6,4,31,4,1,1,411,Recent Light Buyers
+2712,85,19,715,1,4,3,143,At-Risk Big Spenders
+2715,11,7,180,4,2,2,422,Recent Light Buyers
+2724,33,3,19,3,1,1,311,Recent Light Buyers
+2727,19,12,409,4,2,3,423,Recent Light Buyers
+2730,64,17,1231,2,3,4,234,At-Risk Big Spenders
+2736,88,21,849,1,4,3,143,At-Risk Big Spenders
+2740,81,7,90,1,2,2,122,Dormant Low-Value
+2747,90,19,2126,1,4,4,144,At-Risk Big Spenders
+2781,55,16,1792,2,3,4,234,At-Risk Big Spenders
+2782,23,14,404,4,3,3,433,Champions
+2793,10,23,1034,4,4,3,443,Champions
+2795,0,3,13,4,1,1,411,Recent Light Buyers
+2797,34,25,1073,3,4,4,344,Champions
+2798,54,26,1240,2,4,4,244,At-Risk Big Spenders
+2802,61,17,961,2,3,3,233,At-Risk Big Spenders
+2804,86,7,120,1,2,2,122,Dormant Low-Value
+2807,24,24,1001,4,4,3,443,Champions
+2811,21,5,62,4,1,1,411,Recent Light Buyers
+2814,6,4,31,4,1,1,411,Recent Light Buyers
+2815,46,7,120,3,2,2,322,Recent Light Buyers
+2826,28,5,37,3,1,1,311,Recent Light Buyers
+2829,25,20,731,3,4,3,343,Champions
+2831,99,24,1179,1,4,4,144,At-Risk Big Spenders
+2836,61,3,19,2,1,1,211,Dormant Low-Value
+2849,25,24,1180,3,4,4,344,Champions
+2853,74,10,275,1,2,2,122,Dormant Low-Value
+2861,79,3,23,1,1,1,111,Dormant Low-Value
+2863,67,15,1052,2,3,4,234,At-Risk Big Spenders
+2868,33,5,57,3,1,1,311,Recent Light Buyers
+2870,6,15,502,4,3,3,433,Champions
+2874,20,4,32,4,1,1,411,Recent Light Buyers
+2875,93,23,906,1,4,3,143,At-Risk Big Spenders
+2877,21,16,541,4,3,3,433,Champions
+2878,93,13,414,1,3,3,133,At-Risk Big Spenders
+2882,31,14,995,3,3,3,333,Champions
+2886,70,28,1217,2,4,4,244,At-Risk Big Spenders
+2891,51,21,928,2,4,3,243,At-Risk Big Spenders
+2894,74,20,2013,2,4,4,244,At-Risk Big Spenders
+2895,79,9,195,1,2,2,122,Dormant Low-Value
+2902,87,4,45,1,1,1,111,Dormant Low-Value
+2909,89,18,1264,1,3,4,134,At-Risk Big Spenders
+2918,72,6,91,2,2,2,222,Dormant Low-Value
+2920,63,14,990,2,3,3,233,At-Risk Big Spenders
+2926,62,20,1374,2,4,4,244,At-Risk Big Spenders
+2928,63,14,990,2,3,3,233,At-Risk Big Spenders
+2929,27,7,137,3,2,2,322,Recent Light Buyers
+2930,7,18,1281,4,3,4,434,Champions
+2931,95,22,1192,1,4,4,144,At-Risk Big Spenders
+2936,46,4,23,3,1,1,311,Recent Light Buyers
+2937,47,22,871,3,4,3,343,Champions
+2939,96,14,1631,1,3,4,134,At-Risk Big Spenders
+2942,20,13,486,4,3,3,433,Champions
+2945,25,4,46,3,1,1,311,Recent Light Buyers
+2948,76,9,185,1,2,2,122,Dormant Low-Value
+2952,80,6,76,1,2,2,122,Dormant Low-Value
+2958,53,7,57,2,2,1,221,Dormant Low-Value
+2961,86,13,382,1,3,2,132,Dormant Low-Value
+2963,56,20,1440,2,4,4,244,At-Risk Big Spenders
+2964,0,4,72,4,1,2,412,Recent Light Buyers
+2968,53,22,902,2,4,3,243,At-Risk Big Spenders
+2975,89,22,1956,1,4,4,144,At-Risk Big Spenders
+2980,52,6,35,2,2,1,221,Dormant Low-Value
+2986,89,3,20,1,1,1,111,Dormant Low-Value
+2995,64,16,1084,2,3,4,234,At-Risk Big Spenders
+3005,7,22,1650,4,4,4,444,Champions
+3006,83,4,43,1,1,1,111,Dormant Low-Value
+3007,49,4,40,3,1,1,311,Recent Light Buyers
+3009,8,14,1766,4,3,4,434,Champions
+3010,87,19,2069,1,4,4,144,At-Risk Big Spenders
+3011,23,10,227,4,2,2,422,Recent Light Buyers
+3025,4,12,306,4,2,2,422,Recent Light Buyers
+3032,97,8,193,1,2,2,122,Dormant Low-Value
+3033,56,10,318,2,2,2,222,Dormant Low-Value
+3037,32,14,410,3,3,3,333,Champions
+3050,13,10,235,4,2,2,422,Recent Light Buyers
+3056,63,26,1150,2,4,4,244,At-Risk Big Spenders
+3066,2,10,231,4,2,2,422,Recent Light Buyers
+3068,1,5,43,4,1,1,411,Recent Light Buyers
+3074,66,17,1828,2,3,4,234,At-Risk Big Spenders
+3075,47,14,382,3,3,2,332,Recent Light Buyers
+3076,18,18,612,4,3,3,433,Champions
+3081,65,3,20,2,1,1,211,Dormant Low-Value
+3083,88,13,373,1,3,2,132,Dormant Low-Value
+3091,27,20,823,3,4,3,343,Champions
+3099,48,11,310,3,2,2,322,Recent Light Buyers
+3102,32,4,32,3,1,1,311,Recent Light Buyers
+3104,89,20,2006,1,4,4,144,At-Risk Big Spenders
+3107,31,12,350,3,2,2,322,Recent Light Buyers
+3112,2,4,24,4,1,1,411,Recent Light Buyers
+3117,95,12,450,1,2,3,123,Dormant Low-Value
+3120,49,3,22,3,1,1,311,Recent Light Buyers
+3129,30,5,45,3,1,1,311,Recent Light Buyers
+3130,95,6,44,1,2,1,121,Dormant Low-Value
+3136,88,19,663,1,4,3,143,At-Risk Big Spenders
+3138,84,22,1676,1,4,4,144,At-Risk Big Spenders
+3139,53,18,2052,2,3,4,234,At-Risk Big Spenders
+3152,84,6,89,1,2,2,122,Dormant Low-Value
+3153,24,3,17,4,1,1,411,Recent Light Buyers
+3158,1,4,39,4,1,1,411,Recent Light Buyers
+3170,86,14,1042,1,3,3,133,At-Risk Big Spenders
+3174,61,19,1957,2,4,4,244,At-Risk Big Spenders
+3179,75,19,1572,1,4,4,144,At-Risk Big Spenders
+3182,81,9,263,1,2,2,122,Dormant Low-Value
+3194,86,18,1230,1,3,4,134,At-Risk Big Spenders
+3197,38,18,670,3,3,3,333,Champions
+3202,60,18,1250,2,3,4,234,At-Risk Big Spenders
+3220,30,7,156,3,2,2,322,Recent Light Buyers
+3225,71,10,265,2,2,2,222,Dormant Low-Value
+3231,97,4,30,1,1,1,111,Dormant Low-Value
+3233,89,26,1117,1,4,4,144,At-Risk Big Spenders
+3254,65,13,960,2,3,3,233,At-Risk Big Spenders
+3262,31,24,1655,3,4,4,344,Champions
+3265,36,4,46,3,1,1,311,Recent Light Buyers
+3266,96,6,125,1,2,2,122,Dormant Low-Value
+3267,27,17,608,3,3,3,333,Champions
+3270,96,7,128,1,2,2,122,Dormant Low-Value
+3276,53,6,78,2,2,2,222,Dormant Low-Value
+3277,9,13,365,4,3,2,432,Recent Light Buyers
+3281,69,13,411,2,3,3,233,At-Risk Big Spenders
+3283,57,20,909,2,4,3,243,At-Risk Big Spenders
+3286,71,5,42,2,1,1,211,Dormant Low-Value
+3298,92,24,1152,1,4,4,144,At-Risk Big Spenders
+3308,54,6,94,2,2,2,222,Dormant Low-Value
+3310,94,9,211,1,2,2,122,Dormant Low-Value
+3312,12,7,89,4,2,2,422,Recent Light Buyers
+3321,42,17,542,3,3,3,333,Champions
+3332,87,8,165,1,2,2,122,Dormant Low-Value
+3334,35,21,2211,3,4,4,344,Champions
+3336,96,11,948,1,2,3,123,Dormant Low-Value
+3340,56,14,436,2,3,3,233,At-Risk Big Spenders
+3363,99,4,34,1,1,1,111,Dormant Low-Value
+3376,9,10,235,4,2,2,422,Recent Light Buyers
+3381,51,6,90,2,2,2,222,Dormant Low-Value
+3386,71,7,137,2,2,2,222,Dormant Low-Value
+3388,16,12,294,4,2,2,422,Recent Light Buyers
+3389,61,30,1533,2,4,4,244,At-Risk Big Spenders
+3403,11,19,2092,4,4,4,444,Champions
+3406,97,12,322,1,2,2,122,Dormant Low-Value
+3409,68,12,339,2,2,2,222,Dormant Low-Value
+3412,67,13,957,2,3,3,233,At-Risk Big Spenders
+3421,64,21,908,2,4,3,243,At-Risk Big Spenders
+3422,67,9,1376,2,2,4,224,Dormant Low-Value
+3426,89,23,1596,1,4,4,144,At-Risk Big Spenders
+3427,11,20,734,4,4,3,443,Champions
+3428,56,23,1598,2,4,4,244,At-Risk Big Spenders
+3433,54,20,981,2,4,3,243,At-Risk Big Spenders
+3434,60,18,1336,2,3,4,234,At-Risk Big Spenders
+3436,24,4,20,4,1,1,411,Recent Light Buyers
+3439,64,10,296,2,2,2,222,Dormant Low-Value
+3445,56,21,957,2,4,3,243,At-Risk Big Spenders
+3463,41,23,904,3,4,3,343,Champions
+3469,94,6,103,1,2,2,122,Dormant Low-Value
+3478,17,20,736,4,4,3,443,Champions
+3479,49,5,50,3,1,1,311,Recent Light Buyers
+3483,76,22,1526,1,4,4,144,At-Risk Big Spenders
+3491,32,25,1260,3,4,4,344,Champions
+3498,6,21,877,4,4,3,443,Champions
+3503,78,14,974,1,3,3,133,At-Risk Big Spenders
+3507,44,12,1575,3,2,4,324,Recent Light Buyers
+3515,94,8,160,1,2,2,122,Dormant Low-Value
+3517,32,7,161,3,2,2,322,Recent Light Buyers
+3518,45,4,50,3,1,1,311,Recent Light Buyers
+3520,94,14,1092,1,3,4,134,At-Risk Big Spenders
+3523,83,17,1073,1,3,4,134,At-Risk Big Spenders
+3524,9,8,167,4,2,2,422,Recent Light Buyers
+3525,19,3,17,4,1,1,411,Recent Light Buyers
+3526,58,4,38,2,1,1,211,Dormant Low-Value
+3535,68,12,967,2,2,3,223,Dormant Low-Value
+3536,65,5,55,2,1,1,211,Dormant Low-Value
+3537,57,7,79,2,2,2,222,Dormant Low-Value
+3547,12,5,64,4,1,1,411,Recent Light Buyers
+3551,28,8,198,3,2,2,322,Recent Light Buyers
+3559,77,6,57,1,2,1,121,Dormant Low-Value
+3560,57,19,1574,2,4,4,244,At-Risk Big Spenders
+3565,62,6,72,2,2,2,222,Dormant Low-Value
+3570,64,10,244,2,2,2,222,Dormant Low-Value
+3571,48,16,1101,3,3,4,334,Champions
+3578,29,10,236,3,2,2,322,Recent Light Buyers
+3584,35,20,1396,3,4,4,344,Champions
+3594,74,19,747,2,4,3,243,At-Risk Big Spenders
+3595,29,26,1138,3,4,4,344,Champions
+3598,53,18,606,2,3,3,233,At-Risk Big Spenders
+3599,61,20,1464,2,4,4,244,At-Risk Big Spenders
+3602,42,9,195,3,2,2,322,Recent Light Buyers
+3619,19,16,1152,4,3,4,434,Champions
+3623,55,7,45,2,2,1,221,Dormant Low-Value
+3628,93,5,80,1,1,2,112,Dormant Low-Value
+3629,17,7,145,4,2,2,422,Recent Light Buyers
+3635,69,17,578,2,3,3,233,At-Risk Big Spenders
+3641,93,5,36,1,1,1,111,Dormant Low-Value
+3643,65,13,928,2,3,3,233,At-Risk Big Spenders
+3645,19,6,70,4,2,2,422,Recent Light Buyers
+3657,1,8,165,4,2,2,422,Recent Light Buyers
+3661,42,18,1435,3,3,4,334,Champions
+3665,46,6,54,3,2,1,321,Recent Light Buyers
+3667,20,24,1757,4,4,4,444,Champions
+3673,59,23,779,2,4,3,243,At-Risk Big Spenders
+3678,13,18,656,4,3,3,433,Champions
+3690,20,21,2091,4,4,4,444,Champions
+3696,67,5,52,2,1,1,211,Dormant Low-Value
+3697,20,7,134,4,2,2,422,Recent Light Buyers
+3698,13,18,2130,4,3,4,434,Champions
+3706,54,6,94,2,2,2,222,Dormant Low-Value
+3710,41,5,81,3,1,2,312,Recent Light Buyers
+3711,19,19,1902,4,4,4,444,Champions
+3712,63,11,259,2,2,2,222,Dormant Low-Value
+3717,70,16,704,2,3,3,233,At-Risk Big Spenders
+3722,83,5,48,1,1,1,111,Dormant Low-Value
+3725,1,15,1688,4,3,4,434,Champions
+3726,66,3,17,2,1,1,211,Dormant Low-Value
+3732,72,21,860,2,4,3,243,At-Risk Big Spenders
+3745,92,6,103,1,2,2,122,Dormant Low-Value
+3749,54,23,1580,2,4,4,244,At-Risk Big Spenders
+3759,34,24,1155,3,4,4,344,Champions
+3762,30,16,925,3,3,3,333,Champions
+3766,15,18,835,4,3,3,433,Champions
+3767,1,22,1008,4,4,3,443,Champions
+3769,17,4,42,4,1,1,411,Recent Light Buyers
+3783,43,7,116,3,2,2,322,Recent Light Buyers
+3790,31,3,15,3,1,1,311,Recent Light Buyers
+3798,80,6,81,1,2,2,122,Dormant Low-Value
+3799,4,20,868,4,4,3,443,Champions
+3807,83,20,766,1,4,3,143,At-Risk Big Spenders
+3828,61,26,1327,2,4,4,244,At-Risk Big Spenders
+3829,94,4,29,1,1,1,111,Dormant Low-Value
+3830,59,15,459,2,3,3,233,At-Risk Big Spenders
+3834,35,21,861,3,4,3,343,Champions
+3839,76,7,88,1,2,2,122,Dormant Low-Value
+3846,98,11,270,1,2,2,122,Dormant Low-Value
+3850,52,4,43,2,1,1,211,Dormant Low-Value
+3852,48,23,964,3,4,3,343,Champions
+3855,74,7,162,2,2,2,222,Dormant Low-Value
+3856,78,22,1005,1,4,3,143,At-Risk Big Spenders
+3859,36,25,1095,3,4,4,344,Champions
+3865,14,6,73,4,2,2,422,Recent Light Buyers
+3867,36,25,1095,3,4,4,344,Champions
+3870,28,23,1006,3,4,3,343,Champions
+3878,3,4,48,4,1,1,411,Recent Light Buyers
+3885,10,4,63,4,1,1,411,Recent Light Buyers
+3887,2,5,106,4,1,2,412,Recent Light Buyers
+3896,3,4,37,4,1,1,411,Recent Light Buyers
+3900,54,20,769,2,4,3,243,At-Risk Big Spenders
+3910,78,17,1862,1,3,4,134,At-Risk Big Spenders
+3916,92,22,890,1,4,3,143,At-Risk Big Spenders
+3919,64,19,1931,2,4,4,244,At-Risk Big Spenders
+3921,96,9,205,1,2,2,122,Dormant Low-Value
+3924,34,23,916,3,4,3,343,Champions
+3933,46,18,662,3,3,3,333,Champions
+3934,34,16,608,3,3,3,333,Champions
+3945,80,23,930,1,4,3,143,At-Risk Big Spenders
+3955,20,0,6,4,1,1,411,Recent Light Buyers
+3967,19,23,943,4,4,3,443,Champions
+3968,77,26,1199,1,4,4,144,At-Risk Big Spenders
+3969,46,6,133,3,2,2,322,Recent Light Buyers
+3972,70,13,401,2,3,3,233,At-Risk Big Spenders
+3979,98,16,1779,1,3,4,134,At-Risk Big Spenders
+4001,56,15,444,2,3,3,233,At-Risk Big Spenders
+4002,3,26,1123,4,4,4,444,Champions
+4012,55,18,1226,2,3,4,234,At-Risk Big Spenders
+4023,29,7,115,3,2,2,322,Recent Light Buyers
+4037,77,3,20,1,1,1,111,Dormant Low-Value
+4042,87,8,180,1,2,2,122,Dormant Low-Value
+4047,0,17,544,4,3,3,433,Champions
+4050,65,7,127,2,2,2,222,Dormant Low-Value
+4055,41,6,64,3,2,1,321,Recent Light Buyers
+4058,76,21,811,1,4,3,143,At-Risk Big Spenders
+4065,0,14,404,4,3,3,433,Champions
+4066,76,5,46,1,1,1,111,Dormant Low-Value
+4070,99,17,1078,1,3,4,134,At-Risk Big Spenders
+4073,0,27,1215,4,4,4,444,Champions
+4084,41,21,873,3,4,3,343,Champions
+4086,77,4,60,1,1,1,111,Dormant Low-Value
+4088,22,8,155,4,2,2,422,Recent Light Buyers
+4093,61,12,436,2,2,3,223,Dormant Low-Value
+4094,92,11,289,1,2,2,122,Dormant Low-Value
+4095,80,13,467,1,3,3,133,At-Risk Big Spenders
+4096,24,9,187,4,2,2,422,Recent Light Buyers
+4098,3,6,44,4,2,1,421,Recent Light Buyers
+4099,14,4,62,4,1,1,411,Recent Light Buyers
+4102,46,3,23,3,1,1,311,Recent Light Buyers
+4107,52,14,425,2,3,3,233,At-Risk Big Spenders
+4114,2,28,1693,4,4,4,444,Champions
+4119,56,10,318,2,2,2,222,Dormant Low-Value
+4120,61,11,369,2,2,2,222,Dormant Low-Value
+4122,73,15,895,2,3,3,233,At-Risk Big Spenders
+4127,97,32,1529,1,4,4,144,At-Risk Big Spenders
+4128,51,18,725,2,3,3,233,At-Risk Big Spenders
+4136,63,7,119,2,2,2,222,Dormant Low-Value
+4137,29,15,1076,3,3,4,334,Champions
+4138,68,22,899,2,4,3,243,At-Risk Big Spenders
+4141,26,20,776,3,4,3,343,Champions
+4148,90,12,348,1,2,2,122,Dormant Low-Value
+4149,57,20,1348,2,4,4,244,At-Risk Big Spenders
+4168,30,14,433,3,3,3,333,Champions
+4174,81,7,130,1,2,2,122,Dormant Low-Value
+4179,94,5,55,1,1,1,111,Dormant Low-Value
+4184,48,10,265,3,2,2,322,Recent Light Buyers
+4186,11,6,76,4,2,2,422,Recent Light Buyers
+4188,53,11,354,2,2,2,222,Dormant Low-Value
+4198,6,3,25,4,1,1,411,Recent Light Buyers
+4200,85,11,275,1,2,2,122,Dormant Low-Value
+4201,39,14,468,3,3,3,333,Champions
+4207,27,24,1298,3,4,4,344,Champions
+4211,5,5,57,4,1,1,411,Recent Light Buyers
+4216,33,25,1474,3,4,4,344,Champions
+4220,26,6,87,3,2,2,322,Recent Light Buyers
+4227,78,6,55,1,2,1,121,Dormant Low-Value
+4240,79,5,58,1,1,1,111,Dormant Low-Value
+4246,2,2,373,4,1,2,412,Recent Light Buyers
+4248,23,19,2008,4,4,4,444,Champions
+4252,73,11,301,2,2,2,222,Dormant Low-Value
+4259,80,3,10,1,1,1,111,Dormant Low-Value
+4261,23,25,1315,4,4,4,444,Champions
+4268,50,8,158,2,2,2,222,Dormant Low-Value
+4271,80,11,341,1,2,2,122,Dormant Low-Value
+4278,73,18,1923,2,3,4,234,At-Risk Big Spenders
+4279,87,5,54,1,1,1,111,Dormant Low-Value
+4286,24,19,679,4,4,3,443,Champions
+4290,8,3,24,4,1,1,411,Recent Light Buyers
+4297,71,5,40,2,1,1,211,Dormant Low-Value
+4298,63,3,10,2,1,1,211,Dormant Low-Value
+4299,28,27,1825,3,4,4,344,Champions
+4301,10,4,59,4,1,1,411,Recent Light Buyers
+4303,76,1,137,1,1,2,112,Dormant Low-Value
+4310,25,20,1428,3,4,4,344,Champions
+4320,6,22,943,4,4,3,443,Champions
+4322,20,19,1291,4,4,4,444,Champions
+4324,42,16,684,3,3,3,333,Champions
+4328,81,6,55,1,2,1,121,Dormant Low-Value
+4329,43,4,16,3,1,1,311,Recent Light Buyers
+4331,41,20,1371,3,4,4,344,Champions
+4333,76,6,54,1,2,1,121,Dormant Low-Value
+4338,28,4,44,3,1,1,311,Recent Light Buyers
+4339,37,23,913,3,4,3,343,Champions
+4345,49,3,21,3,1,1,311,Recent Light Buyers
+4351,90,4,55,1,1,1,111,Dormant Low-Value
+4356,70,11,1574,2,2,4,224,Dormant Low-Value
+4368,72,7,134,2,2,2,222,Dormant Low-Value
+4369,48,14,1169,3,3,4,334,Champions
+4370,83,6,88,1,2,2,122,Dormant Low-Value
+4376,27,6,93,3,2,2,322,Recent Light Buyers
+4377,32,13,575,3,3,3,333,Champions
+4381,56,10,235,2,2,2,222,Dormant Low-Value
+4385,82,6,47,1,2,1,121,Dormant Low-Value
+4390,14,21,841,4,4,3,443,Champions
+4391,64,21,908,2,4,3,243,At-Risk Big Spenders
+4394,43,22,1501,3,4,4,344,Champions
+4399,3,15,1091,4,3,4,434,Champions
+4405,2,21,789,4,4,3,443,Champions
+4406,29,21,1471,3,4,4,344,Champions
+4415,19,5,38,4,1,1,411,Recent Light Buyers
+4418,36,24,1644,3,4,4,344,Champions
+4426,35,15,527,3,3,3,333,Champions
+4427,56,27,1365,2,4,4,244,At-Risk Big Spenders
+4432,82,5,51,1,1,1,111,Dormant Low-Value
+4436,27,7,137,3,2,2,322,Recent Light Buyers
+4437,65,10,260,2,2,2,222,Dormant Low-Value
+4440,93,17,546,1,3,3,133,At-Risk Big Spenders
+4442,70,7,177,2,2,2,222,Dormant Low-Value
+4444,28,5,61,3,1,1,311,Recent Light Buyers
+4452,3,13,372,4,3,2,432,Recent Light Buyers
+4459,13,4,37,4,1,1,411,Recent Light Buyers
+4470,3,7,140,4,2,2,422,Recent Light Buyers
+4472,34,5,57,3,1,1,311,Recent Light Buyers
+4475,82,24,2440,1,4,4,144,At-Risk Big Spenders
+4477,4,17,653,4,3,3,433,Champions
+4478,87,18,653,1,3,3,133,At-Risk Big Spenders
+4480,61,14,401,2,3,3,233,At-Risk Big Spenders
+4483,67,18,1228,2,3,4,234,At-Risk Big Spenders
+4487,67,6,95,2,2,2,222,Dormant Low-Value
+4491,3,17,1178,4,3,4,434,Champions
+4500,56,23,1598,2,4,4,244,At-Risk Big Spenders
+4501,94,19,1478,1,4,4,144,At-Risk Big Spenders
+4507,87,21,1250,1,4,4,144,At-Risk Big Spenders
+4508,92,18,833,1,3,3,133,At-Risk Big Spenders
+4518,59,25,1169,2,4,4,244,At-Risk Big Spenders
+4530,36,20,1930,3,4,4,344,Champions
+4541,84,10,257,1,2,2,122,Dormant Low-Value
+4543,32,18,1919,3,3,4,334,Champions
+4547,86,4,25,1,1,1,111,Dormant Low-Value
+4548,66,4,54,2,1,1,211,Dormant Low-Value
+4550,51,5,71,2,1,2,212,Dormant Low-Value
+4552,37,11,393,3,2,2,322,Recent Light Buyers
+4554,89,13,448,1,3,3,133,At-Risk Big Spenders
+4557,11,6,67,4,2,1,421,Recent Light Buyers
+4580,46,25,2486,3,4,4,344,Champions
+4587,90,11,266,1,2,2,122,Dormant Low-Value
+4597,67,18,2018,2,3,4,234,At-Risk Big Spenders
+4599,66,15,458,2,3,3,233,At-Risk Big Spenders
+4603,50,19,656,2,4,3,243,At-Risk Big Spenders
+4607,24,16,777,4,3,3,433,Champions
+4608,18,26,778,4,4,3,443,Champions
+4609,14,15,486,4,3,3,433,Champions
+4611,36,30,1724,3,4,4,344,Champions
+4619,9,27,277,4,4,2,442,Recent Light Buyers
+4637,73,24,1650,2,4,4,244,At-Risk Big Spenders
+4640,65,24,1079,2,4,4,244,At-Risk Big Spenders
+4643,40,7,176,3,2,2,322,Recent Light Buyers
+4646,44,24,978,3,4,3,343,Champions
+4653,46,8,189,3,2,2,322,Recent Light Buyers
+4654,40,18,1253,3,3,4,334,Champions
+4656,28,19,710,3,4,3,343,Champions
+4669,46,7,102,3,2,2,322,Recent Light Buyers
+4673,17,18,1241,4,3,4,434,Champions
+4676,86,23,1695,1,4,4,144,At-Risk Big Spenders
+4679,42,25,1092,3,4,4,344,Champions
+4682,88,12,310,1,2,2,122,Dormant Low-Value
+4686,28,24,1686,3,4,4,344,Champions
+4687,92,23,1633,1,4,4,144,At-Risk Big Spenders
+4690,45,17,586,3,3,3,333,Champions
+4692,19,7,71,4,2,2,422,Recent Light Buyers
+4697,62,13,390,2,3,2,232,Dormant Low-Value
+4698,32,14,410,3,3,3,333,Champions
+4702,20,16,1895,4,3,4,434,Champions
+4706,65,4,40,2,1,1,211,Dormant Low-Value
+4712,18,6,82,4,2,2,422,Recent Light Buyers
+4713,15,7,125,4,2,2,422,Recent Light Buyers
+4725,71,6,67,2,2,1,221,Dormant Low-Value
+4741,17,17,562,4,3,3,433,Champions
+4743,72,23,971,2,4,3,243,At-Risk Big Spenders
+4749,55,16,586,2,3,3,233,At-Risk Big Spenders
+4754,91,6,122,1,2,2,122,Dormant Low-Value
+4756,42,24,1168,3,4,4,344,Champions
+4764,52,8,169,2,2,2,222,Dormant Low-Value
+4767,41,19,1363,3,4,4,344,Champions
+4769,52,16,493,2,3,3,233,At-Risk Big Spenders
+4785,3,20,714,4,4,3,443,Champions
+4786,94,25,1109,1,4,4,144,At-Risk Big Spenders
+4789,95,17,1677,1,3,4,134,At-Risk Big Spenders
+4790,54,12,868,2,2,3,223,Dormant Low-Value
+4791,35,4,41,3,1,1,311,Recent Light Buyers
+4796,71,4,39,2,1,1,211,Dormant Low-Value
+4808,12,3,17,4,1,1,411,Recent Light Buyers
+4817,91,3,18,1,1,1,111,Dormant Low-Value
+4827,3,15,455,4,3,3,433,Champions
+4828,12,20,792,4,4,3,443,Champions
+4832,84,6,101,1,2,2,122,Dormant Low-Value
+4837,57,26,1305,2,4,4,244,At-Risk Big Spenders
+4838,40,3,15,3,1,1,311,Recent Light Buyers
+4843,92,18,833,1,3,3,133,At-Risk Big Spenders
+4855,19,5,46,4,1,1,411,Recent Light Buyers
+4856,38,24,1853,3,4,4,344,Champions
+4860,66,4,25,2,1,1,211,Dormant Low-Value
+4864,68,8,175,2,2,2,222,Dormant Low-Value
+4865,2,14,400,4,3,3,433,Champions
+4867,2,7,88,4,2,2,422,Recent Light Buyers
+4877,2,4,41,4,1,1,411,Recent Light Buyers
+4887,65,5,63,2,1,1,211,Dormant Low-Value
+4910,81,29,2074,1,4,4,144,At-Risk Big Spenders
+4915,86,19,732,1,4,3,143,At-Risk Big Spenders
+4927,76,6,68,1,2,1,121,Dormant Low-Value
+4931,13,28,1730,4,4,4,444,Champions
+4937,62,4,44,2,1,1,211,Dormant Low-Value
+4939,20,11,317,4,2,2,422,Recent Light Buyers
+4943,73,15,1727,2,3,4,234,At-Risk Big Spenders
+4944,24,16,777,4,3,3,433,Champions
+4945,29,26,1210,3,4,4,344,Champions
+4947,44,23,2059,3,4,4,344,Champions
+4954,53,11,265,2,2,2,222,Dormant Low-Value
+4961,56,7,61,2,2,1,221,Dormant Low-Value
+4964,90,17,1158,1,3,4,134,At-Risk Big Spenders
+4967,19,11,268,4,2,2,422,Recent Light Buyers
+4971,22,8,155,4,2,2,422,Recent Light Buyers
+4973,39,4,25,3,1,1,311,Recent Light Buyers
+4974,98,19,1392,1,4,4,144,At-Risk Big Spenders
+4988,58,6,62,2,2,1,221,Dormant Low-Value
+4990,90,20,869,1,4,3,143,At-Risk Big Spenders
+4992,12,6,69,4,2,2,422,Recent Light Buyers
+4994,53,25,1735,2,4,4,244,At-Risk Big Spenders
+4998,85,13,1033,1,3,3,133,At-Risk Big Spenders
+5010,72,4,34,2,1,1,211,Dormant Low-Value
+5011,51,21,928,2,4,3,243,At-Risk Big Spenders
+5012,56,4,34,2,1,1,211,Dormant Low-Value
+5015,94,7,162,1,2,2,122,Dormant Low-Value
+5025,32,7,135,3,2,2,322,Recent Light Buyers
+5029,14,3,14,4,1,1,411,Recent Light Buyers
+5031,14,25,1833,4,4,4,444,Champions
+5036,38,12,406,3,2,3,323,Recent Light Buyers
+5043,89,11,434,1,2,3,123,Dormant Low-Value
+5046,97,23,1638,1,4,4,144,At-Risk Big Spenders
+5048,53,6,131,2,2,2,222,Dormant Low-Value
+5049,19,5,46,4,1,1,411,Recent Light Buyers
+5057,74,18,611,2,3,3,233,At-Risk Big Spenders
+5062,71,4,39,2,1,1,211,Dormant Low-Value
+5063,76,9,191,1,2,2,122,Dormant Low-Value
+5067,11,20,1378,4,4,4,444,Champions
+5068,75,4,26,1,1,1,111,Dormant Low-Value
+5074,10,4,47,4,1,1,411,Recent Light Buyers
+5077,46,23,969,3,4,3,343,Champions
+5079,82,6,97,1,2,2,122,Dormant Low-Value
+5080,12,16,1258,4,3,4,434,Champions
+5081,54,4,47,2,1,1,211,Dormant Low-Value
+5084,87,23,1064,1,4,4,144,At-Risk Big Spenders
+5092,39,15,467,3,3,3,333,Champions
+5093,15,6,101,4,2,2,422,Recent Light Buyers
+5107,37,4,49,3,1,1,311,Recent Light Buyers
+5113,67,15,1702,2,3,4,234,At-Risk Big Spenders
+5114,1,14,965,4,3,3,433,Champions
+5117,32,16,576,3,3,3,333,Champions
+5120,78,18,1289,1,3,4,134,At-Risk Big Spenders
+5121,30,18,761,3,3,3,333,Champions
+5123,57,6,143,2,2,2,222,Dormant Low-Value
+5125,64,25,1348,2,4,4,244,At-Risk Big Spenders
+5136,58,21,798,2,4,3,243,At-Risk Big Spenders
+5138,68,4,43,2,1,1,211,Dormant Low-Value
+5140,66,19,1445,2,4,4,244,At-Risk Big Spenders
+5147,57,26,1424,2,4,4,244,At-Risk Big Spenders
+5150,64,5,47,2,1,1,211,Dormant Low-Value
+5153,97,32,1529,1,4,4,144,At-Risk Big Spenders
+5154,54,5,54,2,1,1,211,Dormant Low-Value
+5156,13,21,889,4,4,3,443,Champions
+5172,4,15,1053,4,3,4,434,Champions
+5176,88,4,53,1,1,1,111,Dormant Low-Value
+5177,56,14,396,2,3,2,232,Dormant Low-Value
+5180,56,8,149,2,2,2,222,Dormant Low-Value
+5181,58,3,24,2,1,1,211,Dormant Low-Value
+5184,65,3,23,2,1,1,211,Dormant Low-Value
+5185,83,12,892,1,2,3,123,Dormant Low-Value
+5186,59,20,731,2,4,3,243,At-Risk Big Spenders
+5204,21,21,1461,4,4,4,444,Champions
+5207,41,19,793,3,4,3,343,Champions
+5209,21,17,638,4,3,3,433,Champions
+5221,93,22,879,1,4,3,143,At-Risk Big Spenders
+5223,80,6,66,1,2,1,121,Dormant Low-Value
+5229,81,4,42,1,1,1,111,Dormant Low-Value
+5231,15,4,51,4,1,1,411,Recent Light Buyers
+5232,23,10,227,4,2,2,422,Recent Light Buyers
+5234,85,5,81,1,1,2,112,Dormant Low-Value
+5236,30,20,2194,3,4,4,344,Champions
+5237,79,6,63,1,2,1,121,Dormant Low-Value
+5247,52,5,45,2,1,1,211,Dormant Low-Value
+5250,75,21,1564,1,4,4,144,At-Risk Big Spenders
+5252,80,5,67,1,1,1,111,Dormant Low-Value
+5253,85,10,227,1,2,2,122,Dormant Low-Value
+5255,19,27,637,4,4,3,443,Champions
+5263,99,4,55,1,1,1,111,Dormant Low-Value
+5267,43,4,44,3,1,1,311,Recent Light Buyers
+5268,95,5,56,1,1,1,111,Dormant Low-Value
+5272,64,16,562,2,3,3,233,At-Risk Big Spenders
+5278,83,20,902,1,4,3,143,At-Risk Big Spenders
+5283,72,7,144,2,2,2,222,Dormant Low-Value
+5286,68,9,217,2,2,2,222,Dormant Low-Value
+5287,77,7,79,1,2,2,122,Dormant Low-Value
+5289,30,4,72,3,1,2,312,Recent Light Buyers
+5290,51,11,279,2,2,2,222,Dormant Low-Value
+5294,49,7,57,3,2,1,321,Recent Light Buyers
+5299,43,23,1586,3,4,4,344,Champions
+5300,60,5,70,2,1,2,212,Dormant Low-Value
+5302,13,15,1428,4,3,4,434,Champions
+5303,42,19,1113,3,4,4,344,Champions
+5304,35,4,33,3,1,1,311,Recent Light Buyers
+5313,20,6,44,4,2,1,421,Recent Light Buyers
+5314,69,13,444,2,3,3,233,At-Risk Big Spenders
+5316,89,6,84,1,2,2,122,Dormant Low-Value
+5320,20,8,171,4,2,2,422,Recent Light Buyers
+5324,94,14,422,1,3,3,133,At-Risk Big Spenders
+5329,24,3,11,4,1,1,411,Recent Light Buyers
+5331,8,16,1869,4,3,4,434,Champions
+5332,2,16,1066,4,3,4,434,Champions
+5336,37,2,59,3,1,1,311,Recent Light Buyers
+5341,2,13,1588,4,3,4,434,Champions
+5342,31,4,29,3,1,1,311,Recent Light Buyers
+5346,87,6,79,1,2,2,122,Dormant Low-Value
+5350,29,17,2525,3,3,4,334,Champions
+5370,38,14,413,3,3,3,333,Champions
+5371,0,6,91,4,2,2,422,Recent Light Buyers
+5376,42,28,1730,3,4,4,344,Champions
+5386,62,18,2302,2,3,4,234,At-Risk Big Spenders
+5389,93,13,347,1,3,2,132,Dormant Low-Value
+5393,64,4,42,2,1,1,211,Dormant Low-Value
+5394,42,6,38,3,2,1,321,Recent Light Buyers
+5396,48,29,1366,3,4,4,344,Champions
+5407,70,23,1085,2,4,4,244,At-Risk Big Spenders
+5423,35,3,16,3,1,1,311,Recent Light Buyers
+5424,30,7,156,3,2,2,322,Recent Light Buyers
+5429,10,9,183,4,2,2,422,Recent Light Buyers
+5430,0,19,684,4,4,3,443,Champions
+5441,97,13,388,1,3,2,132,Dormant Low-Value
+5453,26,23,2352,3,4,4,344,Champions
+5454,80,5,50,1,1,1,111,Dormant Low-Value
+5455,89,7,122,1,2,2,122,Dormant Low-Value
+5462,63,27,1174,2,4,4,244,At-Risk Big Spenders
+5474,79,9,223,1,2,2,122,Dormant Low-Value
+5491,70,12,319,2,2,2,222,Dormant Low-Value
+5493,21,3,23,4,1,1,411,Recent Light Buyers
+5510,2,13,441,4,3,3,433,Champions
+5512,19,16,518,4,3,3,433,Champions
+5513,49,4,40,3,1,1,311,Recent Light Buyers
+5517,51,4,37,2,1,1,211,Dormant Low-Value
+5519,8,19,797,4,4,3,443,Champions
+5524,58,22,1617,2,4,4,244,At-Risk Big Spenders
+5527,25,5,58,3,1,1,311,Recent Light Buyers
+5529,56,15,444,2,3,3,233,At-Risk Big Spenders
+5534,30,8,224,3,2,2,322,Recent Light Buyers
+5536,61,19,1957,2,4,4,244,At-Risk Big Spenders
+5538,78,17,1862,1,3,4,134,At-Risk Big Spenders
+5543,49,20,802,3,4,3,343,Champions
+5544,32,20,1490,3,4,4,344,Champions
+5545,72,13,988,2,3,3,233,At-Risk Big Spenders
+5547,9,19,1919,4,4,4,444,Champions
+5552,50,11,293,2,2,2,222,Dormant Low-Value
+5555,81,0,6,1,1,1,111,Dormant Low-Value
+5558,90,14,1685,1,3,4,134,At-Risk Big Spenders
+5562,92,19,735,1,4,3,143,At-Risk Big Spenders
+5564,26,18,1338,3,3,4,334,Champions
+5577,77,3,23,1,1,1,111,Dormant Low-Value
+5585,1,5,48,4,1,1,411,Recent Light Buyers
+5589,95,21,793,1,4,3,143,At-Risk Big Spenders
+5596,44,20,728,3,4,3,343,Champions
+5602,98,27,1282,1,4,4,144,At-Risk Big Spenders
+5610,58,4,36,2,1,1,211,Dormant Low-Value
+5621,8,12,316,4,2,2,422,Recent Light Buyers
+5623,95,4,51,1,1,1,111,Dormant Low-Value
+5626,13,15,463,4,3,3,433,Champions
+5628,25,23,1665,3,4,4,344,Champions
+5631,92,17,692,1,3,3,133,At-Risk Big Spenders
+5633,47,10,231,3,2,2,322,Recent Light Buyers
+5636,50,7,167,2,2,2,222,Dormant Low-Value
+5642,0,10,222,4,2,2,422,Recent Light Buyers
+5644,96,13,363,1,3,2,132,Dormant Low-Value
+5654,34,5,61,3,1,1,311,Recent Light Buyers
+5667,90,23,1701,1,4,4,144,At-Risk Big Spenders
+5675,98,16,493,1,3,3,133,At-Risk Big Spenders
+5680,66,4,30,2,1,1,211,Dormant Low-Value
+5682,8,26,1099,4,4,4,444,Champions
+5684,25,5,68,3,1,1,311,Recent Light Buyers
+5687,98,26,1633,1,4,4,144,At-Risk Big Spenders
+5692,82,4,32,1,1,1,111,Dormant Low-Value
+5710,31,7,120,3,2,2,322,Recent Light Buyers
+5718,17,22,1415,4,4,4,444,Champions
+5721,60,23,1566,2,4,4,244,At-Risk Big Spenders
+5723,63,7,116,2,2,2,222,Dormant Low-Value
+5726,15,7,60,4,2,1,421,Recent Light Buyers
+5731,64,4,37,2,1,1,211,Dormant Low-Value
+5734,83,6,91,1,2,2,122,Dormant Low-Value
+5735,29,17,2525,3,3,4,334,Champions
+5740,1,5,56,4,1,1,411,Recent Light Buyers
+5748,96,13,475,1,3,3,133,At-Risk Big Spenders
+5751,54,4,38,2,1,1,211,Dormant Low-Value
+5756,64,5,55,2,1,1,211,Dormant Low-Value
+5758,23,27,1189,4,4,4,444,Champions
+5763,63,13,380,2,3,2,232,Dormant Low-Value
+5782,15,20,763,4,4,3,443,Champions
+5788,46,9,209,3,2,2,322,Recent Light Buyers
+5790,62,5,72,2,1,2,212,Dormant Low-Value
+5794,1,15,446,4,3,3,433,Champions
+5796,70,22,1125,2,4,4,244,At-Risk Big Spenders
+5798,87,14,985,1,3,3,133,At-Risk Big Spenders
+5802,40,6,75,3,2,2,322,Recent Light Buyers
+5823,63,5,39,2,1,1,211,Dormant Low-Value
+5824,1,3,8,4,1,1,411,Recent Light Buyers
+5827,53,7,62,2,2,1,221,Dormant Low-Value
+5830,96,21,2114,1,4,4,144,At-Risk Big Spenders
+5831,93,15,1815,1,3,4,134,At-Risk Big Spenders
+5832,32,21,1263,3,4,4,344,Champions
+5835,39,6,65,3,2,1,321,Recent Light Buyers
+5837,67,15,494,2,3,3,233,At-Risk Big Spenders
+5841,61,21,832,2,4,3,243,At-Risk Big Spenders
+5846,68,3,13,2,1,1,211,Dormant Low-Value
+5847,95,20,882,1,4,3,143,At-Risk Big Spenders
+5848,43,18,2009,3,3,4,334,Champions
+5863,95,17,655,1,3,3,133,At-Risk Big Spenders
+5866,39,9,219,3,2,2,322,Recent Light Buyers
+5868,49,4,46,3,1,1,311,Recent Light Buyers
+5871,98,13,467,1,3,3,133,At-Risk Big Spenders
+5872,23,18,639,4,3,3,433,Champions
+5883,78,18,664,1,3,3,133,At-Risk Big Spenders
+5885,94,9,211,1,2,2,122,Dormant Low-Value
+5892,11,10,221,4,2,2,422,Recent Light Buyers
+5896,94,14,397,1,3,3,133,At-Risk Big Spenders
+5899,68,1,49,2,1,1,211,Dormant Low-Value
+5907,24,3,18,4,1,1,411,Recent Light Buyers
+5909,25,15,1171,3,3,4,334,Champions
+5922,48,10,218,3,2,2,322,Recent Light Buyers
+5929,14,5,48,4,1,1,411,Recent Light Buyers
+5935,60,20,764,2,4,3,243,At-Risk Big Spenders
+5939,84,7,122,1,2,2,122,Dormant Low-Value
+5948,96,10,237,1,2,2,122,Dormant Low-Value
+5954,92,9,192,1,2,2,122,Dormant Low-Value
+5955,27,15,1932,3,3,4,334,Champions
+5956,74,11,284,2,2,2,222,Dormant Low-Value
+5959,80,9,199,1,2,2,122,Dormant Low-Value
+5961,29,4,57,3,1,1,311,Recent Light Buyers
+5966,64,10,215,2,2,2,222,Dormant Low-Value
+5967,60,6,70,2,2,2,222,Dormant Low-Value
+5975,82,5,57,1,1,1,111,Dormant Low-Value
+5985,0,7,122,4,2,2,422,Recent Light Buyers
+5987,52,5,43,2,1,1,211,Dormant Low-Value
+5989,51,23,1576,2,4,4,244,At-Risk Big Spenders
+5991,24,10,266,4,2,2,422,Recent Light Buyers
+5995,54,13,384,2,3,2,232,Dormant Low-Value
+6001,62,23,937,2,4,3,243,At-Risk Big Spenders
+6019,9,5,72,4,1,2,412,Recent Light Buyers
+6024,62,18,2302,2,3,4,234,At-Risk Big Spenders
+6036,78,18,1924,1,3,4,134,At-Risk Big Spenders
+6049,85,26,1804,1,4,4,144,At-Risk Big Spenders
+6050,33,22,1513,3,4,4,344,Champions
+6055,94,18,1305,1,3,4,134,At-Risk Big Spenders
+6059,81,18,1314,1,3,4,134,At-Risk Big Spenders
+6071,77,21,1157,1,4,4,144,At-Risk Big Spenders
+6072,16,19,2087,4,4,4,444,Champions
+6086,62,23,1380,2,4,4,244,At-Risk Big Spenders
+6097,64,15,561,2,3,3,233,At-Risk Big Spenders
+6103,40,6,100,3,2,2,322,Recent Light Buyers
+6116,13,5,75,4,1,2,412,Recent Light Buyers
+6119,52,3,17,2,1,1,211,Dormant Low-Value
+6131,87,14,431,1,3,3,133,At-Risk Big Spenders
+6141,46,12,385,3,2,2,322,Recent Light Buyers
+6142,65,13,900,2,3,3,233,At-Risk Big Spenders
+6147,51,3,28,2,1,1,211,Dormant Low-Value
+6168,28,4,53,3,1,1,311,Recent Light Buyers
+6173,46,23,969,3,4,3,343,Champions
+6177,32,8,169,3,2,2,322,Recent Light Buyers
+6181,36,26,939,3,4,3,343,Champions
+6182,26,6,53,3,2,1,321,Recent Light Buyers
+6183,3,7,140,4,2,2,422,Recent Light Buyers
+6184,6,14,1670,4,3,4,434,Champions
+6197,39,6,57,3,2,1,321,Recent Light Buyers
+6200,50,21,901,2,4,3,243,At-Risk Big Spenders
+6201,45,5,49,3,1,1,311,Recent Light Buyers
+6202,78,22,1005,1,4,3,143,At-Risk Big Spenders
+6203,58,25,1734,2,4,4,244,At-Risk Big Spenders
+6205,13,6,80,4,2,2,422,Recent Light Buyers
+6211,47,4,39,3,1,1,311,Recent Light Buyers
+6214,53,5,79,2,1,2,212,Dormant Low-Value
+6215,24,4,31,4,1,1,411,Recent Light Buyers
+6218,74,16,499,2,3,3,233,At-Risk Big Spenders
+6222,28,5,37,3,1,1,311,Recent Light Buyers
+6230,53,9,189,2,2,2,222,Dormant Low-Value
+6233,21,24,971,4,4,3,443,Champions
+6237,92,25,416,1,4,3,143,At-Risk Big Spenders
+6245,71,16,507,2,3,3,233,At-Risk Big Spenders
+6246,40,22,1507,3,4,4,344,Champions
+6248,47,27,2217,3,4,4,344,Champions
+6250,62,21,775,2,4,3,243,At-Risk Big Spenders
+6255,29,12,334,3,2,2,322,Recent Light Buyers
+6257,81,16,507,1,3,3,133,At-Risk Big Spenders
+6260,55,26,1957,2,4,4,244,At-Risk Big Spenders
+6261,81,15,470,1,3,3,133,At-Risk Big Spenders
+6262,93,21,1573,1,4,4,144,At-Risk Big Spenders
+6263,34,6,106,3,2,2,322,Recent Light Buyers
+6271,13,5,63,4,1,1,411,Recent Light Buyers
+6274,81,24,1615,1,4,4,144,At-Risk Big Spenders
+6281,27,14,982,3,3,3,333,Champions
+6283,64,21,908,2,4,3,243,At-Risk Big Spenders
+6287,2,4,36,4,1,1,411,Recent Light Buyers
+6289,85,8,185,1,2,2,122,Dormant Low-Value
+6292,60,17,1822,2,3,4,234,At-Risk Big Spenders
+6295,46,22,981,3,4,3,343,Champions
+6299,28,18,813,3,3,3,333,Champions
+6303,72,22,1497,2,4,4,244,At-Risk Big Spenders
+6310,4,6,78,4,2,2,422,Recent Light Buyers
+6312,29,26,863,3,4,3,343,Champions
+6318,48,29,1366,3,4,4,344,Champions
+6320,42,22,1508,3,4,4,344,Champions
+6327,87,16,1146,1,3,4,134,At-Risk Big Spenders
+6336,55,6,48,2,2,1,221,Dormant Low-Value
+6340,52,4,26,2,1,1,211,Dormant Low-Value
+6343,6,22,1518,4,4,4,444,Champions
+6347,26,4,36,3,1,1,311,Recent Light Buyers
+6349,71,18,1319,2,3,4,234,At-Risk Big Spenders
+6354,51,4,47,2,1,1,211,Dormant Low-Value
+6355,19,6,45,4,2,1,421,Recent Light Buyers
+6357,29,15,491,3,3,3,333,Champions
+6365,5,5,80,4,1,2,412,Recent Light Buyers
+6374,50,11,297,2,2,2,222,Dormant Low-Value
+6376,83,15,545,1,3,3,133,At-Risk Big Spenders
+6379,3,6,121,4,2,2,422,Recent Light Buyers
+6382,97,4,54,1,1,1,111,Dormant Low-Value
+6383,78,6,46,1,2,1,121,Dormant Low-Value
+6384,30,18,1453,3,3,4,334,Champions
+6387,39,6,77,3,2,2,322,Recent Light Buyers
+6398,2,6,50,4,2,1,421,Recent Light Buyers
+6404,10,11,282,4,2,2,422,Recent Light Buyers
+6406,13,20,1427,4,4,4,444,Champions
+6409,18,19,1179,4,4,4,444,Champions
+6417,85,23,1564,1,4,4,144,At-Risk Big Spenders
+6421,32,20,2116,3,4,4,344,Champions
+6422,20,16,1270,4,3,4,434,Champions
+6424,9,4,49,4,1,1,411,Recent Light Buyers
+6428,37,16,1130,3,3,4,334,Champions
+6431,13,5,68,4,1,1,411,Recent Light Buyers
+6437,80,5,76,1,1,2,112,Dormant Low-Value
+6439,37,24,1102,3,4,4,344,Champions
+6445,73,15,858,2,3,3,233,At-Risk Big Spenders
+6457,77,22,902,1,4,3,143,At-Risk Big Spenders
+6460,78,5,57,1,1,1,111,Dormant Low-Value
+6461,74,22,946,2,4,3,243,At-Risk Big Spenders
+6466,22,7,121,4,2,2,422,Recent Light Buyers
+6471,17,6,59,4,2,1,421,Recent Light Buyers
+6488,86,7,99,1,2,2,122,Dormant Low-Value
+6497,32,13,433,3,3,3,333,Champions
+6504,24,6,78,4,2,2,422,Recent Light Buyers
+6507,16,6,56,4,2,1,421,Recent Light Buyers
+6515,92,5,50,1,1,1,111,Dormant Low-Value
+6516,37,3,18,3,1,1,311,Recent Light Buyers
+6518,8,18,606,4,3,3,433,Champions
+6521,18,19,1101,4,4,4,444,Champions
+6528,75,3,10,1,1,1,111,Dormant Low-Value
+6534,94,5,67,1,1,1,111,Dormant Low-Value
+6543,45,13,1612,3,3,4,334,Champions
+6544,63,24,976,2,4,3,243,At-Risk Big Spenders
+6565,91,24,1782,1,4,4,144,At-Risk Big Spenders
+6566,39,19,1319,3,4,4,344,Champions
+6568,97,5,79,1,1,2,112,Dormant Low-Value
+6575,51,17,612,2,3,3,233,At-Risk Big Spenders
+6583,54,20,981,2,4,3,243,At-Risk Big Spenders
+6605,85,19,682,1,4,3,143,At-Risk Big Spenders
+6606,11,17,1161,4,3,4,434,Champions
+6609,64,6,107,2,2,2,222,Dormant Low-Value
+6613,39,20,727,3,4,3,343,Champions
+6616,47,14,461,3,3,3,333,Champions
+6619,91,4,44,1,1,1,111,Dormant Low-Value
+6634,78,5,54,1,1,1,111,Dormant Low-Value
+6637,46,14,1117,3,3,4,334,Champions
+6642,50,7,102,2,2,2,222,Dormant Low-Value
+6646,23,4,22,4,1,1,411,Recent Light Buyers
+6652,28,16,1134,3,3,4,334,Champions
+6653,72,14,418,2,3,3,233,At-Risk Big Spenders
+6658,37,25,1194,3,4,4,344,Champions
+6661,63,27,1174,2,4,4,244,At-Risk Big Spenders
+6663,96,8,157,1,2,2,122,Dormant Low-Value
+6673,51,6,129,2,2,2,222,Dormant Low-Value
+6678,5,7,72,4,2,2,422,Recent Light Buyers
+6679,29,3,16,3,1,1,311,Recent Light Buyers
+6682,41,4,37,3,1,1,311,Recent Light Buyers
+6690,30,7,90,3,2,2,322,Recent Light Buyers
+6694,27,24,1068,3,4,4,344,Champions
+6710,84,6,103,1,2,2,122,Dormant Low-Value
+6715,3,19,685,4,4,3,443,Champions
+6720,11,14,492,4,3,3,433,Champions
+6721,21,14,1213,4,3,4,434,Champions
+6722,98,20,767,1,4,3,143,At-Risk Big Spenders
+6728,38,4,48,3,1,1,311,Recent Light Buyers
+6729,95,20,1538,1,4,4,144,At-Risk Big Spenders
+6730,92,5,54,1,1,1,111,Dormant Low-Value
+6742,82,3,11,1,1,1,111,Dormant Low-Value
+6749,78,14,1722,1,3,4,134,At-Risk Big Spenders
+6768,75,4,36,1,1,1,111,Dormant Low-Value
+6770,5,5,68,4,1,1,411,Recent Light Buyers
+6798,30,14,433,3,3,3,333,Champions
+6810,76,11,1187,1,2,4,124,Dormant Low-Value
+6815,4,21,809,4,4,3,443,Champions
+6818,26,11,369,3,2,2,322,Recent Light Buyers
+6825,86,3,16,1,1,1,111,Dormant Low-Value
+6853,12,20,1438,4,4,4,444,Champions
+6856,75,6,65,1,2,1,121,Dormant Low-Value
+6859,30,7,99,3,2,2,322,Recent Light Buyers
+6862,65,0,8,2,1,1,211,Dormant Low-Value
+6864,34,6,30,3,2,1,321,Recent Light Buyers
+6866,56,4,34,2,1,1,211,Dormant Low-Value
+6870,73,11,283,2,2,2,222,Dormant Low-Value
+6872,43,14,405,3,3,3,333,Champions
+6875,38,15,529,3,3,3,333,Champions
+6878,14,11,324,4,2,2,422,Recent Light Buyers
+6885,36,5,55,3,1,1,311,Recent Light Buyers
+6887,33,17,564,3,3,3,333,Champions
+6892,23,20,732,4,4,3,443,Champions
+6905,55,20,1004,2,4,3,243,At-Risk Big Spenders
+6906,73,17,1024,2,3,3,233,At-Risk Big Spenders
+6912,60,21,772,2,4,3,243,At-Risk Big Spenders
+6918,56,4,34,2,1,1,211,Dormant Low-Value
+6919,39,6,63,3,2,1,321,Recent Light Buyers
+6927,70,11,264,2,2,2,222,Dormant Low-Value
+6931,19,15,1062,4,3,4,434,Champions
+6932,77,22,2119,1,4,4,144,At-Risk Big Spenders
+6935,44,24,978,3,4,3,343,Champions
+6940,86,8,223,1,2,2,122,Dormant Low-Value
+6941,92,5,95,1,1,2,112,Dormant Low-Value
+6945,72,31,1375,2,4,4,244,At-Risk Big Spenders
+6950,25,5,54,3,1,1,311,Recent Light Buyers
+6958,42,4,26,3,1,1,311,Recent Light Buyers
+6961,26,3,11,3,1,1,311,Recent Light Buyers
+6963,85,17,1157,1,3,4,134,At-Risk Big Spenders
+6969,75,10,233,1,2,2,122,Dormant Low-Value
+6974,89,21,1497,1,4,4,144,At-Risk Big Spenders
+6977,87,28,1921,1,4,4,144,At-Risk Big Spenders
+6982,14,23,1581,4,4,4,444,Champions
+6983,24,5,45,4,1,1,411,Recent Light Buyers
+6988,93,20,1443,1,4,4,144,At-Risk Big Spenders
+6991,88,18,637,1,3,3,133,At-Risk Big Spenders
+6999,80,22,834,1,4,3,143,At-Risk Big Spenders
+7000,18,22,817,4,4,3,443,Champions
+7002,13,13,398,4,3,3,433,Champions
+7004,82,6,84,1,2,2,122,Dormant Low-Value
+7005,71,20,813,2,4,3,243,At-Risk Big Spenders
+7007,47,6,63,3,2,1,321,Recent Light Buyers
+7010,41,19,1363,3,4,4,344,Champions
+7011,47,7,93,3,2,2,322,Recent Light Buyers
+7019,49,9,211,3,2,2,322,Recent Light Buyers
+7022,2,20,1410,4,4,4,444,Champions
+7023,87,11,263,1,2,2,122,Dormant Low-Value
+7030,1,32,1485,4,4,4,444,Champions
+7034,34,5,55,3,1,1,311,Recent Light Buyers
+7037,50,14,401,2,3,3,233,At-Risk Big Spenders
+7042,14,5,66,4,1,1,411,Recent Light Buyers
+7053,75,21,1453,1,4,4,144,At-Risk Big Spenders
+7055,57,24,1021,2,4,3,243,At-Risk Big Spenders
+7059,47,18,1495,3,3,4,334,Champions
+7072,69,17,1335,2,3,4,234,At-Risk Big Spenders
+7079,38,27,1245,3,4,4,344,Champions
+7093,74,3,22,2,1,1,211,Dormant Low-Value
+7094,87,23,1064,1,4,4,144,At-Risk Big Spenders
+7101,24,25,1198,4,4,4,444,Champions
+7106,73,18,1242,2,3,4,234,At-Risk Big Spenders
+7108,54,12,353,2,2,2,222,Dormant Low-Value
+7118,61,20,1528,2,4,4,244,At-Risk Big Spenders
+7119,45,11,825,3,2,3,323,Recent Light Buyers
+7124,72,7,94,2,2,2,222,Dormant Low-Value
+7128,91,3,15,1,1,1,111,Dormant Low-Value
+7129,72,23,929,2,4,3,243,At-Risk Big Spenders
+7141,15,8,213,4,2,2,422,Recent Light Buyers
+7143,14,21,820,4,4,3,443,Champions
+7152,64,4,37,2,1,1,211,Dormant Low-Value
+7165,59,20,823,2,4,3,243,At-Risk Big Spenders
+7181,97,5,52,1,1,1,111,Dormant Low-Value
+7186,43,4,35,3,1,1,311,Recent Light Buyers
+7187,52,18,721,2,3,3,233,At-Risk Big Spenders
+7192,58,16,545,2,3,3,233,At-Risk Big Spenders
+7196,20,3,13,4,1,1,411,Recent Light Buyers
+7212,99,5,65,1,1,1,111,Dormant Low-Value
+7214,49,17,1283,3,3,4,334,Champions
+7215,69,27,1135,2,4,4,244,At-Risk Big Spenders
+7224,24,4,31,4,1,1,411,Recent Light Buyers
+7230,98,16,493,1,3,3,133,At-Risk Big Spenders
+7232,99,5,67,1,1,1,111,Dormant Low-Value
+7233,4,14,1782,4,3,4,434,Champions
+7235,37,6,38,3,2,1,321,Recent Light Buyers
+7244,96,7,124,1,2,2,122,Dormant Low-Value
+7247,72,17,606,2,3,3,233,At-Risk Big Spenders
+7250,48,18,612,3,3,3,333,Champions
+7254,74,7,137,2,2,2,222,Dormant Low-Value
+7261,8,12,318,4,2,2,422,Recent Light Buyers
+7264,2,3,17,4,1,1,411,Recent Light Buyers
+7270,91,18,1241,1,3,4,134,At-Risk Big Spenders
+7274,87,21,2153,1,4,4,144,At-Risk Big Spenders
+7275,34,7,131,3,2,2,322,Recent Light Buyers
+7279,3,14,1044,4,3,3,433,Champions
+7281,80,8,186,1,2,2,122,Dormant Low-Value
+7284,8,3,20,4,1,1,411,Recent Light Buyers
+7286,92,4,55,1,1,1,111,Dormant Low-Value
+7290,68,20,968,2,4,3,243,At-Risk Big Spenders
+7297,54,7,57,2,2,1,221,Dormant Low-Value
+7300,50,16,535,2,3,3,233,At-Risk Big Spenders
+7301,76,6,79,1,2,2,122,Dormant Low-Value
+7313,63,22,1565,2,4,4,244,At-Risk Big Spenders
+7321,85,13,1033,1,3,3,133,At-Risk Big Spenders
+7325,86,4,40,1,1,1,111,Dormant Low-Value
+7326,83,5,63,1,1,1,111,Dormant Low-Value
+7327,71,6,47,2,2,1,221,Dormant Low-Value
+7342,6,24,1072,4,4,4,444,Champions
+7348,0,16,1192,4,3,4,434,Champions
+7349,7,7,103,4,2,2,422,Recent Light Buyers
+7352,28,13,405,3,3,3,333,Champions
+7366,12,20,1438,4,4,4,444,Champions
+7369,56,5,62,2,1,1,211,Dormant Low-Value
+7373,8,11,302,4,2,2,422,Recent Light Buyers
+7375,84,14,576,1,3,3,133,At-Risk Big Spenders
+7378,34,17,573,3,3,3,333,Champions
+7381,10,21,1442,4,4,4,444,Champions
+7384,18,15,485,4,3,3,433,Champions
+7386,83,4,43,1,1,1,111,Dormant Low-Value
+7393,15,6,92,4,2,2,422,Recent Light Buyers
+7396,92,25,1597,1,4,4,144,At-Risk Big Spenders
+7397,45,18,688,3,3,3,333,Champions
+7408,8,10,233,4,2,2,422,Recent Light Buyers
+7409,66,11,267,2,2,2,222,Dormant Low-Value
+7411,31,4,17,3,1,1,311,Recent Light Buyers
+7414,18,8,186,4,2,2,422,Recent Light Buyers
+7419,90,5,35,1,1,1,111,Dormant Low-Value
+7422,90,13,369,1,3,2,132,Dormant Low-Value
+7426,76,9,198,1,2,2,122,Dormant Low-Value
+7428,47,18,1367,3,3,4,334,Champions
+7431,40,16,1820,3,3,4,334,Champions
+7433,87,8,165,1,2,2,122,Dormant Low-Value
+7437,31,5,29,3,1,1,311,Recent Light Buyers
+7441,80,24,1615,1,4,4,144,At-Risk Big Spenders
+7444,20,4,30,4,1,1,411,Recent Light Buyers
+7446,16,20,716,4,4,3,443,Champions
+7451,23,19,2008,4,4,4,444,Champions
+7453,46,15,488,3,3,3,333,Champions
+7458,26,6,97,3,2,2,322,Recent Light Buyers
+7462,67,16,570,2,3,3,233,At-Risk Big Spenders
+7476,93,19,1269,1,4,4,144,At-Risk Big Spenders
+7485,48,7,138,3,2,2,322,Recent Light Buyers
+7488,30,21,825,3,4,3,343,Champions
+7494,11,11,269,4,2,2,422,Recent Light Buyers
+7495,72,8,156,2,2,2,222,Dormant Low-Value
+7500,33,17,564,3,3,3,333,Champions
+7503,40,22,2209,3,4,4,344,Champions
+7505,24,4,46,4,1,1,411,Recent Light Buyers
+7514,74,8,177,2,2,2,222,Dormant Low-Value
+7516,30,5,45,3,1,1,311,Recent Light Buyers
+7521,57,19,1574,2,4,4,244,At-Risk Big Spenders
+7527,97,6,76,1,2,2,122,Dormant Low-Value
+7530,48,7,138,3,2,2,322,Recent Light Buyers
+7532,26,7,132,3,2,2,322,Recent Light Buyers
+7533,15,9,187,4,2,2,422,Recent Light Buyers
+7540,52,11,270,2,2,2,222,Dormant Low-Value
+7573,12,5,86,4,1,2,412,Recent Light Buyers
+7574,80,5,41,1,1,1,111,Dormant Low-Value
+7592,86,9,209,1,2,2,122,Dormant Low-Value
+7600,13,4,29,4,1,1,411,Recent Light Buyers
+7610,32,14,460,3,3,3,333,Champions
+7613,97,12,326,1,2,2,122,Dormant Low-Value
+7617,83,8,163,1,2,2,122,Dormant Low-Value
+7620,71,6,106,2,2,2,222,Dormant Low-Value
+7627,25,21,2086,3,4,4,344,Champions
+7628,10,6,76,4,2,2,422,Recent Light Buyers
+7629,46,5,31,3,1,1,311,Recent Light Buyers
+7631,34,22,989,3,4,3,343,Champions
+7646,70,20,805,2,4,3,243,At-Risk Big Spenders
+7660,37,4,49,3,1,1,311,Recent Light Buyers
+7679,48,5,28,3,1,1,311,Recent Light Buyers
+7683,80,20,787,1,4,3,143,At-Risk Big Spenders
+7685,4,6,78,4,2,2,422,Recent Light Buyers
+7698,81,9,191,1,2,2,122,Dormant Low-Value
+7699,30,10,258,3,2,2,322,Recent Light Buyers
+7706,88,24,1048,1,4,4,144,At-Risk Big Spenders
+7712,68,18,634,2,3,3,233,At-Risk Big Spenders
+7718,36,9,711,3,2,3,323,Recent Light Buyers
+7723,56,20,1440,2,4,4,244,At-Risk Big Spenders
+7725,33,15,641,3,3,3,333,Champions
+7732,81,19,745,1,4,3,143,At-Risk Big Spenders
+7734,58,21,1216,2,4,4,244,At-Risk Big Spenders
+7736,36,5,61,3,1,1,311,Recent Light Buyers
+7755,91,14,411,1,3,3,133,At-Risk Big Spenders
+7761,71,7,109,2,2,2,222,Dormant Low-Value
+7786,22,8,160,4,2,2,422,Recent Light Buyers
+7787,83,20,819,1,4,3,143,At-Risk Big Spenders
+7788,53,3,10,2,1,1,211,Dormant Low-Value
+7789,96,25,1672,1,4,4,144,At-Risk Big Spenders
+7791,89,4,25,1,1,1,111,Dormant Low-Value
+7793,12,21,800,4,4,3,443,Champions
+7798,28,13,429,3,3,3,333,Champions
+7801,87,18,728,1,3,3,133,At-Risk Big Spenders
+7807,26,11,369,3,2,2,322,Recent Light Buyers
+7822,56,18,662,2,3,3,233,At-Risk Big Spenders
+7828,29,11,818,3,2,3,323,Recent Light Buyers
+7832,30,22,1526,3,4,4,344,Champions
+7842,54,6,74,2,2,2,222,Dormant Low-Value
+7848,17,11,368,4,2,2,422,Recent Light Buyers
+7849,12,24,1052,4,4,4,444,Champions
+7851,60,21,926,2,4,3,243,At-Risk Big Spenders
+7861,23,17,1175,4,3,4,434,Champions
+7872,7,22,557,4,4,3,443,Champions
+7873,30,12,300,3,2,2,322,Recent Light Buyers
+7875,46,25,1677,3,4,4,344,Champions
+7881,21,23,1033,4,4,3,443,Champions
+7892,89,6,75,1,2,2,122,Dormant Low-Value
+7899,70,15,1680,2,3,4,234,At-Risk Big Spenders
+7901,39,3,22,3,1,1,311,Recent Light Buyers
+7912,69,6,103,2,2,2,222,Dormant Low-Value
+7919,2,22,2092,4,4,4,444,Champions
+7922,29,23,966,3,4,3,343,Champions
+7930,74,10,268,2,2,2,222,Dormant Low-Value
+7937,86,6,58,1,2,1,121,Dormant Low-Value
+7938,92,15,449,1,3,3,133,At-Risk Big Spenders
+7943,40,5,35,3,1,1,311,Recent Light Buyers
+7947,99,4,37,1,1,1,111,Dormant Low-Value
+7959,19,10,1370,4,2,4,424,Recent Light Buyers
+7960,89,25,1382,1,4,4,144,At-Risk Big Spenders
+7962,1,11,1901,4,2,4,424,Recent Light Buyers
+7966,48,27,1191,3,4,4,344,Champions
+7972,79,16,1151,1,3,4,134,At-Risk Big Spenders
+7987,96,15,460,1,3,3,133,At-Risk Big Spenders
+7990,2,3,17,4,1,1,411,Recent Light Buyers
+7998,77,6,112,1,2,2,122,Dormant Low-Value
+7999,17,16,1743,4,3,4,434,Champions
+8008,54,6,119,2,2,2,222,Dormant Low-Value
+8015,88,19,1313,1,4,4,144,At-Risk Big Spenders
+8017,83,5,55,1,1,1,111,Dormant Low-Value
+8026,10,14,463,4,3,3,433,Champions
+8029,27,14,1621,3,3,4,334,Champions
+8036,10,7,63,4,2,1,421,Recent Light Buyers
+8041,35,15,1092,3,3,4,334,Champions
+8070,98,11,264,1,2,2,122,Dormant Low-Value
+8079,86,6,55,1,2,1,121,Dormant Low-Value
+8080,50,3,22,2,1,1,211,Dormant Low-Value
+8082,75,4,34,1,1,1,111,Dormant Low-Value
+8086,34,5,55,3,1,1,311,Recent Light Buyers
+8091,50,16,1106,2,3,4,234,At-Risk Big Spenders
+8093,72,13,914,2,3,3,233,At-Risk Big Spenders
+8104,32,11,278,3,2,2,322,Recent Light Buyers
+8132,88,19,661,1,4,3,143,At-Risk Big Spenders
+8135,41,4,52,3,1,1,311,Recent Light Buyers
+8140,51,7,95,2,2,2,222,Dormant Low-Value
+8143,49,11,265,3,2,2,322,Recent Light Buyers
+8146,84,4,54,1,1,1,111,Dormant Low-Value
+8147,40,5,48,3,1,1,311,Recent Light Buyers
+8148,88,20,859,1,4,3,143,At-Risk Big Spenders
+8151,6,8,263,4,2,2,422,Recent Light Buyers
+8159,10,8,182,4,2,2,422,Recent Light Buyers
+8162,88,4,26,1,1,1,111,Dormant Low-Value
+8164,13,18,1908,4,3,4,434,Champions
+8175,71,7,137,2,2,2,222,Dormant Low-Value
+8180,53,12,310,2,2,2,222,Dormant Low-Value
+8181,42,8,177,3,2,2,322,Recent Light Buyers
+8182,91,7,121,1,2,2,122,Dormant Low-Value
+8204,93,17,1319,1,3,4,134,At-Risk Big Spenders
+8207,18,4,40,4,1,1,411,Recent Light Buyers
+8210,64,13,405,2,3,3,233,At-Risk Big Spenders
+8212,89,8,174,1,2,2,122,Dormant Low-Value
+8213,71,7,96,2,2,2,222,Dormant Low-Value
+8216,7,11,325,4,2,2,422,Recent Light Buyers
+8230,28,5,71,3,1,2,312,Recent Light Buyers
+8233,9,17,556,4,3,3,433,Champions
+8234,13,3,18,4,1,1,411,Recent Light Buyers
+8235,8,21,843,4,4,3,443,Champions
+8254,48,3,23,3,1,1,311,Recent Light Buyers
+8268,23,14,404,4,3,3,433,Champions
+8275,6,3,20,4,1,1,411,Recent Light Buyers
+8278,3,15,1711,4,3,4,434,Champions
+8286,55,7,122,2,2,2,222,Dormant Low-Value
+8299,46,5,71,3,1,2,312,Recent Light Buyers
+8310,96,21,1459,1,4,4,144,At-Risk Big Spenders
+8312,80,5,43,1,1,1,111,Dormant Low-Value
+8314,30,18,1772,3,3,4,334,Champions
+8315,65,3,23,2,1,1,211,Dormant Low-Value
+8318,7,19,1738,4,4,4,444,Champions
+8334,34,7,131,3,2,2,322,Recent Light Buyers
+8341,22,4,34,4,1,1,411,Recent Light Buyers
+8346,26,10,296,3,2,2,322,Recent Light Buyers
+8360,76,9,198,1,2,2,122,Dormant Low-Value
+8362,9,19,1919,4,4,4,444,Champions
+8369,21,3,28,4,1,1,411,Recent Light Buyers
+8370,50,16,1159,2,3,4,234,At-Risk Big Spenders
+8372,81,3,30,1,1,1,111,Dormant Low-Value
+8373,94,4,29,1,1,1,111,Dormant Low-Value
+8375,63,16,518,2,3,3,233,At-Risk Big Spenders
+8387,68,10,235,2,2,2,222,Dormant Low-Value
+8395,48,21,1511,3,4,4,344,Champions
+8397,82,4,34,1,1,1,111,Dormant Low-Value
+8402,40,20,794,3,4,3,343,Champions
+8405,83,11,305,1,2,2,122,Dormant Low-Value
+8414,76,6,86,1,2,2,122,Dormant Low-Value
+8416,19,5,44,4,1,1,411,Recent Light Buyers
+8418,60,5,61,2,1,1,211,Dormant Low-Value
+8420,27,6,64,3,2,1,321,Recent Light Buyers
+8427,78,22,1540,1,4,4,144,At-Risk Big Spenders
+8430,4,3,22,4,1,1,411,Recent Light Buyers
+8432,0,19,684,4,4,3,443,Champions
+8439,97,13,902,1,3,3,133,At-Risk Big Spenders
+8442,63,4,30,2,1,1,211,Dormant Low-Value
+8443,16,6,86,4,2,2,422,Recent Light Buyers
+8461,3,3,16,4,1,1,411,Recent Light Buyers
+8462,52,4,80,2,1,2,212,Dormant Low-Value
+8475,98,22,1608,1,4,4,144,At-Risk Big Spenders
+8477,61,4,28,2,1,1,211,Dormant Low-Value
+8486,27,13,367,3,3,2,332,Recent Light Buyers
+8492,25,22,1493,3,4,4,344,Champions
+8504,70,18,1366,2,3,4,234,At-Risk Big Spenders
+8514,59,4,20,2,1,1,211,Dormant Low-Value
+8523,39,7,60,3,2,1,321,Recent Light Buyers
+8524,15,6,101,4,2,2,422,Recent Light Buyers
+8527,37,14,395,3,3,2,332,Recent Light Buyers
+8534,51,24,992,2,4,3,243,At-Risk Big Spenders
+8537,60,20,1429,2,4,4,244,At-Risk Big Spenders
+8541,98,6,41,1,2,1,121,Dormant Low-Value
+8545,6,16,1789,4,3,4,434,Champions
+8553,65,4,42,2,1,1,211,Dormant Low-Value
+8557,57,5,46,2,1,1,211,Dormant Low-Value
+8560,94,17,680,1,3,3,133,At-Risk Big Spenders
+8562,72,10,236,2,2,2,222,Dormant Low-Value
+8566,10,3,9,4,1,1,411,Recent Light Buyers
+8581,4,20,751,4,4,3,443,Champions
+8584,54,16,1165,2,3,4,234,At-Risk Big Spenders
+8588,92,11,289,1,2,2,122,Dormant Low-Value
+8594,25,7,135,3,2,2,322,Recent Light Buyers
+8595,99,5,67,1,1,1,111,Dormant Low-Value
+8601,3,19,1395,4,4,4,444,Champions
+8602,97,24,1049,1,4,4,144,At-Risk Big Spenders
+8605,36,5,68,3,1,1,311,Recent Light Buyers
+8614,29,16,507,3,3,3,333,Champions
+8619,4,3,22,4,1,1,411,Recent Light Buyers
+8624,61,17,928,2,3,3,233,At-Risk Big Spenders
+8625,70,6,45,2,2,1,221,Dormant Low-Value
+8629,71,4,41,2,1,1,211,Dormant Low-Value
+8643,21,21,1662,4,4,4,444,Champions
+8650,31,4,42,3,1,1,311,Recent Light Buyers
+8652,20,11,317,4,2,2,422,Recent Light Buyers
+8659,50,25,1038,2,4,3,243,At-Risk Big Spenders
+8663,85,3,15,1,1,1,111,Dormant Low-Value
+8685,56,14,436,2,3,3,233,At-Risk Big Spenders
+8686,65,5,75,2,1,2,212,Dormant Low-Value
+8687,54,13,486,2,3,3,233,At-Risk Big Spenders
+8690,73,22,1385,2,4,4,244,At-Risk Big Spenders
+8692,50,10,240,2,2,2,222,Dormant Low-Value
+8700,86,6,66,1,2,1,121,Dormant Low-Value
+8702,10,4,22,4,1,1,411,Recent Light Buyers
+8707,12,15,1401,4,3,4,434,Champions
+8717,56,27,1835,2,4,4,244,At-Risk Big Spenders
+8720,53,1,1679,2,1,4,214,Dormant Low-Value
+8722,38,24,1853,3,4,4,344,Champions
+8724,57,5,46,2,1,1,211,Dormant Low-Value
+8726,57,8,174,2,2,2,222,Dormant Low-Value
+8727,63,26,1150,2,4,4,244,At-Risk Big Spenders
+8732,81,21,1461,1,4,4,144,At-Risk Big Spenders
+8737,22,5,43,4,1,1,411,Recent Light Buyers
+8746,28,17,1188,3,3,4,334,Champions
+8749,68,4,61,2,1,1,211,Dormant Low-Value
+8754,25,3,20,3,1,1,311,Recent Light Buyers
+8755,4,17,1196,4,3,4,434,Champions
+8773,22,12,322,4,2,2,422,Recent Light Buyers
+8775,74,7,137,2,2,2,222,Dormant Low-Value
+8779,13,8,172,4,2,2,422,Recent Light Buyers
+8780,71,16,507,2,3,3,233,At-Risk Big Spenders
+8783,40,15,454,3,3,3,333,Champions
+8786,52,14,450,2,3,3,233,At-Risk Big Spenders
+8789,77,11,274,1,2,2,122,Dormant Low-Value
+8799,6,8,153,4,2,2,422,Recent Light Buyers
+8800,53,22,902,2,4,3,243,At-Risk Big Spenders
+8805,1,13,371,4,3,2,432,Recent Light Buyers
+8812,45,5,48,3,1,1,311,Recent Light Buyers
+8825,46,16,564,3,3,3,333,Champions
+8832,24,7,123,4,2,2,422,Recent Light Buyers
+8842,33,5,44,3,1,1,311,Recent Light Buyers
+8852,80,23,1080,1,4,4,144,At-Risk Big Spenders
+8858,69,17,542,2,3,3,233,At-Risk Big Spenders
+8867,90,19,2126,1,4,4,144,At-Risk Big Spenders
+8870,68,12,497,2,2,3,223,Dormant Low-Value
+8876,49,8,152,3,2,2,322,Recent Light Buyers
+8890,1,11,272,4,2,2,422,Recent Light Buyers
+8895,68,20,968,2,4,3,243,At-Risk Big Spenders
+8897,9,17,654,4,3,3,433,Champions
+8908,35,19,1097,3,4,4,344,Champions
+8910,7,11,252,4,2,2,422,Recent Light Buyers
+8911,11,18,702,4,3,3,433,Champions
+8916,78,3,16,1,1,1,111,Dormant Low-Value
+8920,4,25,1128,4,4,4,444,Champions
+8923,12,20,1587,4,4,4,444,Champions
+8925,38,23,1012,3,4,3,343,Champions
+8931,82,25,1761,1,4,4,144,At-Risk Big Spenders
+8932,57,21,1531,2,4,4,244,At-Risk Big Spenders
+8933,16,6,66,4,2,1,421,Recent Light Buyers
+8939,49,19,730,3,4,3,343,Champions
+8945,46,9,203,3,2,2,322,Recent Light Buyers
+8952,96,21,859,1,4,3,143,At-Risk Big Spenders
+8953,94,4,35,1,1,1,111,Dormant Low-Value
+8955,54,4,49,2,1,1,211,Dormant Low-Value
+8957,51,14,1120,2,3,4,234,At-Risk Big Spenders
+8962,18,5,37,4,1,1,411,Recent Light Buyers
+8969,59,21,1141,2,4,4,244,At-Risk Big Spenders
+8970,93,15,530,1,3,3,133,At-Risk Big Spenders
+8975,47,6,69,3,2,2,322,Recent Light Buyers
+8977,51,3,24,2,1,1,211,Dormant Low-Value
+8985,54,27,1211,2,4,4,244,At-Risk Big Spenders
+8996,4,17,603,4,3,3,433,Champions
+9010,80,22,2346,1,4,4,144,At-Risk Big Spenders
+9014,65,6,61,2,2,1,221,Dormant Low-Value
+9029,73,22,1536,2,4,4,244,At-Risk Big Spenders
+9058,65,21,1867,2,4,4,244,At-Risk Big Spenders
+9064,10,19,1555,4,4,4,444,Champions
+9076,44,9,185,3,2,2,322,Recent Light Buyers
+9080,2,6,73,4,2,2,422,Recent Light Buyers
+9081,58,4,25,2,1,1,211,Dormant Low-Value
+9094,39,14,587,3,3,3,333,Champions
+9097,34,12,343,3,2,2,322,Recent Light Buyers
+9119,27,13,392,3,3,2,332,Recent Light Buyers
+9120,80,15,1065,1,3,4,134,At-Risk Big Spenders
+9121,40,14,1690,3,3,4,334,Champions
+9135,92,4,64,1,1,1,111,Dormant Low-Value
+9140,89,6,91,1,2,2,122,Dormant Low-Value
+9145,43,20,1478,3,4,4,344,Champions
+9150,21,5,62,4,1,1,411,Recent Light Buyers
+9153,81,25,1048,1,4,4,144,At-Risk Big Spenders
+9166,57,20,882,2,4,3,243,At-Risk Big Spenders
+9167,72,23,976,2,4,3,243,At-Risk Big Spenders
+9185,38,15,1029,3,3,3,333,Champions
+9197,92,5,47,1,1,1,111,Dormant Low-Value
+9204,33,13,1029,3,3,3,333,Champions
+9206,36,24,1121,3,4,4,344,Champions
+9209,85,23,1564,1,4,4,144,At-Risk Big Spenders
+9212,17,22,1678,4,4,4,444,Champions
+9213,13,3,15,4,1,1,411,Recent Light Buyers
+9214,48,12,358,3,2,2,322,Recent Light Buyers
+9215,19,16,551,4,3,3,433,Champions
+9216,34,5,44,3,1,1,311,Recent Light Buyers
+9220,58,19,1968,2,4,4,244,At-Risk Big Spenders
+9224,81,23,1139,1,4,4,144,At-Risk Big Spenders
+9235,45,3,18,3,1,1,311,Recent Light Buyers
+9239,94,7,126,1,2,2,122,Dormant Low-Value
+9240,73,16,526,2,3,3,233,At-Risk Big Spenders
+9242,19,18,1722,4,3,4,434,Champions
+9246,73,13,415,2,3,3,233,At-Risk Big Spenders
+9256,5,23,1001,4,4,3,443,Champions
+9260,20,25,1706,4,4,4,444,Champions
+9262,11,4,52,4,1,1,411,Recent Light Buyers
+9264,1,21,1638,4,4,4,444,Champions
+9265,74,19,1390,2,4,4,244,At-Risk Big Spenders
+9274,44,22,1213,3,4,4,344,Champions
+9283,49,3,18,3,1,1,311,Recent Light Buyers
+9284,21,22,907,4,4,3,443,Champions
+9286,93,18,747,1,3,3,133,At-Risk Big Spenders
+9289,16,5,63,4,1,1,411,Recent Light Buyers
+9291,25,3,15,3,1,1,311,Recent Light Buyers
+9292,74,22,1382,2,4,4,244,At-Risk Big Spenders
+9298,89,17,1798,1,3,4,134,At-Risk Big Spenders
+9303,12,1,32,4,1,1,411,Recent Light Buyers
+9305,65,26,1315,2,4,4,244,At-Risk Big Spenders
+9308,51,13,976,2,3,3,233,At-Risk Big Spenders
+9316,29,4,29,3,1,1,311,Recent Light Buyers
+9323,5,22,874,4,4,3,443,Champions
+9336,38,18,636,3,3,3,333,Champions
+9347,49,4,46,3,1,1,311,Recent Light Buyers
+9349,84,22,1131,1,4,4,144,At-Risk Big Spenders
+9353,61,14,995,2,3,3,233,At-Risk Big Spenders
+9360,41,11,316,3,2,2,322,Recent Light Buyers
+9362,14,17,568,4,3,3,433,Champions
+9365,57,19,1277,2,4,4,244,At-Risk Big Spenders
+9369,19,31,1274,4,4,4,444,Champions
+9370,68,15,1120,2,3,4,234,At-Risk Big Spenders
+9381,57,16,606,2,3,3,233,At-Risk Big Spenders
+9384,57,16,606,2,3,3,233,At-Risk Big Spenders
+9386,88,12,320,1,2,2,122,Dormant Low-Value
+9392,17,3,17,4,1,1,411,Recent Light Buyers
+9396,31,3,25,3,1,1,311,Recent Light Buyers
+9400,73,18,1383,2,3,4,234,At-Risk Big Spenders
+9405,40,8,172,3,2,2,322,Recent Light Buyers
+9422,26,7,131,3,2,2,322,Recent Light Buyers
+9423,49,6,46,3,2,1,321,Recent Light Buyers
+9426,77,11,900,1,2,3,123,Dormant Low-Value
+9449,32,18,605,3,3,3,333,Champions
+9451,92,23,1658,1,4,4,144,At-Risk Big Spenders
+9460,74,7,162,2,2,2,222,Dormant Low-Value
+9463,16,21,1443,4,4,4,444,Champions
+9467,51,4,20,2,1,1,211,Dormant Low-Value
+9477,0,17,544,4,3,3,433,Champions
+9478,30,13,401,3,3,3,333,Champions
+9481,80,7,68,1,2,1,121,Dormant Low-Value
+9483,24,18,637,4,3,3,433,Champions
+9485,23,9,199,4,2,2,422,Recent Light Buyers
+9491,68,7,66,2,2,1,221,Dormant Low-Value
+9493,15,17,1808,4,3,4,434,Champions
+9495,29,16,1149,3,3,4,334,Champions
+9499,97,14,1616,1,3,4,134,At-Risk Big Spenders
+9500,66,19,758,2,4,3,243,At-Risk Big Spenders
+9503,65,11,313,2,2,2,222,Dormant Low-Value
+9504,4,24,1008,4,4,3,443,Champions
+9507,18,14,434,4,3,3,433,Champions
+9516,90,26,1229,1,4,4,144,At-Risk Big Spenders
+9523,95,3,15,1,1,1,111,Dormant Low-Value
+9529,8,21,1627,4,4,4,444,Champions
+9530,16,3,17,4,1,1,411,Recent Light Buyers
+9543,74,3,22,2,1,1,211,Dormant Low-Value
+9553,94,3,15,1,1,1,111,Dormant Low-Value
+9559,79,25,1034,1,4,3,143,At-Risk Big Spenders
+9560,18,21,1674,4,4,4,444,Champions
+9576,60,8,159,2,2,2,222,Dormant Low-Value
+9579,61,6,106,2,2,2,222,Dormant Low-Value
+9589,54,17,1234,2,3,4,234,At-Risk Big Spenders
+9592,51,5,33,2,1,1,211,Dormant Low-Value
+9595,1,13,1574,4,3,4,434,Champions
+9596,19,19,664,4,4,3,443,Champions
+9597,10,18,725,4,3,3,433,Champions
+9606,64,12,1536,2,2,4,224,Dormant Low-Value
+9612,3,4,43,4,1,1,411,Recent Light Buyers
+9617,37,4,19,3,1,1,311,Recent Light Buyers
+9624,46,13,963,3,3,3,333,Champions
+9635,13,7,129,4,2,2,422,Recent Light Buyers
+9645,98,23,1338,1,4,4,144,At-Risk Big Spenders
+9648,20,10,253,4,2,2,422,Recent Light Buyers
+9653,16,5,68,4,1,1,411,Recent Light Buyers
+9665,48,12,361,3,2,2,322,Recent Light Buyers
+9668,14,6,77,4,2,2,422,Recent Light Buyers
+9671,47,6,69,3,2,2,322,Recent Light Buyers
+9672,82,5,65,1,1,1,111,Dormant Low-Value
+9687,1,15,726,4,3,3,433,Champions
+9697,86,17,542,1,3,3,133,At-Risk Big Spenders
+9699,12,20,733,4,4,3,443,Champions
+9701,13,9,312,4,2,2,422,Recent Light Buyers
+9703,70,7,184,2,2,2,222,Dormant Low-Value
+9706,98,6,94,1,2,2,122,Dormant Low-Value
+9707,65,17,1182,2,3,4,234,At-Risk Big Spenders
+9710,80,21,792,1,4,3,143,At-Risk Big Spenders
+9723,8,24,1016,4,4,3,443,Champions
+9725,16,3,12,4,1,1,411,Recent Light Buyers
+9727,13,6,81,4,2,2,422,Recent Light Buyers
+9729,48,17,615,3,3,3,333,Champions
+9733,52,4,80,2,1,2,212,Dormant Low-Value
+9736,51,6,96,2,2,2,222,Dormant Low-Value
+9738,43,6,100,3,2,2,322,Recent Light Buyers
+9739,55,6,114,2,2,2,222,Dormant Low-Value
+9743,85,27,1910,1,4,4,144,At-Risk Big Spenders
+9750,41,18,1307,3,3,4,334,Champions
+9757,98,23,1631,1,4,4,144,At-Risk Big Spenders
+9760,24,25,1198,4,4,4,444,Champions
+9771,97,11,269,1,2,2,122,Dormant Low-Value
+9780,12,24,795,4,4,3,443,Champions
+9790,12,18,1334,4,3,4,434,Champions
+9797,38,14,443,3,3,3,333,Champions
+9799,57,16,1173,2,3,4,234,At-Risk Big Spenders
+9805,65,18,660,2,3,3,233,At-Risk Big Spenders
+9817,71,25,1049,2,4,4,244,At-Risk Big Spenders
+9826,96,21,2114,1,4,4,144,At-Risk Big Spenders
+9829,42,6,78,3,2,2,322,Recent Light Buyers
+9847,39,14,587,3,3,3,333,Champions
+9850,32,3,19,3,1,1,311,Recent Light Buyers
+9855,25,25,1020,3,4,3,343,Champions
+9860,11,9,215,4,2,2,422,Recent Light Buyers
+9862,37,5,33,3,1,1,311,Recent Light Buyers
+9888,3,15,1091,4,3,4,434,Champions
+9904,50,23,1043,2,4,3,243,At-Risk Big Spenders
+9905,69,9,255,2,2,2,222,Dormant Low-Value
+9907,80,24,1013,1,4,3,143,At-Risk Big Spenders
+9909,24,7,122,4,2,2,422,Recent Light Buyers
+9916,92,5,54,1,1,1,111,Dormant Low-Value
+9923,6,6,92,4,2,2,422,Recent Light Buyers
+9925,97,9,216,1,2,2,122,Dormant Low-Value
+9930,8,27,1167,4,4,4,444,Champions
+9931,29,0,9,3,1,1,311,Recent Light Buyers
+9937,75,16,576,1,3,3,133,At-Risk Big Spenders
+9938,82,16,1600,1,3,4,134,At-Risk Big Spenders
+9940,97,14,1009,1,3,3,133,At-Risk Big Spenders
+9949,36,12,877,3,3,3,333,Champions
+9952,53,16,1105,2,3,4,234,At-Risk Big Spenders
+9955,20,7,134,4,2,2,422,Recent Light Buyers
+9958,54,20,769,2,4,3,243,At-Risk Big Spenders
+9960,52,3,14,2,1,1,211,Dormant Low-Value
+9964,56,14,424,2,3,3,233,At-Risk Big Spenders
+9967,30,14,447,3,3,3,333,Champions
+9970,3,8,162,4,2,2,422,Recent Light Buyers
+9971,22,16,506,4,3,3,433,Champions
+9972,25,4,46,3,1,1,311,Recent Light Buyers
+9973,28,16,490,3,3,3,333,Champions
+9974,75,6,70,1,2,2,122,Dormant Low-Value
+9977,99,17,734,1,3,3,133,At-Risk Big Spenders
+9984,25,17,724,3,3,3,333,Champions
+9986,8,7,54,4,2,1,421,Recent Light Buyers
+9988,84,22,860,1,4,3,143,At-Risk Big Spenders
+9999,2,22,1040,4,4,3,443,Champions
+10001,98,6,100,1,2,2,122,Dormant Low-Value
+10010,43,7,152,3,2,2,322,Recent Light Buyers
+10022,78,3,16,1,1,1,111,Dormant Low-Value
+10031,50,7,53,2,2,1,221,Dormant Low-Value
+10032,86,7,53,1,2,1,121,Dormant Low-Value
+10033,54,4,38,2,1,1,211,Dormant Low-Value
+10037,66,15,1127,2,3,4,234,At-Risk Big Spenders
+10057,70,21,1331,2,4,4,244,At-Risk Big Spenders
+10061,29,23,1088,3,4,4,344,Champions
+10065,27,6,64,3,2,1,321,Recent Light Buyers
+10067,79,3,13,1,1,1,111,Dormant Low-Value
+10069,43,4,58,3,1,1,311,Recent Light Buyers
+10084,9,5,50,4,1,1,411,Recent Light Buyers
+10089,5,28,1112,4,4,4,444,Champions
+10091,78,15,1067,1,3,4,134,At-Risk Big Spenders
+10092,46,22,1504,3,4,4,344,Champions
+10095,9,19,1293,4,4,4,444,Champions
+10099,21,21,882,4,4,3,443,Champions
+10102,19,21,1478,4,4,4,444,Champions
+10104,65,3,8,2,1,1,211,Dormant Low-Value
+10120,84,10,257,1,2,2,122,Dormant Low-Value
+10127,21,14,395,4,3,2,432,Recent Light Buyers
+10128,21,22,907,4,4,3,443,Champions
+10129,35,20,1456,3,4,4,344,Champions
+10133,16,25,2349,4,4,4,444,Champions
+10140,27,16,1727,3,3,4,334,Champions
+10141,1,3,20,4,1,1,411,Recent Light Buyers
+10142,99,18,689,1,3,3,133,At-Risk Big Spenders
+10144,84,14,576,1,3,3,133,At-Risk Big Spenders
+10146,17,4,42,4,1,1,411,Recent Light Buyers
+10150,10,18,1449,4,3,4,434,Champions
+10151,38,21,946,3,4,3,343,Champions
+10156,56,19,1237,2,4,4,244,At-Risk Big Spenders
+10157,78,11,274,1,2,2,122,Dormant Low-Value
+10159,77,25,1185,1,4,4,144,At-Risk Big Spenders
+10160,49,4,46,3,1,1,311,Recent Light Buyers
+10163,28,19,1323,3,4,4,344,Champions
+10164,75,15,1691,1,3,4,134,At-Risk Big Spenders
+10172,95,20,1538,1,4,4,144,At-Risk Big Spenders
+10175,0,4,22,4,1,1,411,Recent Light Buyers
+10176,44,16,416,3,3,3,333,Champions
+10177,4,17,1338,4,3,4,434,Champions
+10196,26,18,614,3,3,3,333,Champions
+10203,77,4,42,1,1,1,111,Dormant Low-Value
+10207,40,3,15,3,1,1,311,Recent Light Buyers
+10212,43,6,100,3,2,2,322,Recent Light Buyers
+10219,40,4,38,3,1,1,311,Recent Light Buyers
+10232,9,12,331,4,3,2,432,Recent Light Buyers
+10236,59,5,64,2,1,1,211,Dormant Low-Value
+10240,10,20,1381,4,4,4,444,Champions
+10241,16,3,14,4,1,1,411,Recent Light Buyers
+10242,39,6,75,3,2,2,322,Recent Light Buyers
+10245,71,14,756,2,3,3,233,At-Risk Big Spenders
+10250,49,3,28,3,1,1,311,Recent Light Buyers
+10258,94,4,35,1,1,1,111,Dormant Low-Value
+10260,74,12,311,2,3,2,232,Dormant Low-Value
+10262,96,7,53,1,2,1,121,Dormant Low-Value
+10264,60,4,31,2,1,1,211,Dormant Low-Value
+10270,8,6,66,4,2,1,421,Recent Light Buyers
+10277,27,4,42,3,1,1,311,Recent Light Buyers
+10281,11,17,602,4,3,3,433,Champions
+10286,2,23,926,4,4,3,443,Champions
+10299,73,22,882,2,4,3,243,At-Risk Big Spenders
+10304,77,4,60,1,1,1,111,Dormant Low-Value
+10307,91,16,525,1,3,3,133,At-Risk Big Spenders
+10311,0,25,359,4,4,2,442,Recent Light Buyers
+10313,69,10,254,2,2,2,222,Dormant Low-Value
+10314,79,24,1318,1,4,4,144,At-Risk Big Spenders
+10319,56,18,1286,2,3,4,234,At-Risk Big Spenders
+10323,88,11,304,1,2,2,122,Dormant Low-Value
+10339,83,9,207,1,2,2,122,Dormant Low-Value
+10340,68,12,497,2,3,3,233,At-Risk Big Spenders
+10341,45,9,222,3,2,2,322,Recent Light Buyers
+10343,27,17,1345,3,3,4,334,Champions
+10350,37,4,38,3,1,1,311,Recent Light Buyers
+10352,2,6,117,4,2,2,422,Recent Light Buyers
+10356,5,4,32,4,1,1,411,Recent Light Buyers
+10364,72,3,20,2,1,1,211,Dormant Low-Value
+10377,37,12,397,3,3,3,333,Champions
+10379,87,16,574,1,3,3,133,At-Risk Big Spenders
+10380,50,6,106,2,2,2,222,Dormant Low-Value
+10381,43,3,21,3,1,1,311,Recent Light Buyers
+10383,30,20,1093,3,4,4,344,Champions
+10390,27,4,30,3,1,1,311,Recent Light Buyers
+10394,91,17,1479,1,3,4,134,At-Risk Big Spenders
+10395,25,7,101,3,2,2,322,Recent Light Buyers
+10398,82,3,31,1,1,1,111,Dormant Low-Value
+10401,12,3,18,4,1,1,411,Recent Light Buyers
+10402,94,4,39,1,1,1,111,Dormant Low-Value
+10403,43,6,44,3,2,1,321,Recent Light Buyers
+10413,67,22,1089,2,4,4,244,At-Risk Big Spenders
+10420,56,9,222,2,2,2,222,Dormant Low-Value
+10424,60,17,1295,2,3,4,234,At-Risk Big Spenders
+10430,22,11,1472,4,2,4,424,Recent Light Buyers
+10432,26,4,22,3,1,1,311,Recent Light Buyers
+10446,58,16,729,2,3,3,233,At-Risk Big Spenders
+10448,55,13,377,2,3,2,232,Dormant Low-Value
+10451,6,3,25,4,1,1,411,Recent Light Buyers
+10466,86,5,60,1,1,1,111,Dormant Low-Value
+10469,42,17,1623,3,3,4,334,Champions
+10470,0,6,92,4,2,2,422,Recent Light Buyers
+10473,38,19,528,3,4,3,343,Champions
+10475,39,12,317,3,3,2,332,Recent Light Buyers
+10476,0,10,251,4,2,2,422,Recent Light Buyers
+10477,16,6,102,4,2,2,422,Recent Light Buyers
+10478,53,18,633,2,3,3,233,At-Risk Big Spenders
+10479,64,10,1511,2,2,4,224,Dormant Low-Value
+10486,54,16,990,2,3,3,233,At-Risk Big Spenders
+10489,35,22,1778,3,4,4,344,Champions
+10490,11,12,417,4,3,3,433,Champions
+10492,96,3,10,1,1,1,111,Dormant Low-Value
+10500,96,7,98,1,2,2,122,Dormant Low-Value
+10505,86,14,1001,1,3,3,133,At-Risk Big Spenders
+10507,14,11,797,4,2,3,423,Recent Light Buyers
+10509,46,6,71,3,2,2,322,Recent Light Buyers
+10513,68,11,1502,2,2,4,224,Dormant Low-Value
+10521,0,8,174,4,2,2,422,Recent Light Buyers
+10524,29,18,795,3,3,3,333,Champions
+10525,40,3,27,3,1,1,311,Recent Light Buyers
+10530,0,15,1156,4,3,4,434,Champions
+10536,78,6,46,1,2,1,121,Dormant Low-Value
+10542,63,6,77,2,2,2,222,Dormant Low-Value
+10548,30,23,960,3,4,3,343,Champions
+10552,18,12,367,4,3,2,432,Recent Light Buyers
+10556,51,13,358,2,3,2,232,Dormant Low-Value
+10560,23,4,20,4,1,1,411,Recent Light Buyers
+10562,21,23,1033,4,4,3,443,Champions
+10573,27,17,421,3,3,3,333,Champions
+10581,41,14,506,3,3,3,333,Champions
+10582,3,19,758,4,4,3,443,Champions
+10584,77,23,945,1,4,3,143,At-Risk Big Spenders
+10590,91,22,1483,1,4,4,144,At-Risk Big Spenders
+10591,37,9,201,3,2,2,322,Recent Light Buyers
+10595,19,5,69,4,1,2,412,Recent Light Buyers
+10598,89,5,37,1,1,1,111,Dormant Low-Value
+10602,30,7,156,3,2,2,322,Recent Light Buyers
+10609,15,6,88,4,2,2,422,Recent Light Buyers
+10613,44,7,62,3,2,1,321,Recent Light Buyers
+10617,34,6,30,3,2,1,321,Recent Light Buyers
+10619,29,17,1990,3,3,4,334,Champions
+10623,2,4,32,4,1,1,411,Recent Light Buyers
+10629,25,6,109,3,2,2,322,Recent Light Buyers
+10634,56,14,406,2,3,3,233,At-Risk Big Spenders
+10637,77,6,99,1,2,2,122,Dormant Low-Value
+10640,71,9,211,2,2,2,222,Dormant Low-Value
+10641,5,6,57,4,2,1,421,Recent Light Buyers
+10642,13,4,37,4,1,1,411,Recent Light Buyers
+10643,23,18,653,4,3,3,433,Champions
+10648,78,18,1289,1,3,4,134,At-Risk Big Spenders
+10652,48,14,1169,3,3,4,334,Champions
+10659,7,7,53,4,2,1,421,Recent Light Buyers
+10660,61,14,438,2,3,3,233,At-Risk Big Spenders
+10664,14,15,467,4,3,3,433,Champions
+10669,8,15,470,4,3,3,433,Champions
+10673,6,20,1416,4,4,4,444,Champions
+10675,82,17,1161,1,3,4,134,At-Risk Big Spenders
+10676,3,18,1173,4,4,4,444,Champions
+10678,91,23,917,1,4,3,143,At-Risk Big Spenders
+10680,71,6,70,2,2,2,222,Dormant Low-Value
+10681,13,21,889,4,4,3,443,Champions
+10686,72,3,21,2,1,1,211,Dormant Low-Value
+10691,55,4,43,2,1,1,211,Dormant Low-Value
+10699,30,6,92,3,2,2,322,Recent Light Buyers
+10701,60,27,1211,2,4,4,244,At-Risk Big Spenders
+10702,67,15,450,2,3,3,233,At-Risk Big Spenders
+10703,86,7,120,1,2,2,122,Dormant Low-Value
+10704,65,17,693,2,3,3,233,At-Risk Big Spenders
+10708,50,4,33,2,1,1,211,Dormant Low-Value
+10710,61,3,18,2,1,1,211,Dormant Low-Value
+10711,23,21,894,4,4,3,443,Champions
+10722,63,15,546,2,3,3,233,At-Risk Big Spenders
+10727,43,23,1586,3,4,4,344,Champions
+10735,75,4,26,1,1,1,111,Dormant Low-Value
+10736,28,20,1525,3,4,4,344,Champions
+10738,55,5,65,2,1,1,211,Dormant Low-Value
+10741,70,12,319,2,3,2,232,Dormant Low-Value
+10742,72,11,746,2,2,3,223,Dormant Low-Value
+10749,62,1,178,2,1,2,212,Dormant Low-Value
+10755,76,6,81,1,2,2,122,Dormant Low-Value
+10757,36,3,13,3,1,1,311,Recent Light Buyers
+10766,22,16,506,4,3,3,433,Champions
+10767,40,20,1346,3,4,4,344,Champions
+10770,73,24,1045,2,4,3,243,At-Risk Big Spenders
+10779,16,4,49,4,1,1,411,Recent Light Buyers
+10785,17,5,41,4,1,1,411,Recent Light Buyers
+10789,13,5,68,4,1,1,411,Recent Light Buyers
+10790,40,3,21,3,1,1,311,Recent Light Buyers
+10795,14,5,48,4,1,1,411,Recent Light Buyers
+10796,16,5,66,4,1,1,411,Recent Light Buyers
+10812,89,6,90,1,2,2,122,Dormant Low-Value
+10814,6,24,1376,4,4,4,444,Champions
+10821,45,10,263,3,2,2,322,Recent Light Buyers
+10826,77,4,60,1,1,1,111,Dormant Low-Value
+10827,49,7,146,3,2,2,322,Recent Light Buyers
+10832,4,13,467,4,3,3,433,Champions
+10833,55,24,973,2,4,3,243,At-Risk Big Spenders
+10837,47,5,68,3,1,1,311,Recent Light Buyers
+10839,42,4,29,3,1,1,311,Recent Light Buyers
+10841,46,15,484,3,3,3,333,Champions
+10846,22,16,629,4,3,3,433,Champions
+10854,90,5,45,1,1,1,111,Dormant Low-Value
+10855,9,13,396,4,3,2,432,Recent Light Buyers
+10856,42,4,46,3,1,1,311,Recent Light Buyers
+10858,38,21,820,3,4,3,343,Champions
+10862,6,12,326,4,3,2,432,Recent Light Buyers
+10868,82,17,1272,1,3,4,134,At-Risk Big Spenders
+10870,46,16,1341,3,3,4,334,Champions
+10872,65,17,1182,2,3,4,234,At-Risk Big Spenders
+10882,50,13,915,2,3,3,233,At-Risk Big Spenders
+10888,46,18,636,3,4,3,343,Champions
+10897,63,27,1174,2,4,4,244,At-Risk Big Spenders
+10905,7,11,252,4,2,2,422,Recent Light Buyers
+10906,52,14,425,2,3,3,233,At-Risk Big Spenders
+10909,9,20,1899,4,4,4,444,Champions
+10913,56,3,27,2,1,1,211,Dormant Low-Value
+10914,3,4,17,4,1,1,411,Recent Light Buyers
+10925,93,24,1003,1,4,3,143,At-Risk Big Spenders
+10928,28,15,599,3,3,3,333,Champions
+10936,79,15,1947,1,3,4,134,At-Risk Big Spenders
+10949,8,18,1958,4,4,4,444,Champions
+10951,20,12,306,4,3,2,432,Recent Light Buyers
+10955,68,13,1600,2,3,4,234,At-Risk Big Spenders
+10965,72,21,1722,2,4,4,244,At-Risk Big Spenders
+10967,38,6,99,3,2,2,322,Recent Light Buyers
+10968,0,22,704,4,4,3,443,Champions
+10971,28,12,473,3,3,3,333,Champions
+10972,52,13,939,2,3,3,233,At-Risk Big Spenders
+10981,27,17,1198,3,3,4,334,Champions
+10983,17,22,930,4,4,3,443,Champions
+10991,18,13,850,4,3,3,433,Champions
+10992,77,21,1148,1,4,4,144,At-Risk Big Spenders
+10995,8,7,92,4,2,2,422,Recent Light Buyers
+11003,10,5,50,4,1,1,411,Recent Light Buyers
+11007,43,4,34,3,1,1,311,Recent Light Buyers
+11010,75,6,44,1,2,1,121,Dormant Low-Value
+11013,84,16,938,1,3,3,133,At-Risk Big Spenders
+11025,9,7,138,4,2,2,422,Recent Light Buyers
+11030,90,3,16,1,1,1,111,Dormant Low-Value
+11031,90,4,40,1,1,1,111,Dormant Low-Value
+11039,51,11,311,2,2,2,222,Dormant Low-Value
+11051,72,19,661,2,4,3,243,At-Risk Big Spenders
+11056,18,17,1188,4,3,4,434,Champions
+11071,37,15,1923,3,3,4,334,Champions
+11074,94,17,1423,1,3,4,134,At-Risk Big Spenders
+11075,37,11,270,3,2,2,322,Recent Light Buyers
+11084,4,15,1053,4,3,4,434,Champions
+11086,18,4,21,4,1,1,411,Recent Light Buyers
+11088,83,17,1816,1,3,4,134,At-Risk Big Spenders
+11091,68,4,22,2,1,1,211,Dormant Low-Value
+11092,78,5,41,1,1,1,111,Dormant Low-Value
+11096,50,10,232,2,2,2,222,Dormant Low-Value
+11100,37,5,63,3,1,1,311,Recent Light Buyers
+11101,17,25,836,4,4,3,443,Champions
+11110,56,0,5,2,1,1,211,Dormant Low-Value
+11112,23,19,1477,4,4,4,444,Champions
+11114,94,6,84,1,2,2,122,Dormant Low-Value
+11121,76,7,70,1,2,2,122,Dormant Low-Value
+11133,3,14,424,4,3,3,433,Champions
+11148,85,3,13,1,1,1,111,Dormant Low-Value
+11166,81,12,315,1,3,2,132,Dormant Low-Value
+11171,60,14,411,2,3,3,233,At-Risk Big Spenders
+11176,12,16,495,4,3,3,433,Champions
+11178,69,4,32,2,1,1,211,Dormant Low-Value
+11181,85,0,8,1,1,1,111,Dormant Low-Value
+11187,23,6,69,4,2,2,422,Recent Light Buyers
+11188,84,6,89,1,2,2,122,Dormant Low-Value
+11191,11,7,139,4,2,2,422,Recent Light Buyers

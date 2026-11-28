@@ -1,0 +1,5 @@
+cluster_name,customers,income,spend,purchases,children,web_visits,deals,catalog,recency,age,response_rate_pct,pct_of_customers
+Affluent Big Spenders,483,77555.47,1398.81,19.58,0.09,2.34,1.06,6.34,50.14,46.02,29.61,21.6
+Steady Mid-Spenders,565,60997.85,823.08,17.56,0.93,5.12,2.42,3.33,48.54,48.1,10.44,25.27
+Deal Seekers,267,49735.25,536.03,14.04,1.64,7.11,6.19,2.36,49.07,46.51,20.22,11.94
+Budget Families,921,33619.33,77.31,5.35,1.22,6.49,1.81,0.41,48.94,42.37,8.47,41.19

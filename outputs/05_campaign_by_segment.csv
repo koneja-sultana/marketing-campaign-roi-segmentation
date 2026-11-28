@@ -1,0 +1,25 @@
+rfm_segment,campaign_no,campaign,customers,acceptances,acceptance_rate_pct
+At-Risk Big Spenders,1,Cmp1,550,65.0,11.82
+At-Risk Big Spenders,2,Cmp2,550,14.0,2.55
+At-Risk Big Spenders,3,Cmp3,550,36.0,6.55
+At-Risk Big Spenders,4,Cmp4,550,75.0,13.64
+At-Risk Big Spenders,5,Cmp5,550,78.0,14.18
+At-Risk Big Spenders,6,Last (Response),550,80.0,14.55
+Champions,1,Cmp1,531,71.0,13.37
+Champions,2,Cmp2,531,13.0,2.45
+Champions,3,Cmp3,531,49.0,9.23
+Champions,4,Cmp4,531,67.0,12.62
+Champions,5,Cmp5,531,77.0,14.5
+Champions,6,Last (Response),531,145.0,27.31
+Dormant Low-Value,1,Cmp1,568,3.0,0.53
+Dormant Low-Value,2,Cmp2,568,1.0,0.18
+Dormant Low-Value,3,Cmp3,568,33.0,5.81
+Dormant Low-Value,4,Cmp4,568,16.0,2.82
+Dormant Low-Value,5,Cmp5,568,5.0,0.88
+Dormant Low-Value,6,Last (Response),568,25.0,4.4
+Recent Light Buyers,1,Cmp1,587,5.0,0.85
+Recent Light Buyers,2,Cmp2,587,2.0,0.34
+Recent Light Buyers,3,Cmp3,587,45.0,7.67
+Recent Light Buyers,4,Cmp4,587,9.0,1.53
+Recent Light Buyers,5,Cmp5,587,2.0,0.34
+Recent Light Buyers,6,Last (Response),587,84.0,14.31
